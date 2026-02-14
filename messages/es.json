@@ -26,7 +26,7 @@
     "experienceLearning": "Comprometido con el aprendizaje continuo y la mejora constante de la experiencia del usuario.",
     "resumeContent": {
       "aboutTitle": "Sobre Mí",
-      "about": "Desarrollador Front-End con experiencia en la creación de interfaces responsivas y escalables utilizando tecnologías como React, Next.js, HTML, CSS y JavaScript. Destacado por su capacidad para mejorar la experiencia de usuario en plataformas digitales, incluyendo soluciones móviles con React Native. Familiarizado con metodologías ágiles como SCRUM, herramientas de diseño como Figma y principios de accesibilidad web. Comprometido con el aprendizaje continuo y la mejora constante de la experiencia del usuario.",
+      "about": "Ingeniero en Multimedia y Desarrollador Front-End con sólida experiencia en la creación de ecosistemas digitales escalables y soluciones multiplataforma (Web, Mobile, AR/VR). Especialista en optimizar flujos de trabajo mediante la creación de librerías de componentes agnósticas y la integración de IA en el desarrollo. Experiencia comprobada trabajando en agencias internacionales con equipos de alto rendimiento bajo metodologías ágiles, garantizando productos de alta fidelidad visual y técnica.",
       "skills": {
         "title": "Mis Habilidades",
         "frontend": "Frontend",
@@ -34,31 +34,41 @@
           "React",
           "Next.js",
           "TypeScript",
+          "Vue.js",
+          "Web Components",
           "JavaScript",
           "HTML",
           "CSS",
           "Tailwind CSS",
           "React Native",
           "Git",
-          "Figma",
-          "Scrum"
+          "Figma"
         ]
       },
       "experience": {
         "title": "Mis Experiencias",
         "items": [
           {
+            "position": "Front-End Developer",
+            "company": "Rab2b",
+            "location": "Bogotá, Colombia",
+            "period": "Junio 2025 - Febrero 2026",
+            "highlights": [
+              "Arquitectura de Componentes: Lideré la migración de un repositorio legado a una librería de Web Components agnóstica, permitiendo la reutilización de código entre Vue.js y Pardot, eliminando conflictos de compatibilidad.",
+              "Optimización de Workflow: Implementé un flujo de trabajo basado en Figma MCP y Claude Code, acelerando la transición de diseño a código y estandarizando el desarrollo de landing pages para el equipo.",
+              "Desarrollo CMS: Creación de módulos personalizados (Custom Modules) en HubSpot y componentes específicos para temas a medida en WordPress y Drupal.",
+              "Entorno Internacional: Colaboración diaria en inglés mediante Jira y Teams, gestionando documentación técnica y requerimientos en dicho idioma."
+            ]
+          },
+          {
             "position": "Desarrollador Front-End",
             "company": "egroup Colombia",
             "location": "Bogotá, Colombia",
-            "period": "Septiembre 2023 - Presente",
+            "period": "Septiembre 2023 - Junio 2025",
             "highlights": [
-              "Desarrollo de interfaces escalables y optimizadas con Next.js para plataformas de e-learning.",
-              "Integración de componentes y funcionalidades en colaboración con equipos externos, garantizando coherencia visual y técnica.",
-              "Optimización continua de la seguridad, el diseño y la experiencia del usuario.",
-              "Desarrollo de aplicaciones móviles mediante React Native para mejorar la accesibilidad multiplataforma.",
-              "Conexión e integración eficiente de APIs y middlewares.",
-              "Automatización de procesos mediante scripts para mejorar la interacción con cursos digitales."
+              "Desarrollo de interfaces escalables con Next.js para plataformas de e-learning de alto tráfico.",
+              "Creación de aplicaciones móviles con React Native para mejorar la accesibilidad multiplataforma.",
+              "Automatización de interacciones en cursos digitales mediante scripts personalizados en JavaScript."
             ]
           },
           {
@@ -67,53 +77,53 @@
             "location": "Bogotá, Colombia",
             "period": "2021 - Septiembre 2023",
             "highlights": [
-              "Creación de cursos interactivos en Storyline para mejorar la efectividad del aprendizaje.",
-              "Implementación de funciones avanzadas en JavaScript para personalizar experiencias de usuario.",
-              "Desarrollo de aplicaciones de realidad aumentada con Unity enfocadas en dispositivos móviles.",
-              "Diseño y programación de experiencias de realidad virtual para Oculus Quest 2.",
-              "Producción de videojuegos educativos utilizando GDevelop e integración con plataformas de e-learning."
+              "Desarrollo de experiencias de Realidad Virtual (Oculus Quest 2) y Realidad Aumentada con Unity.",
+              "Programación de lógica avanzada en JavaScript para cursos interactivos en Articulate Storyline."
             ]
           }
-        ]},
-        "education": {
-          "title": "Mis Estudios",
+        ]
+      },
+      "education": {
+        "title": "Mis Estudios",
+        "items": [
+          {
+            "degree": "Ingeniería en Multimedia",
+            "institution": "Universidad Militar Nueva Granada",
+            "location": "Bogotá, Colombia",
+            "period": "2016 - 2021",
+            "highlights": [
+              "Diseño y desarrollo de contenido multimedia",
+              "Integración de tecnologías multimedia"
+            ]
+          },
+          {
+            "degree": "Curso Back-End con Python",
+            "institution": "Colsubsidio + Universidad de los Andes",
+            "location": "Online",
+            "period": "2024",
+            "highlights": [
+              "Creación de APIs y servicios RESTful",
+              "CRUD de datos con FastAPI y SQLAlchemy"
+            ]
+          }
+        ],
+        "projects": {
+          "title": "Mis Proyectos",
           "items": [
             {
-              "degree": "Ingeniería en Multimedia",
-              "institution": "Universidad Militar Nueva Granada",
-              "location": "Bogotá, Colombia",
-              "period": "2016 - 2021",
+              "title": "Desarrollo de SCORM para Adalid",
+              "description": "Freelance para Adalid donde se programaron múltiples módulos SCORM con Articulate Storyline siguiendo una línea gráfica definida.",
+              "technologies": [
+                "Articulate Storyline",
+                "JavaScript"
+              ],
               "highlights": [
-                "Diseño y desarrollo de contenido multimedia",
-                "Integración de tecnologías multimedia"
-              ]
-            },
-            {
-              "degree": "Curso Back-End con Python",
-              "institution": "Colsubsidio + Universidad de los Andes",
-              "location": "Online",
-              "period": "2024",
-              "highlights": [
-                "Creación de APIs y servicios RESTful",
-                "CRUD de datos con FastAPI y SQLAlchemy"
+                "Creación de actividades interactivas y evaluaciones",
+                "Implementación de contenido educativo personalizado"
               ]
             }
-          ],
-          "projects": {
-            "title": "Mis Proyectos",
-            "items": [
-              {
-                "title": "Desarrollo de SCORM para Adalid",
-                "description": "Freelance para Adalid donde se programaron múltiples módulos SCORM con Articulate Storyline siguiendo una línea gráfica definida.",
-                "technologies": ["Articulate Storyline", "JavaScript"],
-                "highlights": [
-                  "Creación de actividades interactivas y evaluaciones",
-                  "Implementación de contenido educativo personalizado"
-                ]
-              }
-            ]
-          }
-        
+          ]
+        }
       }
     }
   },

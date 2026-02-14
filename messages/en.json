@@ -26,7 +26,7 @@
     "experienceLearning": "Committed to continuous learning and constantly improving the user experience.",
     "resumeContent": {
       "aboutTitle": "About Me",
-      "about": "Front-End Developer with experience in creating responsive and scalable interfaces using technologies like React, Next.js, HTML, CSS, and JavaScript. Known for enhancing user experience on digital platforms, including mobile solutions with React Native. Familiar with agile methodologies like SCRUM, design tools like Figma, and web accessibility principles. Committed to continuous learning and constantly improving the user experience.",
+      "about": "Multimedia Engineer and Front-End Developer with solid experience in creating scalable digital ecosystems and cross-platform solutions (Web, Mobile, AR/VR). Specialist in optimizing workflows through the creation of agnostic component libraries and the integration of AI in development. Proven experience working in international agencies with high-performance teams under agile methodologies, ensuring high visual and technical fidelity products.",
       "skills": {
         "title": "My Skills",
         "frontend": "Frontend",
@@ -34,6 +34,8 @@
           "React",
           "Next.js",
           "TypeScript",
+          "Vue.js",
+          "Web Components",
           "JavaScript",
           "HTML",
           "CSS",
@@ -49,16 +51,25 @@
         "items": [
           {
             "position": "Front-End Developer",
+            "company": "Rab2b",
+            "location": "Bogotá, Colombia",
+            "period": "June 2025 - February 2026",
+            "highlights": [
+              "Component Architecture: Led the migration of a legacy repository to an agnostic Web Components library, enabling code reuse between Vue.js and Pardot, eliminating compatibility conflicts.",
+              "Workflow Optimization: Implemented a workflow based on Figma MCP and Claude Code, accelerating the transition from design to code and standardizing the development of landing pages for the team.",
+              "CMS Development: Creation of Custom Modules in HubSpot and specific components for custom themes in WordPress and Drupal.",
+              "International Environment: Daily collaboration in English through Jira and Teams, managing technical documentation and requirements in said language."
+            ]
+          },
+          {
+            "position": "Front-End Developer",
             "company": "egroup Colombia",
             "location": "Bogotá, Colombia",
-            "period": "September 2023 - Present",
+            "period": "September 2023 - June 2025",
             "highlights": [
-              "Development of scalable and optimized interfaces with Next.js for e-learning platforms.",
-              "Integration of components and functionalities in collaboration with external teams, ensuring visual and technical coherence.",
-              "Continuous optimization of security, design, and user experience.",
-              "Development of mobile applications using React Native to improve cross-platform accessibility.",
-              "Efficient connection and integration of APIs and middlewares.",
-              "Process automation through scripts to improve interaction with digital courses."
+              "Development of scalable interfaces with Next.js for high-traffic e-learning platforms.",
+              "Creation of mobile applications with React Native to improve cross-platform accessibility.",
+              "Automation of interactions in digital courses through custom JavaScript scripts."
             ]
           },
           {
@@ -67,54 +78,53 @@
             "location": "Bogotá, Colombia",
             "period": "2021 - September 2023",
             "highlights": [
-              "Creation of interactive courses in Storyline to improve learning effectiveness.",
-              "Implementation of advanced JavaScript functions to customize user experiences.",
-              "Development of augmented reality applications with Unity focused on mobile devices.",
-              "Design and programming of virtual reality experiences for Oculus Quest 2.",
-              "Production of educational video games using GDevelop and integration with e-learning platforms."
+              "Development of Virtual Reality (Oculus Quest 2) and Augmented Reality experiences with Unity.",
+              "Programming of advanced JavaScript logic for interactive courses in Articulate Storyline."
             ]
           }
         ]
       },
-        "education": {
-          "title": "My Education",
-          "items": [
-            {
-              "degree": "Multimedia Engineering",
-              "institution": "Nueva Granada Military University",
-              "location": "Bogotá, Colombia",
-              "period": "2016 - 2021",
-              "highlights": [
-                "Design and development of multimedia content",
-                "Integration of multimedia technologies"
-              ]
-            },
-            {
-              "degree": "Back-End with Python Course",
-              "institution": "Colsubsidio + University of the Andes",
-              "location": "Online",
-              "period": "2024",
-              "highlights": [
-                "Creation of APIs and RESTful services",
-                "Data CRUD with FastAPI and SQLAlchemy"
-              ]
-            }
-          ],
-          "projects": {
-            "title": "My Projects",
-            "items": [
-              {
-                "title": "SCORM Development for Adalid",
-                "description": "Freelance work for Adalid where multiple SCORM modules were programmed with Articulate Storyline following a defined graphic line.",
-                "technologies": ["Articulate Storyline", "JavaScript"],
-                "highlights": [
-                  "Creation of interactive activities and assessments",
-                  "Implementation of personalized educational content"
-                ]
-              }
+      "education": {
+        "title": "My Education",
+        "items": [
+          {
+            "degree": "Multimedia Engineering",
+            "institution": "Nueva Granada Military University",
+            "location": "Bogotá, Colombia",
+            "period": "2016 - 2021",
+            "highlights": [
+              "Design and development of multimedia content",
+              "Integration of multimedia technologies"
+            ]
+          },
+          {
+            "degree": "Back-End with Python Course",
+            "institution": "Colsubsidio + University of the Andes",
+            "location": "Online",
+            "period": "2024",
+            "highlights": [
+              "Creation of APIs and RESTful services",
+              "Data CRUD with FastAPI and SQLAlchemy"
             ]
           }
-        
+        ],
+        "projects": {
+          "title": "My Projects",
+          "items": [
+            {
+              "title": "SCORM Development for Adalid",
+              "description": "Freelance work for Adalid where multiple SCORM modules were programmed with Articulate Storyline following a defined graphic line.",
+              "technologies": [
+                "Articulate Storyline",
+                "JavaScript"
+              ],
+              "highlights": [
+                "Creation of interactive activities and assessments",
+                "Implementation of personalized educational content"
+              ]
+            }
+          ]
+        }
       }
     }
   },
