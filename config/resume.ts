@@ -92,6 +92,7 @@ export const getResumeConfig = (t: (key: string) => any) => {
         items: getArrayData("resumeContent.skills.items", [
           "React",
           "Next.js",
+          "Vue.js",
           "TypeScript",
           "JavaScript",
           "HTML",
