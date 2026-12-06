@@ -10,6 +10,7 @@ import { useTranslation } from "@/hooks/useTranslation";
 
 export function HeroSection() {
   const { t } = useTranslation("home");
+  const stats = t("stats", [], true) as Array<{ label: string; value: string }>;
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [clickEffect, setClickEffect] = useState(false);
 
@@ -68,13 +69,25 @@ export function HeroSection() {
         <Button
           as={Link}
           color="primary"
-          href="#projects"
+          href="#experience"
           radius="full"
           size="lg"
           variant="shadow"
         >
           {t("cta", "View Projects")}
         </Button>
+      </div>
+
+      <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 w-full max-w-3xl">
+        {stats.map((stat, index) => (
+          <div
+            key={`${stat.label}-${index}`}
+            className="rounded-xl border border-default-200 bg-content1/70 backdrop-blur-sm p-4 text-center"
+          >
+            <p className="text-2xl font-bold text-secondary">{stat.value}</p>
+            <p className="text-sm text-default-600">{stat.label}</p>
+          </div>
+        ))}
       </div>
 
       <div className="flex gap-4 mt-12">

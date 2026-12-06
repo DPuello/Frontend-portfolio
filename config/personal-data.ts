@@ -5,7 +5,7 @@ const personalHiddenPhone = process.env.NEXT_PUBLIC_PERSONAL_HIDDEN_PHONE;
 
 export const personalData = {
   name: "Juan Daniel Castañeda",
-  jobTitle: "Front-end Developer",
+  jobTitle: "Frontend & Mobile Developer",
   photo: "/images/juan.jpg",
   contact: {
     email: personalEmail,

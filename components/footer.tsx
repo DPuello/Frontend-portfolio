@@ -3,14 +3,23 @@
 import { Link } from "@heroui/link";
 import { useState } from "react";
 
-import { siteConfig } from "@/config/site";
 import { personalData } from "@/config/personal-data";
 import { useTranslation } from "@/hooks/useTranslation";
 export function Footer() {
   const { t } = useTranslation("footer");
+  const { t: tn } = useTranslation("navbar");
   const currentYear = new Date().getFullYear();
   const [emailData, setEmailData] = useState(personalData.contact.hiddenEmail);
   const [phoneData, setPhoneData] = useState(personalData.contact.hiddenPhone);
+  const navItems = [
+    { label: tn("home"), href: "/" },
+    { label: tn("about"), href: "#about" },
+    { label: tn("experience"), href: "#experience" },
+    { label: tn("projects"), href: "#projects" },
+    { label: tn("sigapp"), href: "#sigapp-evolution" },
+    { label: tn("stack"), href: "#stack" },
+    { label: tn("contact"), href: "#contact" },
+  ];
 
   return (
     <footer className="w-full bg-default-50 dark:bg-dark-primary-900/50 backdrop-blur-sm py-12 mt-12">
@@ -66,7 +75,7 @@ export function Footer() {
               {t("quickLinks.title")}
             </h3>
             <ul className="space-y-2">
-              {siteConfig.navItems.map((item) => (
+              {navItems.map((item) => (
                 <li key={item.href}>
                   <Link
                     className="text-default-600 hover:text-dark-primary transition-colors"

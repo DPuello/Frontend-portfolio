@@ -20,6 +20,8 @@ import {
 
 import { getResumeConfig } from "@/config/resume";
 import { Locale } from "@/config/i18n";
+import enMessages from "@/messages/en.json";
+import esMessages from "@/messages/es.json";
 
 // Define types for resume data
 export interface SkillGroup {
@@ -642,27 +644,34 @@ const ServerResumePDF = ({
   );
 };
 
-// Helper function to mock translations to match client-side behavior
+const localeMessages = {
+  en: enMessages,
+  es: esMessages,
+};
+
+const getValueByPath = (obj: Record<string, any>, key: string) => {
+  const keys = key.split(".");
+  let result: any = obj;
+
+  for (const currentKey of keys) {
+    if (result && typeof result === "object" && currentKey in result) {
+      result = result[currentKey];
+    } else {
+      return undefined;
+    }
+  }
+
+  return result;
+};
+
+// Helper function to resolve translations in server-side generation
 const mockTranslations = (locale: Locale) => {
+  const selectedMessages = localeMessages[locale] || localeMessages.en;
+
   return (key: string) => {
-    // This mock translator returns appropriate values based on the current locale
-    // In a real implementation, you'd use the actual translations
     if (key === "currentLocale") return locale;
 
-    // Map common keys to both languages
-    if (key === "resumeContent.jobTitle") {
-      return locale === "es"
-        ? "Desarrollador Front-End"
-        : "Front-End Developer";
-    }
-    if (key === "resumeContent.about") {
-      return locale === "es"
-        ? "Desarrollador Front-End con amplia experiencia en ReactJS, NextJS y TypeScript. Especializado en crear interfaces de usuario modernas, responsive y accesibles."
-        : "Front-End Developer with extensive experience in ReactJS, NextJS and TypeScript. Specialized in creating modern, responsive and accessible user interfaces.";
-    }
-
-    // Return null for items that should be handled by the default values
-    return null;
+    return getValueByPath(selectedMessages.about, key);
   };
 };
 

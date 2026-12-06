@@ -59,8 +59,23 @@ export const Navbar = () => {
           </Link>
         </NavbarItem>
         <NavbarItem className="hidden lg:flex">
+          <Link className="text-foreground" href="#experience" size="lg">
+            {t("experience")}
+          </Link>
+        </NavbarItem>
+        <NavbarItem className="hidden lg:flex">
           <Link className="text-foreground" href="#projects" size="lg">
             {t("projects")}
+          </Link>
+        </NavbarItem>
+        <NavbarItem className="hidden lg:flex">
+          <Link className="text-foreground" href="#sigapp-evolution" size="lg">
+            {t("sigapp")}
+          </Link>
+        </NavbarItem>
+        <NavbarItem className="hidden lg:flex">
+          <Link className="text-foreground" href="#stack" size="lg">
+            {t("stack")}
           </Link>
         </NavbarItem>
         <NavbarItem className="hidden lg:flex">
@@ -121,6 +136,20 @@ export const Navbar = () => {
           <Link
             className="w-full"
             color="foreground"
+            href="#experience"
+            size="lg"
+            title={t("experience")}
+            onPress={() => {
+              setIsMenuOpen(false);
+            }}
+          >
+            {t("experience")}
+          </Link>
+        </NavbarMenuItem>
+        <NavbarMenuItem>
+          <Link
+            className="w-full"
+            color="foreground"
             href="#projects"
             size="lg"
             title={t("projects")}
@@ -129,6 +158,34 @@ export const Navbar = () => {
             }}
           >
             {t("projects")}
+          </Link>
+        </NavbarMenuItem>
+        <NavbarMenuItem>
+          <Link
+            className="w-full"
+            color="foreground"
+            href="#sigapp-evolution"
+            size="lg"
+            title={t("sigapp")}
+            onPress={() => {
+              setIsMenuOpen(false);
+            }}
+          >
+            {t("sigapp")}
+          </Link>
+        </NavbarMenuItem>
+        <NavbarMenuItem>
+          <Link
+            className="w-full"
+            color="foreground"
+            href="#stack"
+            size="lg"
+            title={t("stack")}
+            onPress={() => {
+              setIsMenuOpen(false);
+            }}
+          >
+            {t("stack")}
           </Link>
         </NavbarMenuItem>
         <NavbarMenuItem>

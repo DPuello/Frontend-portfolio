@@ -68,7 +68,7 @@ export const getResumeConfig = (t: (key: string) => any) => {
       linkedin: personalData.contact.linkedin,
       gitlab: personalData.contact.gitlab,
     },
-    showProjects: false,
+    showProjects: true,
 
     // About Me Section - direct translation
     about: getString(

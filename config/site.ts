@@ -3,7 +3,7 @@ export type SiteConfig = typeof siteConfig;
 export const siteConfig = {
   name: "Juan Daniel Castañeda - Portfolio",
   description:
-    "Front-end developer specializing in creating beautiful and responsive web experiences.",
+    "Frontend and mobile developer building scalable web and app experiences with React, Next.js and React Native.",
   navItems: [
     {
       label: "Home",
@@ -14,12 +14,16 @@ export const siteConfig = {
       href: "#about",
     },
     {
+      label: "Experience",
+      href: "#experience",
+    },
+    {
       label: "Projects",
       href: "#projects",
     },
     {
-      label: "Hobbies",
-      href: "#hobbies",
+      label: "Stack",
+      href: "#stack",
     },
     {
       label: "Contact",
@@ -32,12 +36,16 @@ export const siteConfig = {
       href: "#about",
     },
     {
+      label: "Experience",
+      href: "#experience",
+    },
+    {
       label: "Projects",
       href: "#projects",
     },
     {
-      label: "Hobbies",
-      href: "#hobbies",
+      label: "Stack",
+      href: "#stack",
     },
     {
       label: "Contact",

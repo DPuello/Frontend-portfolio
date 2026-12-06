@@ -2,63 +2,146 @@
   "navbar": {
     "home": "Home",
     "about": "About",
+    "experience": "Experience",
     "projects": "Projects",
+    "sigapp": "SIGAPP",
+    "stack": "Stack",
     "hobbies": "Hobbies",
     "contact": "Contact",
     "language": "Language"
   },
   "home": {
     "title": "Hi, I'm Juan Daniel",
-    "subtitle": "Frontend Developer",
-    "description": "I create modern and responsive web applications with React, Next.js, and TypeScript",
-    "cta": "View Projects"
+    "subtitle": "Frontend and Mobile Developer",
+    "description": "I build high-impact digital products with React, Next.js, and React Native, connecting design, architecture, and user experience.",
+    "cta": "View Experience",
+    "stats": [
+      {
+        "label": "Years of experience",
+        "value": "4+"
+      },
+      {
+        "label": "Web and mobile products",
+        "value": "10+"
+      },
+      {
+        "label": "Current focus",
+        "value": "Axxus & SIGAPP"
+      }
+    ]
   },
   "about": {
     "title": "About Me",
-    "subtitle": "Get to know me better",
-    "description": "I'm a passionate frontend developer with experience in building dynamic web applications. I love creating intuitive user interfaces and solving complex problems with clean, efficient code.",
+    "subtitle": "Product-focused frontend and mobile profile",
+    "description": "I'm a Multimedia Engineer and frontend/mobile developer focused on robust user experiences, scalable architecture, and visual quality.",
     "resume": "Download Resume",
     "greeting": "Hi, I'm Juan Daniel Castañeda",
-    "skills": "My Skills",
+    "skills": "Key Skills",
     "seeHobbies": "See My Hobbies",
-    "experienceReactNative": "Known for enhancing user experience on digital platforms, including mobile solutions with React Native.",
-    "experienceAgile": "Familiar with agile methodologies like SCRUM, design tools like Figma, and web accessibility principles.",
-    "experienceLearning": "Committed to continuous learning and constantly improving the user experience.",
+    "experienceReactNative": "Currently at Axxus, building a mobile app from scratch: functional design, architecture, asset creation, and full product development.",
+    "experienceAgile": "I also contribute to the SIGAPP migration, expanding it from a leaders-only tool into a platform useful for all employees.",
+    "experienceLearning": "I complement my frontend profile with backend foundations in Node.js, MongoDB, Python, and Flask for stronger client-server integration.",
+    "skillHighlights": [
+      {
+        "name": "React",
+        "description": "Building modular and maintainable interfaces"
+      },
+      {
+        "name": "Next.js",
+        "description": "SSR, App Router, and API routes for web products"
+      },
+      {
+        "name": "TypeScript",
+        "description": "Strong typing to reduce bugs and improve DX"
+      },
+      {
+        "name": "React Native",
+        "description": "Mobile development focused on real-world UX"
+      },
+      {
+        "name": "Expo",
+        "description": "Fast delivery and iteration for mobile apps"
+      },
+      {
+        "name": "Node.js",
+        "description": "Backend integration and server-side functions"
+      },
+      {
+        "name": "MongoDB",
+        "description": "Data modeling and CRUD operations"
+      },
+      {
+        "name": "Python/Flask",
+        "description": "API and backend service fundamentals"
+      }
+    ],
     "resumeContent": {
+      "jobTitle": "Frontend and Mobile Developer",
       "aboutTitle": "About Me",
-      "about": "Multimedia Engineer and Front-End Developer with solid experience in creating scalable digital ecosystems and cross-platform solutions (Web, Mobile, AR/VR). Specialist in optimizing workflows through the creation of agnostic component libraries and the integration of AI in development. Proven experience working in international agencies with high-performance teams under agile methodologies, ensuring high visual and technical fidelity products.",
+      "about": "Frontend Developer with 4+ years of experience building web and mobile products with React, Next.js, React Native, and TypeScript. Proven experience in component architecture, REST API integrations, authentication, performance, and AI-assisted design-to-code workflows.",
       "skills": {
-        "title": "My Skills",
-        "frontend": "Frontend",
+        "title": "Technical Skills",
+        "frontend": "Frontend and Mobile",
         "items": [
           "React",
           "Next.js",
           "TypeScript",
-          "Vue.js",
-          "Web Components",
           "JavaScript",
-          "HTML",
-          "CSS",
-          "Tailwind CSS",
           "React Native",
+          "Expo",
+          "Tailwind CSS",
+          "SCSS",
+          "Node.js",
+          "MongoDB",
+          "Python",
+          "Flask",
+          "REST APIs",
+          "AWS Cognito",
+          "AWS Amplify",
+          "Firebase Messaging",
           "Git",
-          "Figma",
-          "Scrum"
+          "Jira",
+          "Figma"
         ]
       },
       "experience": {
-        "title": "My Experiences",
+        "title": "Professional Experience",
         "items": [
+          {
+            "position": "Mobile Developer",
+            "company": "Axxus",
+            "location": "Hybrid",
+            "period": "May 2026 - Present",
+            "highlights": [
+              "Built a mobile app for real-estate project discovery and apartment reservation management.",
+              "End-to-end ownership: functional design, flow architecture, asset creation, and implementation.",
+              "Implemented authentication and account recovery with Amazon Cognito and AWS Amplify.",
+              "Integrated push notifications and key navigation flows with Expo Router.",
+              "Delivered a 3D-style visual selector for exploring real-estate units."
+            ]
+          },
+          {
+            "position": "Mobile Developer / Frontend",
+            "company": "SIGAPP - GTC Ingeniería",
+            "location": "Migration project",
+            "period": "2026 - Present",
+            "highlights": [
+              "Contributed to migrating the SIGAPP legacy product into a modern React Native + Expo app.",
+              "Worked on modules for occupational health and safety, machine planning, and operational workflows.",
+              "Supported lunch delivery and work-team planning experiences.",
+              "Helped drive a redesign to serve all employees, not only team leaders.",
+              "Contributed to offline-first architecture, sync flows, and local data security."
+            ]
+          },
           {
             "position": "Front-End Developer",
             "company": "Rab2b",
-            "location": "Bogotá, Colombia",
+            "location": "Remote",
             "period": "June 2025 - February 2026",
             "highlights": [
-              "Component Architecture: Led the migration of a legacy repository to an agnostic Web Components library, enabling code reuse between Vue.js and Pardot, eliminating compatibility conflicts.",
-              "Workflow Optimization: Implemented a workflow based on Figma MCP and Claude Code, accelerating the transition from design to code and standardizing the development of landing pages for the team.",
-              "CMS Development: Creation of Custom Modules in HubSpot and specific components for custom themes in WordPress and Drupal.",
-              "International Environment: Daily collaboration in English through Jira and Teams, managing technical documentation and requirements in said language."
+              "Migrated a legacy repository to reusable Web Components across environments.",
+              "Built modules for HubSpot, WordPress, and Drupal in international client projects.",
+              "Implemented AI-assisted design-to-code workflows with Figma MCP and Claude Code."
             ]
           },
           {
@@ -67,70 +150,236 @@
             "location": "Bogotá, Colombia",
             "period": "September 2023 - June 2025",
             "highlights": [
-              "Development of scalable interfaces with Next.js for high-traffic e-learning platforms.",
-              "Creation of mobile applications with React Native to improve cross-platform accessibility.",
-              "Automation of interactions in digital courses through custom JavaScript scripts."
-            ]
-          },
-          {
-            "position": "Junior Instructional Designer",
-            "company": "egroup Colombia",
-            "location": "Bogotá, Colombia",
-            "period": "2021 - September 2023",
-            "highlights": [
-              "Development of Virtual Reality (Oculus Quest 2) and Augmented Reality experiences with Unity.",
-              "Programming of advanced JavaScript logic for interactive courses in Articulate Storyline."
+              "Built e-learning products using React and Next.js.",
+              "Worked with App Router, SSR, Server Components, API Routes, and middleware.",
+              "Developed mobile apps with React Native + Expo integrated with REST APIs."
             ]
           }
         ]
       },
       "education": {
-        "title": "My Education",
+        "title": "Education and Training",
         "items": [
           {
-            "degree": "Multimedia Engineering",
+            "degree": "B.S. in Multimedia Engineering",
             "institution": "Nueva Granada Military University",
             "location": "Bogotá, Colombia",
-            "period": "2016 - 2021",
+            "period": "2023",
             "highlights": [
-              "Design and development of multimedia content",
-              "Integration of multimedia technologies"
+              "Training in design, development, and multimedia production",
+              "Technical foundation for frontend, visual systems, and interactive experiences"
             ]
           },
           {
-            "degree": "Back-End with Python Course",
+            "degree": "Backend Course with Python and Flask",
             "institution": "Colsubsidio + University of the Andes",
             "location": "Online",
             "period": "2024",
             "highlights": [
-              "Creation of APIs and RESTful services",
-              "Data CRUD with FastAPI and SQLAlchemy"
+              "Backend services and API fundamentals",
+              "Routing, data validation, and Flask app structure"
+            ]
+          },
+          {
+            "degree": "Node.js with MongoDB Courses",
+            "institution": "Complementary training",
+            "location": "Online",
+            "period": "2024 - 2026",
+            "highlights": [
+              "MongoDB modeling and CRUD operations",
+              "Frontend integration with server-side logic"
             ]
           }
-        ],
-        "projects": {
-          "title": "My Projects",
-          "items": [
-            {
-              "title": "SCORM Development for Adalid",
-              "description": "Freelance work for Adalid where multiple SCORM modules were programmed with Articulate Storyline following a defined graphic line.",
-              "technologies": [
-                "Articulate Storyline",
-                "JavaScript"
-              ],
-              "highlights": [
-                "Creation of interactive activities and assessments",
-                "Implementation of personalized educational content"
-              ]
-            }
-          ]
-        }
+        ]
+      },
+      "projects": {
+        "title": "Relevant Projects",
+        "items": [
+          {
+            "title": "Axxus App",
+            "description": "Real-estate mobile app built from scratch for project discovery, apartment reservations, and a guided purchase experience.",
+            "technologies": [
+              "React Native",
+              "Expo",
+              "TypeScript",
+              "AWS Cognito",
+              "AWS Amplify",
+              "Firebase Messaging"
+            ],
+            "highlights": [
+              "Functional UX and architecture ownership",
+              "REST backend integration",
+              "Advanced visual unit selector"
+            ]
+          },
+          {
+            "title": "SIGAPP - Mobile Migration",
+            "description": "Evolution of an operational productive-assets app into a friendlier, cross-company experience for all employees.",
+            "technologies": [
+              "React Native",
+              "Expo",
+              "TypeScript",
+              "Encrypted SQLite",
+              "NFC"
+            ],
+            "highlights": [
+              "Technology migration from legacy stack",
+              "Offline-first and sync workflows",
+              "OH&S, machinery, meals, and planning modules"
+            ]
+          }
+        ]
       }
     }
   },
+  "experienceSection": {
+    "title": "Professional Experience",
+    "subtitle": "How my frontend and mobile career has evolved",
+    "items": [
+      {
+        "position": "Mobile Developer",
+        "company": "Axxus",
+        "period": "May 2026 - Present",
+        "mode": "Hybrid",
+        "summary": "I work on the full mobile product build for Axxus, focused on real-estate projects and reservation flows.",
+        "highlights": [
+          "Functional and technical architecture definition",
+          "Implementation of authentication, navigation, and notifications",
+          "Alignment between visual assets and production behavior"
+        ]
+      },
+      {
+        "position": "Mobile Developer / Frontend",
+        "company": "SIGAPP - GTC Ingeniería",
+        "period": "2026 - Present",
+        "mode": "Product migration",
+        "summary": "I contribute to modernizing SIGAPP and expanding it from a leader-oriented tool to an app for the entire workforce.",
+        "highlights": [
+          "Migration from legacy stack to React Native + Expo",
+          "UX improvements for operational and administrative users",
+          "Support for safety, planning, and field operation modules"
+        ]
+      },
+      {
+        "position": "Front-End Developer",
+        "company": "Rab2b",
+        "period": "June 2025 - February 2026",
+        "mode": "Remote",
+        "summary": "I led component architecture initiatives and client delivery projects for international teams.",
+        "highlights": [
+          "Legacy migration to reusable Web Components",
+          "HubSpot modules and WordPress/Drupal custom implementations",
+          "AI-assisted design-to-code workflow standardization"
+        ]
+      },
+      {
+        "position": "Front-End Developer",
+        "company": "egroup Colombia",
+        "period": "September 2023 - June 2025",
+        "mode": "Bogotá, Colombia",
+        "summary": "I built web and mobile learning solutions for high-traffic educational products.",
+        "highlights": [
+          "Next.js application delivery for production platforms",
+          "Mobile app implementation with React Native",
+          "Collaboration with Git Flow, pull requests, and code reviews"
+        ]
+      }
+    ]
+  },
+  "mobileWork": {
+    "title": "Mobile Work and Case Studies",
+    "subtitle": "Recent work where I combine design, architecture, and implementation",
+    "responsibilitiesTitle": "Responsibilities",
+    "impactTitle": "Impact",
+    "studies": [
+      {
+        "title": "Axxus App",
+        "period": "May 2026 - Present",
+        "context": "Mobile product focused on real-estate projects, apartment reservation, and guided commercial journeys.",
+        "goal": "Build a strong product experience from scratch by connecting business goals, UX, and technical execution.",
+        "responsibilities": [
+          "Navigation and module architecture definition",
+          "Creation of visual assets and reusable app components",
+          "Authentication setup with Amazon Cognito and AWS Amplify",
+          "REST API integration and push-notification flows"
+        ],
+        "impact": [
+          "Scalable foundation for product evolution",
+          "Clearer discovery and reservation journeys for users",
+          "Better alignment between UI quality and business operation"
+        ],
+        "stack": [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "Cognito",
+          "Amplify",
+          "Firebase Messaging",
+          "React Native Skia"
+        ]
+      },
+      {
+        "title": "SIGAPP - Migration and Redesign",
+        "period": "2026 - Present",
+        "context": "Migration of a legacy productive-assets management app used in operational and field contexts.",
+        "goal": "Expand SIGAPP from a leaders-only operational tool into a friendlier product where all employees can find up-to-date work information.",
+        "responsibilities": [
+          "Technology migration support to React Native + Expo",
+          "Flow reorganization and UX improvements",
+          "Functional support for health/safety, planning, and meal workflows",
+          "Contribution to sync and offline operation guidelines"
+        ],
+        "impact": [
+          "Friendlier product experience for non-technical users",
+          "Better continuity in variable connectivity scenarios",
+          "Foundation ready for modular product growth"
+        ],
+        "stack": [
+          "React Native",
+          "Expo Router",
+          "TypeScript",
+          "SQLite",
+          "NFC",
+          "Local security"
+        ]
+      }
+    ]
+  },
+  "sigappEvolution": {
+    "title": "SIGAPP: Before and After",
+    "subtitle": "Visual comparison of product evolution during migration",
+    "beforeLabel": "Before (SIGAPP Legacy)",
+    "afterLabel": "After (New Experience)",
+    "items": [
+      {
+        "module": "Home and access flows",
+        "description": "This comparison temporarily uses the same image on both sides while new mockups and screenshots of the migrated version are being prepared.",
+        "beforeImage": "/projects/sigapp/screen-1.png",
+        "afterImage": "/projects/sigapp/screen-1.png"
+      },
+      {
+        "module": "Daily field operations",
+        "description": "The new experience focuses on simplifying operational tasks and making navigation clearer for all user profiles.",
+        "beforeImage": "/projects/sigapp/screen-2.png",
+        "afterImage": "/projects/sigapp/screen-2.png"
+      },
+      {
+        "module": "Planning workflows",
+        "description": "The migration goal is to improve usability and expand reach without losing critical capabilities from the current system.",
+        "beforeImage": "/projects/sigapp/screen-3.png",
+        "afterImage": "/projects/sigapp/screen-3.png"
+      },
+      {
+        "module": "Module detail views",
+        "description": "When your new screenshots are ready, this section is already prepared to replace each after image with the modernized version.",
+        "beforeImage": "/projects/sigapp/screen-4.png",
+        "afterImage": "/projects/sigapp/screen-4.png"
+      }
+    ]
+  },
   "projects": {
-    "title": "My Projects",
-    "subtitle": "Check out some of my recent work",
+    "title": "Featured Web Projects",
+    "subtitle": "Products and platforms where I contributed as a frontend developer",
     "viewMore": "View More on GitLab",
     "viewThisProject": "View this project on Github",
     "viewProject": "View Project",
@@ -247,6 +496,67 @@
       }
     }
   },
+  "stack": {
+    "title": "Technical Stack",
+    "subtitle": "Technologies I use to build web and mobile products",
+    "categories": [
+      {
+        "name": "Frontend Web",
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "SSR",
+          "Server Components",
+          "API Routes"
+        ]
+      },
+      {
+        "name": "Mobile",
+        "items": [
+          "React Native",
+          "Expo",
+          "Expo Router",
+          "AWS Cognito",
+          "AWS Amplify",
+          "Firebase Messaging",
+          "MMKV"
+        ]
+      },
+      {
+        "name": "Engineering",
+        "items": [
+          "REST APIs",
+          "Node.js",
+          "MongoDB",
+          "Git Flow",
+          "Jira",
+          "Docker",
+          "Vercel"
+        ]
+      }
+    ],
+    "backendTitle": "Backend experience and training",
+    "backendDescription": "My core profile is frontend/mobile, complemented by practical backend foundations to deliver complete product integrations.",
+    "backendTraining": [
+      {
+        "title": "Backend Course with Python and Flask",
+        "provider": "Colsubsidio + University of the Andes",
+        "focus": "Backend service fundamentals, routing, validation, and API structures."
+      },
+      {
+        "title": "Node.js with MongoDB",
+        "provider": "Complementary training",
+        "focus": "CRUD workflows, data modeling, and frontend integration patterns."
+      },
+      {
+        "title": "Backend in Next.js projects",
+        "provider": "Professional implementation",
+        "focus": "API routes and server-side functions for internal product logic and integrations."
+      }
+    ]
+  },
   "hobbies": {
     "title": "My Hobbies",
     "subtitle": "What I enjoy in my free time",
@@ -302,7 +612,7 @@
     "madeWith": "Made with",
     "about": {
       "title": "About Me",
-      "description": "Front-end developer specializing in creating beautiful and responsive web experiences with a passion for intuitive UI/UX design."
+      "description": "Frontend and mobile developer focused on product delivery, modern experiences, and scalable architecture."
     },
     "quickLinks": {
       "title": "Quick Links"

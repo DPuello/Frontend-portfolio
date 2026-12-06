@@ -25,51 +25,10 @@ const ResumeDownloadButton = dynamic(
   { ssr: false, loading: () => <Button disabled>Loading...</Button> },
 );
 
-// Define our skills data structure with descriptions
-const skills = [
-  {
-    name: "React",
-    description:
-      "Building interactive UI components and managing application state",
-  },
-  {
-    name: "Next.js",
-    description:
-      "Server-side rendering and static site generation for React applications",
-  },
-  {
-    name: "TypeScript",
-    description:
-      "Type safety and enhanced developer experience for JavaScript projects",
-  },
-  {
-    name: "JavaScript",
-    description:
-      "Core web programming language for interactive web experiences",
-  },
-  {
-    name: "HTML",
-    description: "Semantic markup for structuring web content",
-  },
-  {
-    name: "CSS",
-    description: "Styling and layout for visually appealing web interfaces",
-  },
-  {
-    name: "Tailwind CSS",
-    description: "Utility-first CSS framework for rapid UI development",
-  },
-  {
-    name: "UI/UX Design",
-    description:
-      "Creating intuitive, accessible, and aesthetically pleasing user experiences",
-  },
-  {
-    name: "Responsive Design",
-    description:
-      "Ensuring websites work beautifully across all devices and screen sizes",
-  },
-];
+type Skill = {
+  name: string;
+  description: string;
+};
 
 // Add this component for skill items with hover effects
 const SkillItem = ({
@@ -106,6 +65,7 @@ export function AboutSection() {
   const { t } = useTranslation("about");
   const { resolvedTheme } = useTheme();
   const isDark = resolvedTheme === "dark";
+  const skills = t("skillHighlights", [], true) as Skill[];
 
   return (
     <section className="py-16 w-full" id="about">
@@ -164,7 +124,7 @@ export function AboutSection() {
               {t("skills", "My Skills")}
             </h4>
             <div className="flex flex-wrap gap-2">
-              {skills.map((skill) => (
+              {skills.map((skill: Skill) => (
                 <SkillItem key={skill.name} skill={skill} />
               ))}
             </div>

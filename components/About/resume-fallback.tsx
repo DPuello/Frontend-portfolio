@@ -9,7 +9,7 @@ import { useTranslation } from "@/hooks/useTranslation";
 export const ResumeFallbackGenerator = () => {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const { t } = useTranslation("about");
+  const { t, locale } = useTranslation("about");
 
   const handleGenerateResume = async () => {
     try {
@@ -17,7 +17,7 @@ export const ResumeFallbackGenerator = () => {
       setError(null);
 
       // Call the server-side API endpoint to generate the PDF
-      const response = await fetch("/api/generate-resume");
+      const response = await fetch(`/api/generate-resume?locale=${locale}`);
 
       if (!response.ok) {
         throw new Error(`Server responded with status: ${response.status}`);
