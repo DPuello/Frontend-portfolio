@@ -1,0 +1,55 @@
+name: Auto-Apply on 1-Tap Phone Confirmation
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Action requested from Telegram (apply | next | skip)"
+        required: true
+        default: "apply"
+      candidate_index:
+        description: "Candidate index in pending.json"
+        required: true
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  execute-action:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Execute 1-tap job action
+        env:
+          ACTION: ${{ github.event.inputs.action }}
+          CANDIDATE_INDEX: ${{ github.event.inputs.candidate_index }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EMAIL_HOST: ${{ secrets.EMAIL_HOST }}
+          EMAIL_PORT: ${{ secrets.EMAIL_PORT }}
+          EMAIL_SECURE: ${{ secrets.EMAIL_SECURE }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+        run: node automation/job-hunter/run-apply.mjs
+
+      - name: Persist application log
+        run: |
+          git config user.name "job-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add automation/job-hunter/state/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(job-hunter): record application action"
+            git push
+          fi

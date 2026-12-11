@@ -15,28 +15,28 @@ export const cases = [
     id: "axxus",
     name: "Axxus",
     art: "axxus",
-    field: l("Proptech · Mobile", "Proptech · Móvil"),
+    field: l("Proptech · 0-to-1 Mobile", "Proptech · Móvil 0-a-1"),
     title: l(
       "From finding a home to reserving it.",
       "De explorar un hogar a reservarlo.",
     ),
     intro: l(
-      "A real estate app that connects project discovery, a visual apartment selector, and reservation flows in one mobile experience.",
-      "Una app inmobiliaria que conecta el descubrimiento de proyectos, un selector visual de apartamentos y el flujo de reserva.",
+      "Owned end-to-end mobile architecture for a real estate platform—pairing a custom React Native Skia unit selector with Cognito auth and booking flows.",
+      "Lideré la arquitectura móvil de punta a punta para una plataforma inmobiliaria—combinando un selector visual en Skia con autenticación Cognito y flujo de reserva.",
     ),
-    stack: ["React Native", "Expo", "Skia", "AWS"],
+    stack: ["React Native", "Expo Router", "Skia", "AWS Cognito", "Firebase"],
     points: [
       l(
-        "Built project discovery and project-specific reservation and payment flows. The Skia selector lets users explore units visually before choosing one.",
-        "Construí la exploración de proyectos y los flujos de reserva y pago definidos por cada proyecto. Con el selector en Skia, los usuarios pueden recorrer visualmente las unidades antes de elegir.",
+        "Architected project discovery, dynamic floorplan exploration in React Native Skia, and project-specific reservation and payment journeys from scratch.",
+        "Arquitecté desde cero la exploración de proyectos, el selector interactivo de unidades en React Native Skia y los flujos de reserva y pago por proyecto.",
       ),
       l(
-        "Implemented account recovery and authentication with Cognito and Amplify, REST API integration, push notifications, and local persistence.",
-        "Implementé recuperación de cuenta y autenticación con Cognito y Amplify, integración con APIs REST, notificaciones y persistencia local.",
+        "Integrated Amazon Cognito and AWS Amplify for authentication and account recovery, REST APIs, push notifications, and persistent local state.",
+        "Integré Amazon Cognito y AWS Amplify para autenticación y recuperación de cuenta, APIs REST, notificaciones push y persistencia local.",
       ),
       l(
-        "Used Expo Router to structure the app and validated mobile builds as part of development.",
-        "Estructuré la app con Expo Router y validé compilaciones móviles durante el desarrollo.",
+        "Structured scalable modular navigation with Expo Router and validated production release builds across mobile devices.",
+        "Estructuré la navegación modular con Expo Router y validé compilaciones móviles listas para producción.",
       ),
     ],
   },
@@ -45,26 +45,26 @@ export const cases = [
     name: "SIGAPP",
     art: "sigapp",
     field: l(
-      "Field operations · Modernization",
-      "Operación en campo · Modernización",
+      "Field operations · Offline-first",
+      "Operación en campo · Offline-first",
     ),
     title: l(
       "Fieldwork with intermittent connectivity.",
-      "Operación en campo con conectividad intermitente.",
+      "Operación en campo sin depender de red.",
     ),
     intro: l(
-      "Migration of an operational app to React Native and Expo, with simpler workflows and support for local data capture and sync.",
-      "Migración de una app operativa a React Native y Expo, con flujos más claros y soporte para captura local y sincronización.",
+      "Modernizing a legacy enterprise app to React Native + Expo with encrypted SQLite, NFC capture, and resilient sync for the entire workforce.",
+      "Modernización de una app empresarial legada a React Native + Expo con SQLite cifrado, lectura NFC y sincronización resiliente para toda la empresa.",
     ),
-    stack: ["React Native", "Expo", "SQLite", "NFC"],
+    stack: ["React Native", "Expo", "SQLite", "NFC", "TypeScript"],
     points: [
       l(
-        "Contributed to the migration and reorganized operational flows so the app could serve a wider range of employees.",
-        "Contribuí a la migración y a reorganizar los flujos operativos para ampliar el alcance de la app a más perfiles de empleados.",
+        "Redesigned operational flows to expand adoption from team leaders only to every employee across field and administrative roles.",
+        "Reorganizamos flujos operativos para ampliar el alcance del producto de solo líderes a todos los colaboradores en campo y administración.",
       ),
       l(
-        "Worked on safety, planning, and meal workflows, with support for NFC, local persistence, and synchronization.",
-        "Trabajé en flujos de seguridad y salud, planeación y alimentación, con soporte para NFC, persistencia local y sincronización.",
+        "Built occupational safety, machinery planning, and meal-delivery modules backed by encrypted local SQLite storage, NFC tags, and deterministic sync.",
+        "Desarrollé módulos de SST, planeación de maquinaria y alimentación respaldados por almacenamiento local cifrado en SQLite, NFC y sincronización.",
       ),
     ],
   },
@@ -73,28 +73,93 @@ export const cases = [
     name: "Rab2b",
     art: "rab2b",
     field: l(
-      "Web platforms · International team",
-      "Plataformas web · Equipo internacional",
+      "Web architecture · AI workflows",
+      "Arquitectura web · Flujos con IA",
     ),
     title: l(
       "A component library built to travel.",
-      "Una biblioteca de componentes para distintos sistemas.",
+      "Una biblioteca de componentes multi-plataforma.",
     ),
     intro: l(
-      "Migrated legacy UI into reusable Web Components for Vue and Pardot while delivering CMS work for international clients.",
-      "Migré interfaces legadas a Web Components reutilizables en Vue y Pardot, y entregué soluciones de CMS para clientes internacionales.",
+      "Led migration from legacy UI to portable Web Components across Vue and Pardot while introducing Figma MCP + Claude Code workflows for a remote US/international team.",
+      "Lideré la migración a Web Components portables entre Vue y Pardot e implementé flujos Figma MCP + Claude Code colaborando en inglés con equipo internacional.",
     ),
-    stack: ["Web Components", "HubSpot", "WordPress", "Drupal"],
+    stack: [
+      "Web Components",
+      "Figma MCP",
+      "Claude Code",
+      "HubSpot",
+      "WordPress",
+    ],
     points: [
       l(
-        "Led the migration to a vanilla JavaScript component library. Built more than 10 custom HubSpot modules, integrated HubDB, and developed custom WordPress and Drupal features.",
-        "Lideré la migración a una biblioteca en JavaScript nativo. Construí más de 10 módulos de HubSpot, integré HubDB y desarrollé soluciones para WordPress y Drupal.",
+        "Architected a framework-agnostic vanilla JS component library, built 10+ custom HubSpot/HubDB modules, and shipped 10+ live pages across four clients.",
+        "Arquitecté una librería agnóstica en JS nativo, construí más de 10 módulos en HubSpot/HubDB y publiqué más de 10 páginas para cuatro clientes.",
       ),
       l(
-        "Delivered at least 10 published landing pages across four clients. Introduced a Figma MCP and Claude Code workflow to standardize design-to-code tasks.",
-        "Entregué al menos 10 páginas publicadas para cuatro clientes. Implementé un flujo con Figma MCP y Claude Code para estandarizar el paso de diseño a código.",
+        "Standardized AI-assisted design-to-code delivery with Figma MCP and Claude Code, cutting handoff friction while collaborating daily in English.",
+        "Estandaricé la entrega diseño-a-código asistida por IA con Figma MCP y Claude Code, acelerando la entrega en colaboración diaria en inglés.",
       ),
     ],
+  },
+  {
+    id: "cintia",
+    name: "CintIA",
+    art: "cintia",
+    field: l(
+      "AI Product · Conversational UI",
+      "Producto IA · Interfaz Conversacional",
+    ),
+    title: l(
+      "Human-first conversational UI for AI support.",
+      "Interfaz conversacional para soporte impulsado por IA.",
+    ),
+    intro: l(
+      "Designed and built the frontend experience for an AI-powered customer support assistant—focused on guided intent routing, in-chat search, and answer quality feedback.",
+      "Diseñé y construí el frontend de un asistente de soporte con IA—enfocado en enrutamiento guiado por temas, búsqueda en historial y evaluación de respuestas.",
+    ),
+    stack: ["React", "Next.js", "TypeScript", "Conversational UX", "REST APIs"],
+    points: [
+      l(
+        "Built topic-guided conversation starters, access-control gates, real-time message states, and helpfulness rating loops to improve AI response quality.",
+        "Implementé selectores guiados de intención, control de acceso por plataforma, estados de lectura y métricas de utilidad por respuesta.",
+      ),
+      l(
+        "Added highlighted full-text conversation search with live match counters so users locate past AI answers in seconds.",
+        "Desarrollé búsqueda en conversaciones pasadas con resaltado y conteo de coincidencias en tiempo real.",
+      ),
+    ],
+  },
+] as const;
+
+export const impactSignals = [
+  {
+    value: l("4+ yrs", "+4 años"),
+    label: l(
+      "Shipping production web, mobile & XR",
+      "Producción en web, móvil y XR",
+    ),
+  },
+  {
+    value: l("10+", "+10"),
+    label: l(
+      "Live products & client launches",
+      "Productos y lanzamientos en vivo",
+    ),
+  },
+  {
+    value: l("AI-native", "IA aplicada"),
+    label: l(
+      "Figma MCP · Claude Code · AI UIs",
+      "Figma MCP · Claude Code · UIs de IA",
+    ),
+  },
+  {
+    value: l("UTC−5 · EN/ES", "UTC−5 · EN/ES"),
+    label: l(
+      "Remote US/global team experience",
+      "Experiencia remota internacional",
+    ),
   },
 ] as const;
 
@@ -206,22 +271,24 @@ export const career = [
 
 export const capabilities = [
   {
-    name: l("Product frontend", "Frontend de producto"),
+    name: l("AI-augmented engineering", "Ingeniería asistida por IA"),
     detail:
-      "React · Next.js · TypeScript · Vue · Web Components · Tailwind CSS · SSR",
+      "Figma MCP · Claude Code · Codex · OpenCode · Conversational UI · Design-to-Code",
   },
   {
-    name: l("Mobile & integrations", "Móvil e integraciones"),
+    name: l("Product frontend & backend", "Frontend de producto y backend"),
     detail:
-      "React Native · Expo · Skia · Cognito · Amplify · Firebase · SQLite · REST",
+      "React · Next.js (App Router/SSR) · TypeScript · GraphQL · Zustand · React Query · Web Components · Vue · Tailwind · Node.js · MongoDB · Python/Flask",
   },
   {
-    name: l("Delivery & AI workflows", "Entrega y flujos con IA"),
-    detail: "Figma MCP · Codex · Claude Code · Jira · Git · Jest · Playwright",
+    name: l("Mobile, cloud & XR", "Móvil, cloud y XR"),
+    detail:
+      "React Native · Expo Router · Skia · SecureStore · AWS Cognito · Amplify · Firebase · Encrypted SQLite · NFC · Unity · REST",
   },
   {
-    name: l("Content platforms", "Plataformas de contenido"),
-    detail: "HubSpot · HubDB · WordPress · Drupal · Pardot · SCORM",
+    name: l("Quality & content systems", "Calidad y plataformas"),
+    detail:
+      "Jest · Playwright · Git Flow · Jira · HubSpot · HubDB · WordPress · Drupal · SCORM",
   },
 ] as const;
 
@@ -231,19 +298,19 @@ export const copy = {
     skip: "Skip to content",
     contact: "Get in touch",
     brand: "Portfolio home",
-    availability: "Open to remote roles",
-    role: "Product engineer · Frontend & mobile",
+    availability: "Open to remote roles · US / LATAM (UTC−5)",
+    role: "AI-Augmented Product Engineer · Web & Mobile",
     hero: ["My career in", "three worlds."],
     nameLead: "I’m Juan Daniel Castañeda Puello.",
     intro:
-      "I turn complex workflows into web and mobile products people can use, from interactive property search to software for field teams.",
+      "I own web and mobile products from architecture to release—combining React, Next.js, and React Native Skia with AI-assisted workflows (Figma MCP, Claude Code) and conversational interfaces.",
     viewWork: "Explore my work",
     cv: "Download CV",
     location: "Bogotá, Colombia · UTC−5",
     workLabel: "Selected work",
     workTitle: "Software in action.",
     workIntro:
-      "How I handled product decisions, interface architecture, and integrations across real estate, field operations, and web platforms.",
+      "Product ownership, interface architecture, AI workflows, and real-world integrations across proptech, field operations, and international web platforms.",
     readCase: "Read case study",
     contribution: "My contribution",
     archiveLabel: "More projects",
@@ -251,19 +318,20 @@ export const copy = {
     experienceLabel: "Career",
     experienceTitle: "Experience.",
     experienceIntro:
-      "From interactive learning and XR to remote collaboration and product engineering.",
+      "From interactive learning and XR to remote international collaboration, AI-accelerated delivery, and 0-to-1 product engineering.",
     aboutLabel: "About me",
-    aboutTitle: "Engineer by training. Builder by practice.",
+    aboutTitle: "Engineer by training. Product builder in the AI era.",
     about:
-      "I’m a multimedia engineer with 4+ years of professional experience. I bring interface design, software architecture and integrations together, and use AI-assisted workflows for design-to-code, implementation and review.",
-    degree: "Multimedia Engineering · Universidad Militar Nueva Granada, 2023",
+      "I’m a Multimedia Engineer with 4+ years of production experience across React, Next.js, and React Native, backed by Node.js/MongoDB and Python/Flask foundations. Beyond writing components, I design product architecture, integrate cloud/offline systems, and leverage AI tooling (Figma MCP, Claude Code, Codex) to ship higher-quality software faster.",
+    degree:
+      "B.S. in Multimedia Engineering · Universidad Militar Nueva Granada (2023) · Backend: Uniandes (Python/Flask) & Node.js/MongoDB",
     languages:
-      "Native Spanish · Technical English and experience collaborating with international teams",
+      "Native Spanish · Professional English (remote collaboration with international teams)",
     creative: "Creative portfolio",
     contactLabel: "Remote opportunities",
-    contactTitle: "Let’s build something people will use.",
+    contactTitle: "Let’s build high-leverage products.",
     contactBody:
-      "I’m exploring remote Product Engineer, Frontend Engineer, and React Native roles.",
+      "Available for remote Product Engineer, Senior/Mid Frontend Engineer, React Native Mobile Engineer, and AI Interface Engineer roles.",
     email: "Email me",
     footer: "Designed and built by Juan Daniel Castañeda Puello",
     back: "Back to top",
@@ -278,19 +346,19 @@ export const copy = {
     skip: "Ir al contenido",
     contact: "Hablemos",
     brand: "Inicio del portafolio",
-    availability: "Disponible para trabajo remoto",
-    role: "Ingeniería de producto · Frontend y móvil",
+    availability: "Disponible remoto · US / LATAM (UTC−5)",
+    role: "Ingeniero de Producto · Web, Móvil e IA",
     hero: ["Mi recorrido en", "tres mundos."],
     nameLead: "Soy Juan Daniel Castañeda Puello.",
     intro:
-      "Convierto flujos complejos en productos web y móviles fáciles de usar, desde la búsqueda interactiva de vivienda hasta software para equipos en campo.",
+      "Construyo productos web y móviles de punta a punta—combinando React, Next.js y React Native Skia con flujos asistidos por IA (Figma MCP, Claude Code) e interfaces conversacionales.",
     viewWork: "Explorar proyectos",
     cv: "Descargar CV",
     location: "Bogotá, Colombia · UTC−5",
     workLabel: "Proyectos destacados",
     workTitle: "Software en acción.",
     workIntro:
-      "Decisiones de producto, arquitectura de interfaces e integraciones en proyectos inmobiliarios, de operación en campo y plataformas web.",
+      "Decisiones de producto, arquitectura de interfaces, flujos con IA e integraciones reales en proptech, operación en campo y plataformas internacionales.",
     readCase: "Leer caso de estudio",
     contribution: "Mi aporte",
     archiveLabel: "Más proyectos",
@@ -298,20 +366,20 @@ export const copy = {
     experienceLabel: "Trayectoria",
     experienceTitle: "Experiencia.",
     experienceIntro:
-      "Desde el aprendizaje interactivo y la realidad extendida hasta la colaboración remota y la ingeniería de producto.",
+      "Desde aprendizaje interactivo y XR hasta trabajo remoto internacional, entrega acelerada con IA e ingeniería de producto 0-a-1.",
     aboutLabel: "Sobre mí",
-    aboutTitle: "Ingeniero multimedia, enfocado en producto.",
+    aboutTitle: "Ingeniero multimedia. Constructor de producto en la era IA.",
     about:
-      "Soy ingeniero multimedia con más de cuatro años de experiencia profesional. Conecto diseño de interfaces, arquitectura e integraciones. Uso IA para llevar diseños a código, implementar y revisar cambios.",
+      "Soy Ingeniero en Multimedia con más de 4 años de experiencia en producción con React, Next.js y React Native, complementado con bases backend en Node.js/MongoDB y Python/Flask. Más allá de maquetar pantallas, diseño arquitectura de producto, integro sistemas cloud/offline y uso flujos de IA (Figma MCP, Claude Code, Codex) para entregar software con mayor velocidad y criterio.",
     degree:
-      "Ingeniería en Multimedia · Universidad Militar Nueva Granada, 2023",
+      "Ingeniería en Multimedia · Universidad Militar Nueva Granada (2023) · Backend: Uniandes (Python/Flask) y Node.js/MongoDB",
     languages:
-      "Español nativo · Inglés técnico y experiencia colaborando con equipos internacionales",
+      "Español nativo · Inglés técnico y experiencia colaborando en remoto con equipos internacionales",
     creative: "Portafolio creativo",
     contactLabel: "Oportunidades remotas",
-    contactTitle: "Construyamos algo que la gente use.",
+    contactTitle: "Construyamos productos de alto impacto.",
     contactBody:
-      "Busco oportunidades remotas en ingeniería de producto, frontend o React Native.",
+      "Disponible para roles remotos como Product Engineer, Frontend Engineer, React Native Engineer o AI Interface Engineer.",
     email: "Escríbeme",
     footer: "Diseñado y desarrollado por Juan Daniel Castañeda Puello",
     back: "Volver arriba",

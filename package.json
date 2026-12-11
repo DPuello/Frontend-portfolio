@@ -7,7 +7,8 @@
     "build:mfe-for-next": "npm run build -ws -- --env nextPath=../mi-next-app/public/mfe",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint . --ext .ts,.tsx -c .eslintrc.json --fix"
+    "lint": "eslint . --ext .ts,.tsx -c .eslintrc.json --fix",
+    "generate:cv": "node scripts/generate-cv.mjs"
   },
   "dependencies": {
     "@formatjs/intl-localematcher": "^0.6.1",

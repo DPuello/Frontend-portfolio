@@ -284,6 +284,31 @@
   color: #a1eccd;
 }
 
+.signal-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 18px 0 28px;
+  border-top: 1px solid var(--line);
+}
+.signal-strip div {
+  padding: 14px 16px;
+  background: #171f2b;
+  border: 1px solid var(--line);
+}
+.signal-strip dt {
+  color: var(--accent);
+  font: 650 clamp(17px, 1.5vw, 22px)/1.15 var(--mono);
+  letter-spacing: -0.04em;
+}
+.signal-strip dd {
+  margin: 6px 0 0;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
 .journey {
   --map-border: #4a4f65;
   border: 1px solid var(--map-border);
@@ -585,7 +610,8 @@
   opacity: 0.86;
 }
 .case-art--sigapp,
-.case-art--rab2b {
+.case-art--rab2b,
+.case-art--cintia {
   display: grid;
   place-items: center;
   border-bottom: 1px solid var(--line);
@@ -598,8 +624,23 @@
   --diagram: #f0c1a4;
   background: radial-gradient(ellipse at center, #4c3429, #2d231e 80%);
 }
+.case-art--cintia {
+  --diagram: #b9c8ff;
+  background: radial-gradient(ellipse at center, #293352, #171e30 78%);
+}
+.case-card--cintia {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+}
+.case-card--cintia .case-art--cintia {
+  border-bottom: 0;
+  border-right: 1px solid var(--line);
+  padding: 20px;
+}
 .case-art--sigapp::before,
-.case-art--rab2b::before {
+.case-art--rab2b::before,
+.case-art--cintia::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -1080,9 +1121,18 @@
   .case-layout {
     grid-template-columns: 1fr;
   }
-  .case-card--axxus {
+  .case-card--axxus,
+  .case-card--cintia {
     display: block;
     min-height: auto;
+  }
+  .case-card--cintia .case-art--cintia {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .signal-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-bottom: 22px;
   }
   .case-art--axxus {
     min-height: clamp(248px, 58vw, 410px);
@@ -1181,6 +1231,9 @@
 }
 .case-card--rab2b {
   --accent: #e6b9fd;
+}
+.case-card--cintia {
+  --accent: #b9c8ff;
 }
 .about-intro .kicker,
 .archive-body .kicker {

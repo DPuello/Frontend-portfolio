@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 import Image from "next/image";
 
 import {
@@ -7,6 +8,7 @@ import {
   career,
   cases,
   copy,
+  impactSignals,
   profile,
   type PortfolioLocale,
 } from "./content";
@@ -27,8 +29,9 @@ function Icon({ name }: { name: IconName }) {
     plus: "M12 5v14M5 12h14",
     mail: "M3 5h18v14H3zM3 6l9 7 9-7",
   };
+
   return (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
+    <svg aria-hidden="true" viewBox="0 0 24 24">
       <path d={paths[name]} />
     </svg>
   );
@@ -73,6 +76,24 @@ const diagrams = {
       "Entrega",
     ],
   },
+  cintia: {
+    en: [
+      "Topic routing",
+      "Conversational UI",
+      "Search & feedback",
+      "Intent gates",
+      "Live chat state",
+      "Quality loop",
+    ],
+    es: [
+      "Enrutamiento",
+      "UI conversacional",
+      "Búsqueda y feedback",
+      "Selección guiada",
+      "Estado en vivo",
+      "Evaluación IA",
+    ],
+  },
 };
 
 function CaseArt({
@@ -84,17 +105,18 @@ function CaseArt({
 }) {
   if (art === "axxus") {
     const images = ["axxus-discovery", "axxus-floorplan", "axxus-project"];
+
     return (
       <div className="case-art case-art--axxus">
         {images.map((image, i) => (
-          <div className={`phone phone--${i + 1}`} key={image}>
+          <div key={image} className={`phone phone--${i + 1}`}>
             <Image
-              src={`/portfolio/${image}.webp`}
+              unoptimized
               alt={copy[locale].axxusAlt[i]}
-              width={435}
               height={960}
               sizes="(max-width: 600px) 30vw, 230px"
-              unoptimized
+              src={`/portfolio/${image}.webp`}
+              width={435}
             />
           </div>
         ))}
@@ -103,14 +125,15 @@ function CaseArt({
   }
 
   const items = diagrams[art][locale];
+
   return (
     <div className={`case-art case-art--${art}`}>
       <div className="case-diagram">
         {items.slice(0, 3).map((label, i) => (
-          <div className="case-node" key={label}>
+          <div key={label} className="case-node">
             <span
-              className={`case-node-icon case-node-icon--${i}`}
               aria-hidden="true"
+              className={`case-node-icon case-node-icon--${i}`}
             >
               <i />
               <i />
@@ -129,6 +152,7 @@ export function portfolioMetadata(locale: PortfolioLocale): Metadata {
   const text = copy[locale];
   const title = `${profile.name} | ${locale === "en" ? "Product Engineer" : "Ingeniería de producto"}`;
   const path = locale === "en" ? "/" : "/es";
+
   return {
     title,
     description: text.intro,
@@ -174,11 +198,11 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
         <header className="site-header">
           <div className="site-header-inner wrap">
             <a
+              aria-label={text.brand}
               className="site-brand"
               href={locale === "en" ? "/" : "/es"}
-              aria-label={text.brand}
             >
-              <span className="brand-mark" aria-hidden="true">
+              <span aria-hidden="true" className="brand-mark">
                 <span />
                 <span />
                 <span />
@@ -188,10 +212,10 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
               </span>
             </a>
             <nav
-              className="site-nav"
               aria-label={
                 locale === "en" ? "Main navigation" : "Navegación principal"
               }
+              className="site-nav"
             >
               {navIds.map((id, i) => (
                 <a key={id} href={`#${id}`}>
@@ -202,11 +226,11 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </nav>
             <div className="site-actions">
               <a
+                aria-label={locale === "en" ? "Español" : "English"}
                 className="locale-link"
                 href={locale === "en" ? "/es" : "/"}
                 hrefLang={locale === "en" ? "es" : "en"}
                 lang={locale === "en" ? "es" : "en"}
-                aria-label={locale === "en" ? "Español" : "English"}
               >
                 {locale === "en" ? "ES" : "EN"}
               </a>
@@ -220,7 +244,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
 
         <main id="main-content" tabIndex={-1}>
           <ViewportMotion />
-          <section className="hero" aria-labelledby="hero-title">
+          <section aria-labelledby="hero-title" className="hero">
             <div className="hero-content wrap">
               <div className="hero-copy">
                 <div>
@@ -240,7 +264,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                       {text.viewWork}
                       <Icon name="down" />
                     </a>
-                    <a className="action secondary" href={resume} download>
+                    <a download className="action secondary" href={resume}>
                       {text.cv}
                       <Icon name="download" />
                     </a>
@@ -258,13 +282,26 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                   {text.availability}
                 </span>
               </div>
+              <dl
+                aria-label={
+                  locale === "en" ? "Profile highlights" : "Resumen del perfil"
+                }
+                className="signal-strip"
+              >
+                {impactSignals.map((item) => (
+                  <div key={item.value.en}>
+                    <dt>{item.value[locale]}</dt>
+                    <dd>{item.label[locale]}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </section>
 
           <section
+            aria-labelledby="work-title"
             className="section work-section wrap voxel-section"
             id="projects"
-            aria-labelledby="work-title"
           >
             <div className="section-head">
               <div>
@@ -276,9 +313,9 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             <div className="case-layout">
               {cases.map((project) => (
                 <article
-                  id={project.id}
-                  className={`case-card case-card--${project.art}`}
                   key={project.id}
+                  className={`case-card case-card--${project.art}`}
+                  id={project.id}
                 >
                   <CaseArt art={project.art} locale={locale} />
                   <div className="case-body">
@@ -290,10 +327,10 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                     <h3>{project.title[locale]}</h3>
                     <p>{project.intro[locale]}</p>
                     <ul
-                      className="tag-list"
                       aria-label={
                         locale === "en" ? "Technologies" : "Tecnologías"
                       }
+                      className="tag-list"
                     >
                       {project.stack.map((item) => (
                         <li key={item}>{item}</li>
@@ -305,7 +342,9 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                           ? "bow"
                           : project.art === "sigapp"
                             ? "cartridge"
-                            : "signal"
+                            : project.art === "cintia"
+                              ? "camera"
+                              : "signal"
                       }
                       label={text.readCase}
                       name={text.readCase + " — " + project.name}
@@ -337,25 +376,25 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                 <ProjectShelf locale={locale}>
                   {archive.map((project) => (
                     <article
+                      key={project.name}
+                      className={`archive-card${"image" in project ? " archive-card--image" : ""}`}
                       id={
                         project.name === "Universidad de La Sabana"
                           ? "immersive"
                           : undefined
                       }
-                      key={project.name}
-                      className={`archive-card${"image" in project ? " archive-card--image" : ""}`}
                     >
                       {"image" in project && (
                         <div
                           className={`archive-image archive-image--${project.image}`}
                         >
                           <Image
-                            src={`/portfolio/${project.image}.webp`}
+                            unoptimized
                             alt=""
-                            width={640}
                             height={370}
                             sizes="(max-width: 620px) 90vw, (max-width: 950px) 44vw, 28vw"
-                            unoptimized
+                            src={`/portfolio/${project.image}.webp`}
+                            width={640}
                           />
                         </div>
                       )}
@@ -372,9 +411,9 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
           </section>
 
           <section
+            aria-labelledby="experience-title"
             className="section experience-section voxel-section"
             id="experience"
-            aria-labelledby="experience-title"
           >
             <div className="wrap">
               <div className="section-head">
@@ -401,19 +440,19 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
           </section>
 
           <section
+            aria-labelledby="about-title"
             className="section about-section wrap voxel-section"
             id="about"
-            aria-labelledby="about-title"
           >
             <div className="about-intro">
               <div className="portrait">
                 <Image
-                  src="/portfolio/juan.webp"
+                  unoptimized
                   alt={profile.name}
-                  width={360}
                   height={395}
                   sizes="(max-width: 650px) 144px, 232px"
-                  unoptimized
+                  src="/portfolio/juan.webp"
+                  width={360}
                 />
               </div>
               <div>
@@ -451,9 +490,9 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
           </section>
 
           <section
+            aria-labelledby="contact-title"
             className="contact-section wrap voxel-section"
             id="contact"
-            aria-labelledby="contact-title"
           >
             <div className="contact-panel">
               <div>

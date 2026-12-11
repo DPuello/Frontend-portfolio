@@ -76,32 +76,31 @@
       }
     ],
     "resumeContent": {
-      "jobTitle": "Desarrollador Frontend y Mobile",
-      "aboutTitle": "Sobre Mí",
-      "about": "Desarrollador Frontend con más de 4 años de experiencia construyendo productos web y móviles con React, Next.js, React Native y TypeScript. Experiencia en arquitectura de componentes, integración de APIs REST, autenticación, performance y flujos de trabajo diseño-a-código asistidos por IA.",
+      "jobTitle": "Ingeniero de Producto · Web, Móvil e IA",
+      "aboutTitle": "Perfil Profesional",
+      "about": "Ingeniero en Multimedia con más de 4 años de experiencia construyendo productos web y móviles de alto impacto con React, Next.js, React Native y TypeScript. Especializado en arquitectura de producto 0-a-1, integraciones cloud/offline, interfaces conversacionales con IA y flujos de ingeniería asistida por IA (Figma MCP, Claude Code, Codex) en equipos remotos internacionales.",
       "skills": {
         "title": "Habilidades Técnicas",
-        "frontend": "Frontend y Mobile",
+        "frontend": "Producto, Móvil e IA",
         "items": [
           "React",
           "Next.js",
           "TypeScript",
-          "JavaScript",
           "React Native",
-          "Expo",
+          "Expo Router",
+          "React Native Skia",
+          "Web Components",
           "Tailwind CSS",
-          "SCSS",
-          "Node.js",
-          "MongoDB",
-          "Python",
-          "Flask",
-          "REST APIs",
-          "AWS Cognito",
-          "AWS Amplify",
+          "Figma MCP",
+          "Claude Code",
+          "Codex",
+          "AWS Cognito & Amplify",
           "Firebase Messaging",
-          "Git",
-          "Jira",
-          "Figma"
+          "SQLite / NFC",
+          "Node.js & MongoDB",
+          "Python & Flask",
+          "Jest & Playwright",
+          "Git Flow & Jira"
         ]
       },
       "experience": {
