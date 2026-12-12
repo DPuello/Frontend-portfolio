@@ -1,4 +1,34 @@
 {
-  "seenIds": [],
-  "lastRunAt": null
+  "seenIds": [
+    "remotive:2091165",
+    "remotive:2091137",
+    "remotive:2091136"
+  ],
+  "lastRunAt": "2026-12-12T06:13:34.278Z",
+  "lastDiagnostics": {
+    "remotive": {
+      "ok": true,
+      "count": 13
+    },
+    "himalayas": {
+      "ok": true,
+      "count": 20
+    },
+    "jobicy": {
+      "ok": true,
+      "count": 50
+    },
+    "arbeitnow": {
+      "ok": true,
+      "count": 14
+    },
+    "remoteok": {
+      "ok": true,
+      "count": 60
+    },
+    "greenhouse": {
+      "ok": true,
+      "count": 66
+    }
+  }
 }
