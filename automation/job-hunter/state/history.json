@@ -2,13 +2,16 @@
   "seenIds": [
     "remotive:2091165",
     "remotive:2091137",
-    "remotive:2091136"
+    "remotive:2091136",
+    "arbeitnow:remote-founding-product-engineer-ai-full-stack-322115",
+    "greenhouse:anthropic:5390966008",
+    "greenhouse:anthropic:5481096008"
   ],
-  "lastRunAt": "2026-12-12T06:13:34.278Z",
+  "lastRunAt": "2026-12-13T04:57:30.799Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 13
+      "count": 12
     },
     "himalayas": {
       "ok": true,
@@ -20,7 +23,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 14
+      "count": 24
     },
     "remoteok": {
       "ok": true,
