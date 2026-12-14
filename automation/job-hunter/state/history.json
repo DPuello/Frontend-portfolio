@@ -5,9 +5,12 @@
     "remotive:2091136",
     "arbeitnow:remote-founding-product-engineer-ai-full-stack-322115",
     "greenhouse:anthropic:5390966008",
-    "greenhouse:anthropic:5481096008"
+    "greenhouse:anthropic:5481096008",
+    "greenhouse:anthropic:5383114008",
+    "greenhouse:anthropic:5435665008",
+    "greenhouse:anthropic:5456453008"
   ],
-  "lastRunAt": "2026-12-13T04:57:30.799Z",
+  "lastRunAt": "2026-12-14T04:01:19.197Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
@@ -23,7 +26,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 24
+      "count": 15
     },
     "remoteok": {
       "ok": true,
