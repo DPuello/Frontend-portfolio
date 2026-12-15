@@ -15,13 +15,13 @@
 }
 
 .portfolio {
-  --paper: #f6f1ea;
-  --text: #c7cbd7;
-  --muted: #a7afc1;
-  --accent: #ffd197;
-  --line: #353c4f;
-  --ground: #121820;
-  --panel: #1b2330;
+  --paper: #fff2ce;
+  --text: #d4e8d4;
+  --muted: #a9c9bb;
+  --accent: #f3ce80;
+  --line: #446b60;
+  --ground: #143d43;
+  --panel: #205253;
   --mono: "JetBrains Mono", Consolas, monospace;
   --header-height: 72px;
   background: var(--ground);
@@ -87,8 +87,8 @@
   position: sticky;
   top: 0;
   z-index: 5;
-  background: #151b25;
-  border-bottom: 1px solid #333949;
+  background: #173c3d;
+  border-bottom: 3px solid #8c6743;
 }
 .site-header-inner {
   display: grid;
@@ -166,8 +166,7 @@
 
 .hero {
   border-bottom: 1px solid var(--line);
-  background: radial-gradient(ellipse at 82% 7%, #303654, transparent 45%),
-    radial-gradient(ellipse at 6% 28%, #32262f, transparent 36%), var(--ground);
+  background: #17697b;
 }
 
 .hero-copy {
@@ -544,7 +543,8 @@
 }
 .case-card {
   background: var(--panel);
-  border: 1px solid var(--line);
+  border: 2px solid #816445;
+  box-shadow: 5px 5px 0 #0e3438;
 }
 .case-card--axxus {
   grid-column: 1/-1;
@@ -609,6 +609,7 @@
   transform: translateX(24%) translateY(14%) rotate(13deg);
   opacity: 0.86;
 }
+.case-art--obra,
 .case-art--sigapp,
 .case-art--rab2b,
 .case-art--cintia {
@@ -619,6 +620,16 @@
 .case-art--sigapp {
   --diagram: #b3e8af;
   background: radial-gradient(ellipse at center, #253b32, #172a24 75%);
+}
+.case-art--obra {
+  --diagram: #f0d091;
+  background: #30251c;
+}
+.case-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-block: 0.25rem 0.8rem;
 }
 .case-art--rab2b {
   --diagram: #f0c1a4;
@@ -1239,3 +1250,4 @@
 .archive-body .kicker {
   color: #a1eccd;
 }
+

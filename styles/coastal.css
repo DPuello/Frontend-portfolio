@@ -1,0 +1,70 @@
+/* Coastal adventure journal */
+.portfolio {
+  --ground: #143d43;
+  --panel: #205253;
+  --line: #527a65;
+  --paper: #fff2ce;
+  --text: #e0ead5;
+  --muted: #bdd0b9;
+  --accent: #f3ce80;
+  background: #173f41;
+}
+.portfolio .wrap {
+  width: min(100% - clamp(32px, 7vw, 112px), 1440px);
+}
+.site-header {
+  background: #234b45;
+  border-bottom: 4px solid #a47543;
+  box-shadow: 0 4px 0 #173a37;
+}
+.site-brand {
+  letter-spacing: .04em;
+}
+.hero {
+  background: linear-gradient(90deg, #164b5aee, #164b5aa8 48%, #164b5a66), url('/portfolio/island-harbor.webp') center / cover;
+  border-bottom: 8px solid #a27b4a;
+}
+.hero .hero-copy {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(24px, 3vw, 45px) 0;
+}
+.hero h1, .section-head h2, .about-intro h2, .contact-panel h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -.045em;
+}
+.hero h1 {
+  text-shadow: 3px 4px 0 #173f41;
+}
+.hero h1 em { color: #f3ce80; text-shadow: 3px 4px 0 #173f41; }
+.hero .hero-intro {
+  color: #fff5d8;
+  text-shadow: 1px 2px 0 #173f41;
+}
+.action, .header-contact {
+  border: 2px solid #664725;
+  box-shadow: 3px 4px 0 #553a27;
+}
+.action.secondary {
+  background: #27534b;
+  border-color: #9d7b4b;
+}
+.case-card {
+  border: 3px solid #a27b4a;
+  box-shadow: 6px 6px 0 #0f3233;
+}
+.case-art--axxus { background: #795d42; }
+.case-art--sigapp { background: #315d4d; }
+.case-art--rab2b { background: #775747; }
+.case-art--cintia { background: #405a69; }
+.experience-section { background: #214d43; }
+.contact-panel {
+  background: #275c52;
+  border: 3px solid #a27b4a;
+  box-shadow: 6px 6px 0 #102f30;
+}
+@media (max-width: 700px) {
+  .hero {
+    background-position: 64% center;
+  }
+}

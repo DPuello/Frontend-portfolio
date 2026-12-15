@@ -37,8 +37,9 @@ function verifySignature({
     .update(payload)
     .digest("hex");
 
-  const a = Buffer.from(sig, "utf8");
-  const b = Buffer.from(expected, "utf8");
+  const encoder = new TextEncoder();
+  const a = encoder.encode(sig);
+  const b = encoder.encode(expected);
 
   if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) {
     return { ok: false, reason: "invalid_signature" };

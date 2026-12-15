@@ -2,6 +2,7 @@ import "@/styles/globals.css";
 import "@/styles/portfolio.css";
 import "@/styles/portfolio-motion.css";
 import "@/styles/arcade.css";
+import "@/styles/coastal.css";
 
 import type { Metadata, Viewport } from "next";
 
