@@ -21,9 +21,61 @@
   letter-spacing: .04em;
 }
 .hero {
-  background: linear-gradient(90deg, #164b5aee, #164b5aa8 48%, #164b5a66), url('/portfolio/island-harbor.webp') center / cover;
+  background: #216a78;
+  background-image: linear-gradient(150deg, #255f6d 25%, transparent 25%), linear-gradient(330deg, #255f6d 25%, transparent 25%);
+  background-size: 80px 80px;
   border-bottom: 8px solid #a27b4a;
 }
+
+.section-head { position: relative; }
+.section-head .voxel-object { position: absolute; right: 0; bottom: 100%; }
+.voxel-object {
+  position: relative; display: block; width: 150px; height: 130px; padding: 0;
+  color: #fff1c8; background: transparent; border: 0; cursor: pointer;
+  perspective: 500px; isolation: isolate;
+}
+.voxel-ground { position: absolute; left: 24px; bottom: 18px; width: 100px; height: 44px; background: #70a96b; transform: rotateX(58deg) rotateZ(-45deg); box-shadow: 7px 7px 0 #497a58, 12px 12px 0 #28534d; }
+.voxel-model { position: absolute; left: 50%; bottom: 43px; transform-style: preserve-3d; transform: rotateX(-18deg) rotateY(-35deg); }
+.voxel-block { position: absolute; width: var(--w); height: var(--h); transform-style: preserve-3d; background: var(--c); border: 1px solid #0002; }
+.voxel-block i { position: absolute; display: block; background: var(--c); }
+.voxel-block i:nth-child(1) { width: var(--d); height: 100%; left: 100%; top: 0; transform-origin: left; transform: rotateY(90deg); filter: brightness(.65); }
+.voxel-block i:nth-child(2) { width: 100%; height: var(--d); left: 0; bottom: 100%; transform-origin: bottom; transform: rotateX(90deg); filter: brightness(1.2); }
+.voxel-block i:nth-child(3) { width: 100%; height: 100%; transform: translateZ(calc(-1 * var(--d))); filter: brightness(.55); }
+.mill-base { --w: 44px; --h: 65px; --d: 35px; --c: #e7c992; left: -22px; bottom: 0; }
+.mill-roof { --w: 54px; --h: 12px; --d: 43px; --c: #a75645; left: -27px; bottom: 65px; }
+.mill-blades { position: absolute; left: 0; bottom: 41px; width: 6px; height: 6px; transform: translateZ(3px); transition: transform 1.5s cubic-bezier(.2,.7,.2,1); }
+.mill-blades i { position: absolute; width: 9px; height: 28px; left: -2px; bottom: 2px; background: #fff0c3; border: 2px solid #ae764d; transform-origin: 50% 100%; }
+.mill-blades i:nth-child(2) { transform: rotate(90deg); }.mill-blades i:nth-child(3) { transform: rotate(180deg); }.mill-blades i:nth-child(4) { transform: rotate(270deg); }
+.is-active .mill-blades { transform: translateZ(3px) rotate(720deg); }
+.light-base { --w: 46px; --h: 12px; --d: 40px; --c: #c6b693; left: -23px; bottom: 0; }
+.light-tower { --w: 26px; --h: 61px; --d: 24px; --c: #f4e3b5; left: -13px; bottom: 12px; }
+.light-lamp { --w: 22px; --h: 18px; --d: 20px; --c: #f1b956; left: -11px; bottom: 73px; }
+.light-roof { --w: 32px; --h: 9px; --d: 29px; --c: #ba6652; left: -16px; bottom: 91px; }
+.light-beam { position: absolute; bottom: 76px; left: 15px; width: 0; height: 30px; opacity: 0; background: #ffeb9b99; clip-path: polygon(0 43%,100% 0,100% 100%,0 57%); transition: width .4s, opacity .4s; }
+.is-active .light-beam { width: 75px; opacity: 1; }
+.is-active .light-lamp { filter: brightness(1.5); box-shadow: 0 0 18px #ffe58a; }
+.chest-body { --w: 58px; --h: 31px; --d: 35px; --c: #a56a3d; left: -29px; bottom: 0; border: 4px solid #75472d; }
+.chest-lid { position: absolute; left: 0; bottom: 31px; transform-origin: center bottom; transform-style: preserve-3d; transition: transform .5s; }
+.chest-top { --w: 62px; --h: 14px; --d: 37px; --c: #c58a4c; left: -31px; bottom: 0; border: 3px solid #75472d; }
+.is-active .chest-lid { transform: rotateX(-70deg); }
+.chest-glow { position: absolute; bottom: 22px; left: -6px; color: #ffe78c; opacity: 0; transform: translateY(0); transition: .5s; }
+.is-active .chest-glow { opacity: 1; transform: translateY(-22px); }
+.scope-stand { --w: 10px; --h: 48px; --d: 10px; --c: #ad794b; left: -5px; bottom: 0; }
+.scope-head { position: absolute; bottom: 48px; left: 0; transform-style: preserve-3d; transform: rotate(-25deg); transition: transform .6s; }
+.scope-tube { --w: 48px; --h: 15px; --d: 15px; --c: #d5a45d; left: -24px; bottom: 0; }
+.scope-lens { --w: 9px; --h: 21px; --d: 19px; --c: #75b5bc; left: 20px; bottom: -3px; }
+.is-active .scope-head { transform: rotate(-47deg); }
+.scope-star { position: absolute; left: 48px; bottom: 78px; color: #f8e2a1; opacity: 0; transition: opacity .4s; }
+.is-active .scope-star { opacity: 1; }
+.case-art--axxus { display: grid; place-items: center; }
+.voxel-buildings { display: flex; align-items: end; gap: 18px; transform: skewY(-10deg); }
+.voxel-buildings i { width: 55px; height: 115px; display: block; background: repeating-linear-gradient(0deg, #dbb675 0 12px, #596f69 12px 20px); border: 5px solid #a07952; box-shadow: 12px -8px 0 #cfad7a, 16px 0 0 #735640; }
+.voxel-buildings i:nth-child(2) { height: 170px; }.voxel-buildings i:nth-child(3) { height: 90px; }
+.voxel-hint { position: absolute; bottom: 0; left: 0; right: 0; font: 600 10px/1.2 var(--mono); opacity: .8; }
+.voxel-object:hover .voxel-model { filter: brightness(1.12); }
+.contact-panel .voxel-object { float: right; margin: -35px 0 0 20px; }
+@media (max-width: 700px) { .section-head .voxel-object { position: relative; right: auto; bottom: auto; margin-left: auto; margin-top: -20px; } }
+@media (prefers-reduced-motion: reduce) { .voxel-object * { transition-duration: 0s !important; } }
 .hero .hero-copy {
   position: relative;
   isolation: isolate;
@@ -37,6 +89,10 @@
   text-shadow: 3px 4px 0 #173f41;
 }
 .hero h1 em { color: #f3ce80; text-shadow: 3px 4px 0 #173f41; }
+.section-head h2, .about-intro h2, .contact-panel h2 { color: #fff2ce; }
+.signal-strip { width: 100%; }
+.signal-strip > div { min-width: 0; }
+.signal-strip dt { overflow-wrap: anywhere; }
 .hero .hero-intro {
   color: #fff5d8;
   text-shadow: 1px 2px 0 #173f41;
@@ -58,6 +114,15 @@
 .case-art--rab2b { background: #775747; }
 .case-art--cintia { background: #405a69; }
 .experience-section { background: #214d43; }
+.work-section, .about-section { position: relative; }
+.work-section::before, .about-section::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: repeating-linear-gradient(90deg, #8b6b46 0 28px, #6b513b 28px 32px); }
+.archive-card, .experience-list li, .skills-grid > div { border-color: #668365; }
+.archive-card { background: #28534c; box-shadow: 4px 4px 0 #123634; }
+.experience-list li { transition: background .2s, transform .2s; }
+.experience-list li:hover { background: #315f50; transform: translateX(6px); }
+.gesture-trigger { border-radius: 2px; box-shadow: 3px 3px 0 #173731; }
+.gesture-trigger:hover { filter: brightness(1.12); }
+.voxel-object:focus-visible { outline: 3px solid #ffe5a0; outline-offset: 4px; }
 .contact-panel {
   background: #275c52;
   border: 3px solid #a27b4a;

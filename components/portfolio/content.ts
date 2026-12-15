@@ -10,10 +10,16 @@ export const profile = {
   url: "https://frontend-portfolio-weld.vercel.app",
 };
 
+export const appStoreLinks = {
+  axxus: "https://apps.apple.com/co/app/axxus/id6804833763",
+  obra: "https://apps.apple.com/us/app/axxus-obra/id6832607489",
+};
+
 export const cases = [
   {
     id: "axxus",
-    name: "Axxus",
+    name: "Axxus Urban Intelligence",
+    appStore: appStoreLinks.axxus,
     art: "axxus",
     field: l("Proptech · 0-to-1 Mobile", "Proptech · Móvil 0-a-1"),
     title: l(
@@ -35,14 +41,33 @@ export const cases = [
         "Integré Amazon Cognito y AWS Amplify para autenticación y recuperación de cuenta, APIs REST, notificaciones push y persistencia local.",
       ),
       l(
-        "Structured scalable modular navigation with Expo Router and validated production release builds across mobile devices.",
-        "Estructuré la navegación modular con Expo Router y validé compilaciones móviles listas para producción.",
+        "Develop features for production and manage iOS and Android releases through App Store Connect and Google Play Console.",
+        "Desarrollo funcionalidades para producción y gestiono los lanzamientos de iOS y Android en App Store Connect y Google Play Console.",
+      ),
+    ],
+  },
+  {
+    id: "axxus-obra",
+    name: "Axxus Obra",
+    art: "obra",
+    appStore: appStoreLinks.obra,
+    field: l("Construction · Mobile releases", "Construcción · Publicación móvil"),
+    title: l("Safety forms that work offline.", "Formularios de seguridad sin conexión."),
+    intro: l(
+      "A mobile tool for construction crews to complete safety forms, attach photo and video evidence, and sync submissions when connectivity returns.",
+      "Herramienta para que los equipos de obra diligencien formatos de SST, adjunten evidencias en foto y video y sincronicen los envíos al recuperar señal.",
+    ),
+    stack: ["iOS", "Android", "App Store Connect", "Google Play Console"],
+    points: [
+      l(
+        "Develop features for production and manage mobile app publishing and deployments.",
+        "Desarrollo funcionalidades para producción y gestiono la publicación y los despliegues móviles.",
       ),
     ],
   },
   {
     id: "sigapp",
-    name: "SIGAPP",
+    name: "GTC App · SIGAPP",
     art: "sigapp",
     field: l(
       "Field operations · Offline-first",
@@ -134,6 +159,10 @@ export const cases = [
 
 export const impactSignals = [
   {
+    value: l("2 apps", "2 apps"),
+    label: l("Published for iOS and Android", "Publicadas para iOS y Android"),
+  },
+  {
     value: l("4+ yrs", "+4 años"),
     label: l(
       "Shipping production web, mobile & XR",
@@ -141,21 +170,14 @@ export const impactSignals = [
     ),
   },
   {
-    value: l("10+", "+10"),
+    value: l("Store releases", "Lanzamientos"),
     label: l(
-      "Live products & client launches",
-      "Productos y lanzamientos en vivo",
+      "App Store Connect · Google Play Console",
+      "App Store Connect · Google Play Console",
     ),
   },
   {
-    value: l("AI-native", "IA aplicada"),
-    label: l(
-      "Figma MCP · Claude Code · AI UIs",
-      "Figma MCP · Claude Code · UIs de IA",
-    ),
-  },
-  {
-    value: l("UTC−5 · EN/ES", "UTC−5 · EN/ES"),
+    value: l("English B1", "Inglés B1"),
     label: l(
       "Remote US/global team experience",
       "Experiencia remota internacional",
@@ -233,8 +255,8 @@ export const career = [
     period: l("May 2026 — Present", "May 2026 — Actualidad"),
     role: l("Mobile Developer", "Desarrollador móvil"),
     summary: l(
-      "Real estate discovery, booking and payments, Skia selector, Cognito authentication, REST APIs and notifications.",
-      "Exploración inmobiliaria, reserva y pagos, selector con Skia, autenticación con Cognito, APIs REST y notificaciones.",
+      "Develop production features and manage iOS and Android releases for Axxus Urban Intelligence and Axxus Obra. Build real estate discovery, unit selection with Skia, booking and payments.",
+      "Desarrollo funcionalidades para producción y gestiono lanzamientos de iOS y Android para Axxus Urban Intelligence y Axxus Obra. Construyo flujos de exploración, selección con Skia, reserva y pagos.",
     ),
   },
   {
@@ -298,12 +320,12 @@ export const copy = {
     skip: "Skip to content",
     contact: "Get in touch",
     brand: "Portfolio home",
-    availability: "Open to remote roles · US / LATAM (UTC−5)",
-    role: "AI-Augmented Product Engineer · Web & Mobile",
-    hero: ["My career in", "three worlds."],
+    availability: "Bogotá · Remote opportunities",
+    role: "React Native Engineer · Mobile & Frontend",
+    hero: ["Mobile apps", "in production."],
     nameLead: "I’m Juan Daniel Castañeda Puello.",
     intro:
-      "I own web and mobile products from architecture to release—combining React, Next.js, and React Native Skia with AI-assisted workflows (Figma MCP, Claude Code) and conversational interfaces.",
+      "I build features with React Native and Expo and ship them on iOS and Android. I manage releases in App Store Connect and Google Play Console and build web products with React, Next.js and TypeScript.",
     viewWork: "Explore my work",
     cv: "Download CV",
     location: "Bogotá, Colombia · UTC−5",
@@ -326,7 +348,7 @@ export const copy = {
     degree:
       "B.S. in Multimedia Engineering · Universidad Militar Nueva Granada (2023) · Backend: Uniandes (Python/Flask) & Node.js/MongoDB",
     languages:
-      "Native Spanish · Professional English (remote collaboration with international teams)",
+      "Native Spanish · Intermediate English (B1)",
     creative: "Creative portfolio",
     contactLabel: "Remote opportunities",
     contactTitle: "Let’s build high-leverage products.",
@@ -346,12 +368,12 @@ export const copy = {
     skip: "Ir al contenido",
     contact: "Hablemos",
     brand: "Inicio del portafolio",
-    availability: "Disponible remoto · US / LATAM (UTC−5)",
-    role: "Ingeniero de Producto · Web, Móvil e IA",
-    hero: ["Mi recorrido en", "tres mundos."],
+    availability: "Bogotá · Oportunidades remotas",
+    role: "Desarrollador React Native · Móvil y Frontend",
+    hero: ["Apps móviles", "en producción."],
     nameLead: "Soy Juan Daniel Castañeda Puello.",
     intro:
-      "Construyo productos web y móviles de punta a punta—combinando React, Next.js y React Native Skia con flujos asistidos por IA (Figma MCP, Claude Code) e interfaces conversacionales.",
+      "Desarrollo funcionalidades con React Native y Expo y las llevo a producción en iOS y Android. Gestiono lanzamientos en App Store Connect y Google Play Console y construyo productos web con React, Next.js y TypeScript.",
     viewWork: "Explorar proyectos",
     cv: "Descargar CV",
     location: "Bogotá, Colombia · UTC−5",
@@ -374,7 +396,7 @@ export const copy = {
     degree:
       "Ingeniería en Multimedia · Universidad Militar Nueva Granada (2023) · Backend: Uniandes (Python/Flask) y Node.js/MongoDB",
     languages:
-      "Español nativo · Inglés técnico y experiencia colaborando en remoto con equipos internacionales",
+      "Español nativo · Inglés intermedio (B1)",
     creative: "Portafolio creativo",
     contactLabel: "Oportunidades remotas",
     contactTitle: "Construyamos productos de alto impacto.",

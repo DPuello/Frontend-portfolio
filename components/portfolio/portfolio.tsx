@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 
-import Image from "next/image";
-
 import {
   archive,
   capabilities,
@@ -17,6 +15,7 @@ import { IslandProvider, IslandScene } from "./island";
 import { ActionDrawer } from "./action-drawer";
 import { MapDrawer } from "./arcade";
 import { ViewportMotion } from "./viewport-motion";
+import { VoxelObject } from "./voxel-objects";
 
 type IconName = "arrow" | "down" | "download" | "plus" | "up" | "mail";
 
@@ -40,6 +39,10 @@ function Icon({ name }: { name: IconName }) {
 const navIds = ["projects", "experience", "about"] as const;
 
 const diagrams = {
+  obra: {
+    en: ["Safety forms", "Evidence", "Offline sync", "Field crews", "Photo · video", "When online"],
+    es: ["Formularios SST", "Evidencias", "Sincronización", "Equipos de obra", "Foto · video", "Al recuperar red"],
+  },
   sigapp: {
     en: [
       "Field capture",
@@ -104,22 +107,9 @@ function CaseArt({
   locale: PortfolioLocale;
 }) {
   if (art === "axxus") {
-    const images = ["axxus-discovery", "axxus-floorplan", "axxus-project"];
-
     return (
       <div className="case-art case-art--axxus">
-        {images.map((image, i) => (
-          <div key={image} className={`phone phone--${i + 1}`}>
-            <Image
-              unoptimized
-              alt={copy[locale].axxusAlt[i]}
-              height={960}
-              sizes="(max-width: 600px) 30vw, 230px"
-              src={`/portfolio/${image}.webp`}
-              width={435}
-            />
-          </div>
-        ))}
+        <div className="voxel-buildings" aria-hidden="true"><i /><i /><i /></div>
       </div>
     );
   }
@@ -150,7 +140,7 @@ function CaseArt({
 
 export function portfolioMetadata(locale: PortfolioLocale): Metadata {
   const text = copy[locale];
-  const title = `${profile.name} | ${locale === "en" ? "Product Engineer" : "Ingeniería de producto"}`;
+  const title = `${profile.name} | ${text.role}`;
   const path = locale === "en" ? "/" : "/es";
 
   return {
@@ -309,6 +299,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                 <h2 id="work-title">{text.workTitle}</h2>
               </div>
               <p>{text.workIntro}</p>
+              <VoxelObject kind="chest" locale={locale} />
             </div>
             <div className="case-layout">
               {cases.map((project) => (
@@ -326,6 +317,18 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                     </p>
                     <h3>{project.title[locale]}</h3>
                     <p>{project.intro[locale]}</p>
+                    {"appStore" in project && (
+                      <a
+                        aria-label={`${project.name} · App Store`}
+                        className="text-link case-store-link"
+                        href={project.appStore}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {locale === "en" ? "View on the App Store" : "Ver en App Store"}
+                        <Icon name="arrow" />
+                      </a>
+                    )}
                     <ul
                       aria-label={
                         locale === "en" ? "Technologies" : "Tecnologías"
@@ -384,20 +387,6 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                           : undefined
                       }
                     >
-                      {"image" in project && (
-                        <div
-                          className={`archive-image archive-image--${project.image}`}
-                        >
-                          <Image
-                            unoptimized
-                            alt=""
-                            height={370}
-                            sizes="(max-width: 620px) 90vw, (max-width: 950px) 44vw, 28vw"
-                            src={`/portfolio/${project.image}.webp`}
-                            width={640}
-                          />
-                        </div>
-                      )}
                       <div className="archive-body">
                         <p className="kicker">{project.type[locale]}</p>
                         <h4>{project.name}</h4>
@@ -422,6 +411,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                   <h2 id="experience-title">{text.experienceTitle}</h2>
                 </div>
                 <p>{text.experienceIntro}</p>
+                <VoxelObject kind="windmill" locale={locale} />
               </div>
               <ol className="experience-list">
                 {career.map((job) => (
@@ -445,16 +435,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             id="about"
           >
             <div className="about-intro">
-              <div className="portrait">
-                <Image
-                  unoptimized
-                  alt={profile.name}
-                  height={395}
-                  sizes="(max-width: 650px) 144px, 232px"
-                  src="/portfolio/juan.webp"
-                  width={360}
-                />
-              </div>
+              <VoxelObject kind="telescope" locale={locale} />
               <div>
                 <p className="kicker">{text.aboutLabel}</p>
                 <h2 id="about-title">{text.aboutTitle}</h2>
@@ -495,6 +476,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             id="contact"
           >
             <div className="contact-panel">
+              <VoxelObject kind="lighthouse" locale={locale} />
               <div>
                 <p className="kicker">
                   <span />
