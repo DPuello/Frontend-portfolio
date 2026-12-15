@@ -1,135 +1,135 @@
 {
-  "createdAt": "2026-12-14T04:01:19.194Z",
+  "createdAt": "2026-12-15T10:23:26.772Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "greenhouse:anthropic:5383114008",
-        "source": "greenhouse:anthropic",
-        "boardToken": "anthropic",
-        "externalJobId": "5383114008",
-        "title": "Staff+ Software Engineer, Privacy",
-        "company": "Anthropic",
-        "location": "London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+        "id": "jobicy:168905",
+        "source": "jobicy",
+        "title": "Senior Software Engineer, Product/AI",
+        "company": "Customer.io",
+        "location": "LATAM,  Canada,  USA",
         "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5383114008",
-        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5383114008",
-        "applyEmail": null,
-        "channel": "greenhouse_api",
-        "tags": [],
-        "publishedAt": "2026-12-10T15:06:58-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About the role</strong></h2> <p>Anthropic is working on frontier AI systems that handle sensitive information at enormous scale. How we protect that data, and how we build privacy into our systems rather than bolting it on afterward, is central to our mission of building AI that is safe and beneficial.</p> <p>This is a foundational role. As one of our first dedicated privacy engineers, you will help establish the privacy engineering function at Anthropic and shape how privacy is designed into our AI systems from the ground up. You&#39;ll sit within our Data Infrastructure team, architecting privacy-preserving systems, leading the implementation of privacy-enhancing technologies across our infrastructure, and providing technical leadership on privacy across engineering, research, and product teams.</p> <p>You&#39;ll work at the intersection of privacy engineering, AI safety, and distributed systems, solving problems that don&#39;t yet have established answers. This is a senior individual contributor role with high autonomy and broad influence.</p> <h2><strong>Key responsibilities</strong></h2> <ul> <li> <p>Design and implement privacy-preserving architectures for AI training and inference systems operating at very large scale, using techniques e.g. differential privacy, federated learning, and secure multi-party computation</p> </li> <li> <p>Partner with researchers to implement privacy-preserving training methods that protect user data while maintaining model quality</p> </li> <li> <p>Build foundational privacy infrastructure, including automated data discovery, classification, access controls, audit logging, and lifecycle management</p> </li> <li> <p>Translate regulatory requirements (e.g., GDPR, CCPA, HIPAA, the EU AI Act) into technical implementations and automated compliance controls</p> </li> <li> <p>Architect data governance systems for tracking data lineage, purpose limitation, and retention across distributed AI systems</p> </li> <li> <p>Lead privacy reviews and threat modeling for new models and features, identifying risks and designing scalable mitigations</p> </li> <li> <p>Partner with product and infrastructure teams to embed privacy controls into Claude&#39;s inference systems, user interfaces, and data pipelines</p> </li> <li> <p>Develop privacy engineering toolkits and frameworks that enable other engineers to build privacy-preserving features by default</p> </li> <li> <p>Design privacy-preserving analytics and measurement systems that surface useful insights without exposing individual user data</p> </li> <li> <p>Evaluate emerging privacy technologies from academia and industry, and contribute to open-source tooling and AI privacy standards</p> </li> <li> <p>Advise on and advocate for privacy practices as a core part of how we approach AI safety</p> </li> </ul> <h2><strong>Minimum qualifications</strong></h2> <ul> <li> <p>Experience applying privacy engineering principles in production systems, including privacy by design, data minimization, and purpose limitation</p> </li> <li> <p>Proficiency in Python",
+        "url": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2",
+        "applyUrl": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2",
+        "applyEmail": "jobs@customer.io",
+        "channel": "email",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-14T08:30:40+00:00",
+        "description": "Hi, I’m Paul, VP of Engineering at Customer.io . We’re looking for curious, driven Fullstack (Product) Engineers who want to own big things and delight our customers. You’ll design, build, and ship the core product experiences our customers rely on - while helping the team push boundaries on what great communication tools can do. About Customer.io Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, Ember and AI help us ship fast and scale with confidence. What We Value Ownership You own problems end to end. You move fast, act like an owner, and thrive in ambiguity. You've led complex projects before, whether officially or not, and you're ready to do it again. Engineers with product taste You think like a user, not just an engineer. You care about frontend polish, backend performance, and everything in between. A healthy skepticism for “the way things are done” You bring rigor and creativity. Best practices matter - but never more than forward motion. What You’ll Do Build fullstack features in Go, React, and Ember that power key customer workflows Collaborate with others to turn ideas into shipped customer value Share knowledge and raise the bar through sharing your progress publicly with short videos, thoughtful writing, and mentorship Participate in an on-call rotation as required, supporting the reliability of the systems you build Help evolve our systems to scale with more customers, messages, and use cases Use AI agents to make multi-file changes by scoping the work, writing the prompt, and verifying the output What we're looking for 7+ years of experience building and scaling backend services and product-facing features Fluency in TypeScript, React (or similar), and a statically typed backend language like Go A strong care for frontend polish, backend performance, and the overall customer experience Proficiency with APIs, relational databases, and writing testable, performant code A bias for action over perfection, and pride in owning technical decisions Compensation & Benefits We believe in transparency. Starting salary for this role is $150,000 - $250,000 USD (or equivalent in local currency) depending on experience and subject to market rate adjustment. In addition to base salary, this role includes an equity grant in the form of stock options, so you share in the success you help build. We know our people are what make us great, and we’re committed to taking great care of them. Our inclusive benefits package supports your well-being and growth, including 100% coverage of medical, dental, vision, mental health, and supplemental insurance premiums for you and your family. We also offer 16 weeks paid parental leave, unlimited PTO, stipends for remote work and wellness, a professional development budget, and more. See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision. Application - We review everyone with care. Tell us why you're interested. Recruiter Call (30 mins) - Let’s chat about what you’re looking for and how we work. Hiring Manager Interview (60 mins) - Talk with one of our hiring managers about your working style and a project ",
         "eligible": true,
-        "score": 72,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
+        "score": 100,
+        "monthlyUsd": 12500,
+        "monthlyCopEstimate": 52500000,
         "matchedSignals": [
-          "expo",
-          "python",
-          "AI:claude",
-          "AI:architecture",
-          "AI:expo"
+          "typescript",
+          "react",
+          "AI:agent",
+          "AI:typescript"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:anthropic:5383114008",
+        "jobId": "jobicy:168905",
         "rank": 1,
         "language": "en",
-        "aiScore": 72,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "aiScore": 100,
+        "salarySummary": "~52.5M COP/mes (~$12500 USD/mes)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (expo, python, AI:claude, AI:architecture).",
-          "Modalidad remota compatible (London, UK; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
+          "Alineado con roles de crecimiento IA (typescript, react, AI:agent, AI:typescript).",
+          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Aplicación directa por email (jobs@customer.io) con envío automático de CV."
         ],
-        "subject": "Staff+ Software Engineer, Privacy Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Privacy role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Software Engineer, Product/AI Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Customer.io team,\n\nI'm excited to apply for the Senior Software Engineer, Product/AI role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "greenhouse:anthropic:5435665008",
-        "source": "greenhouse:anthropic",
-        "boardToken": "anthropic",
-        "externalJobId": "5435665008",
-        "title": "Senior+ Software Engineer, Legal Tech",
-        "company": "Anthropic",
-        "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+        "id": "jobicy:168904",
+        "source": "jobicy",
+        "title": "Senior Software Engineer, Backend",
+        "company": "Customer.io",
+        "location": "LATAM,  Canada,  USA",
         "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435665008",
-        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5435665008",
-        "applyEmail": null,
-        "channel": "greenhouse_api",
-        "tags": [],
-        "publishedAt": "2026-12-10T15:06:58-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Anthropic&#39;s Legal Tech engineers play a specialized and critical role in keeping Claude at the frontier. Partnering closely with counsel, we provide custom infrastructure and guidance for complex, novel technical matters, empowering teams across the company to continue meeting our legal obligations as we innovate.</p> <p>As a Senior+ Software Engineer on our Legal Tech team, you&#39;ll build dedicated, highly secure, and reliable cloud environments and data processing and storage capabilities at speed and scale. You will own your scope end to end: from raw requirements all the way through to large-scale production systems that satisfy legal invariants and unlock new possibilities. The systems you build won&#39;t just be dependable and scalable; they&#39;ll be interpretable and auditable, demonstrating to skeptical audiences exactly how they worked and why results can be trusted.</p> <p>You&#39;ll be an essential member of a collaborative team, working together to solve difficult problems against fixed deadlines. You will own internal customer relationships as well: you&#39;ll gather, prioritize, and coordinate needs from colleagues on Privacy, Security, Research, and/or Infra as well as Legal, to ship the right capabilities on the right timelines. You&#39;ll act as a trusted advisor: clearly explaining technical concepts and constraints to inform legal decisions, and proactively designing new approaches to prevent classes of problems. Your infrastructure expertise will directly empower our business to calibrate and manage risk, innovating faster thanks to systems that build in legal considerations.</p> <h2>Key responsibilities</h2> <ul> <li> <p>Build and operate dedicated cloud infrastructure, storage, and data pipelines for specialized workloads that can&#39;t run on general-purpose systems</p> </li> <li> <p>Design architectures with excellent security, privacy, reliability, scalability, and auditability baked in</p> </li> <li> <p>Partner with a wide range of internal customer teams to translate requirements into sound approaches and realistic ETAs</p> </li> <li> <p>Deliver against fixed deadlines</p> </li> <li> <p>Support complex and novel legal requests on controlled infrastructure, with verifiable chain of custody</p> </li> <li> <p>Pair with engineering teams across the company to extend existing infrastructure to support new workflows and/or legal requests</p> </li> <li> <p>Work with nontechnical stakeholders to clarify their needs through responsive, easy-to-follow dialogue</p> </li> </ul> <h2>Minimum qualifications</h2> <ul> <li> <p>Experience designing, building, and operating highly trusted infrastructure and data systems in production, including owning architectural decisions</p> </li> <li> <p>Experience working across large, complex, multi-team environments, including in stacks and code you don&#39;t own</p> </li> <li> <p>Ability to take ownership of a cloud account and secure it end to end (networking, storage, identity, encryption, least-privilege provisioning, etc.) on AWS and/or GCP</p>",
+        "url": "https://jobicy.com/jobs/168904-senior-software-engineer-backend-6",
+        "applyUrl": "https://jobicy.com/jobs/168904-senior-software-engineer-backend-6",
+        "applyEmail": "jobs@customer.io",
+        "channel": "email",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-14T08:30:15+00:00",
+        "description": "Hi, I’m Paul, VP of Engineering at Customer.io . We’re looking for experienced backend engineers who care deeply about reliability, performance, and scalability. You’ll design, build, and evolve the systems that power communication at massive scale - while helping us push the boundaries of what great engineering can look like. About Customer.io Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, Ember and AI help us ship fast and scale with confidence. What We Value Ownership You own problems end to end. You move fast, act like an owner, and thrive in ambiguity. You've led complex projects before, whether officially or not, and you're ready to do it again. Engineers with product taste You think like a user, not just an engineer. You care how your systems power real customer value - and how to make them better. A healthy skepticism for “the way things are done.” You bring rigor and creativity. Best practices matter - but never more than forward motion. What You’ll Do Design and build distributed systems in Go that help customers send timely, relevant messages at scale Collaborate across teams to debug issues and deliver reliable solutions Own problems end to end - from architecture and schema design to testing, deployment, and monitoring Participate in an on-call rotation as required, supporting the reliability of the systems you build Share knowledge and raise the bar through sharing your progress publicly with short videos, thoughtful writing, and mentorship Use AI agents to make multi-file changes by scoping the work, writing the prompt, and verifying the output What we're looking for 7+ years of experience building scalable, distributed systems in Go (or similar statically typed languages) Comfort working in cloud-native environments (AWS, GCP) Familiarity with relational databases (we use MySQL) and an understanding of performance tradeoffs Experience with observability tooling and operating production systems A bias for action over perfection, and pride in owning technical decisions Compensation & Benefits We believe in transparency. Starting salary for this role is $150,000 - $200,000 USD (or equivalent in local currency) depending on experience and subject to market rate adjustment. In addition to base salary, this role includes an equity grant in the form of stock options, so you share in the success you help build. We know our people are what make us great, and we’re committed to taking great care of them. Our inclusive benefits package supports your well-being and growth, including 100% coverage of medical, dental, vision, mental health, and supplemental insurance premiums for you and your family . We also offer 16 weeks paid parental leave , unlimited PTO , stipends for remote work and wellness, a professional development budget, and more. See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision. Application - We review everyone with care. Tell us why you're interested. Recruiter Call (30 mins) - Let’s chat about what you’re looking for and how we work. Hiring Manager Interview (60 mins) - Talk with one of our hiring managers about y",
         "eligible": true,
-        "score": 68,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
+        "score": 95,
+        "monthlyUsd": 12500,
+        "monthlyCopEstimate": 52500000,
         "matchedSignals": [
+          "react",
           "aws",
-          "AI:claude",
+          "AI:agent",
           "AI:architecture"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:anthropic:5435665008",
+        "jobId": "jobicy:168904",
         "rank": 2,
         "language": "en",
-        "aiScore": 68,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "aiScore": 95,
+        "salarySummary": "~52.5M COP/mes (~$12500 USD/mes)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (aws, AI:claude, AI:architecture).",
-          "Modalidad remota compatible (Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
+          "Alineado con roles de crecimiento IA (react, aws, AI:agent, AI:architecture).",
+          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Aplicación directa por email (jobs@customer.io) con envío automático de CV."
         ],
-        "subject": "Senior+ Software Engineer, Legal Tech Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Senior+ Software Engineer, Legal Tech role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Software Engineer, Backend Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Customer.io team,\n\nI'm excited to apply for the Senior Software Engineer, Backend role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "greenhouse:anthropic:5456453008",
-        "source": "greenhouse:anthropic",
-        "boardToken": "anthropic",
-        "externalJobId": "5456453008",
-        "title": "Staff+ Software Engineer, Memory & Search",
-        "company": "Anthropic",
-        "location": "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA",
+        "id": "jobicy:168883",
+        "source": "jobicy",
+        "title": "Software Engineer - Turso",
+        "company": "Supabase",
+        "location": "Anywhere",
         "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
-        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
+        "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+        "applyUrl": "https://jobicy.com/jobs/168883-software-engineer-turso",
         "applyEmail": null,
-        "channel": "greenhouse_api",
-        "tags": [],
-        "publishedAt": "2026-12-10T15:06:58-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold&quot; data-sourcepos=&quot;5:1-5:18;181-198&quot;>About the role</h2> <p class=&quot;font-claude-response-body break-words whitespace-normal&quot; data-sourcepos=&quot;7:1-7:475;200-674&quot;>Anthropic is looking for Software Engineers to join the Memory &amp; Search team. We own how Claude remembers you and how it finds what it needs, across Claude.ai, Cowork and Claude Code. That spans the user-facing experience (what Claude remembers, how people see and edit it, how search surfaces the right conversation) and the shared infrastructure underneath it, the memory service, indexing, retrieval and vector search.</p> <p class=&quot;font-claude-response-body break-words whitespace-normal&quot; data-sourcepos=&quot;7:1-7:475;200-674&quot;>Memory is one of the biggest levers on whether Claude feels like it knows you. We recently moved memory from a periodically synthesized summary to a dynamic, editable, on-demand system, and then unified it so the same memory follows you across products. Search went from a top user complaint to something people rely on to find past work. The platform is now in place, and the next phase is finding the product form factors that make memory the most compelling and sticky part of using Claude.</p> <p class=&quot;font-claude-response-body break-words whitespace-normal&quot; data-sourcepos=&quot;7:1-7:475;200-674&quot;>That is why we are hiring product engineers. The team is strong on infrastructure, and we want people who have shipped user-facing products at scale, have a sharp sense for what makes a product feel good, and have built agentic systems where the model, the tools and the user interface have to work together. You will run short, demo-driven experiments on top of the memory and search stack, decide what to keep based on real usage, and help the whole team think like a product team. If you have founded a company, been an early engineer at a startup, or taken a product from zero to one, you will recognize the way we want to work.</p> <p class=&quot;font-claude-response-body break-words whitespace-normal&quot; data-sourcepos=&quot;7:1-7:475;200-674&quot;>This is a trust-sensitive surface. Memory touches privacy, consent and enterprise controls, so you will work closely with product, design, privacy, legal and safeguards, and you will be expected to treat those constraints as part of good product design rather than obstacles to it.</p> <h2 class=&quot;text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold&quot; data-sourcepos=&quot;11:1-11:24;1119-1142&quot;>Key responsibilities</h2> <ul class=&quot;[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3&quot; data-sourcepos=&quot;13:1-17:88;1144-1746&quot;> <li class=&quot;font-claude-response-body whitespace-normal break-words pl-2&quot; data-sourcepos=&quot;13:1-13:138;1144-1281&quot;>Design, build and ship memory and search experiences in Claude.ai, Cowork and Claude Code, owning them end",
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-14T08:26:00+00:00",
+        "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a Software Engineer to join our Turso core database team and help bring forward the future of agentic databases. Turso is both an Open Source database that replaces SQLite—with an ongoing project to also support the Postgres interface—and a Cloud offering where users can create databases on demand. You’ll work closely with customers and other teams at Supabase to build the future of what databases look like in a world where users and agents are creating millions of databases a day. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building database technology tools that scale to billions. What You’ll Be Responsible For Driving the progress of the Turso Open Source database, in particular the Postgres compatibility layer. Making sure code works , and never breaks, and putting the systems and guarantees in place for that to happen. Maintaining the Turso Cloud operations, including the Cloud API and data plane operations. Improving the scalability of the Turso Cloud operations to support a 100x larger number of databases You Might Be a Good Fit If You Have written databases before, and/or other high-stakes low-level systems like Hypervisors, OS Kernels, storage devices, etc. Have experience working with remote teams and Open Source communities. Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes Have experience improving the observability, reliability and performance of complex cloud systems. Are comfortable working in Rust. Are comfortable with LLM-assisted development and evals. Are comfortable working with Embedded databases. Communicate clearly across both technical and non-technical audiences. Are energized by solving real-world problems for developers Are comfortable navigating ambiguity and moving quickly What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything t",
         "eligible": true,
-        "score": 65,
+        "score": 66,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "AI:product engineer",
+          "aws",
+          "AI:llm",
           "AI:agent",
-          "AI:agentic",
-          "AI:claude"
+          "AI:agentic"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:anthropic:5456453008",
+        "jobId": "jobicy:168883",
         "rank": 3,
         "language": "en",
-        "aiScore": 65,
+        "aiScore": 66,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:product engineer, AI:agent, AI:agentic, AI:claude).",
-          "Modalidad remota compatible (New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
+          "Alineado con roles de crecimiento IA (aws, AI:llm, AI:agent, AI:agentic).",
+          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Staff+ Software Engineer, Memory & Search Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Memory & Search role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Engineer - Turso Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Supabase team,\n\nI'm excited to apply for the Software Engineer - Turso role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]

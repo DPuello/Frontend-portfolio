@@ -8,13 +8,16 @@
     "greenhouse:anthropic:5481096008",
     "greenhouse:anthropic:5383114008",
     "greenhouse:anthropic:5435665008",
-    "greenhouse:anthropic:5456453008"
+    "greenhouse:anthropic:5456453008",
+    "jobicy:168905",
+    "jobicy:168904",
+    "jobicy:168883"
   ],
-  "lastRunAt": "2026-12-14T04:01:19.197Z",
+  "lastRunAt": "2026-12-15T10:23:26.774Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "himalayas": {
       "ok": true,
@@ -26,7 +29,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 15
+      "count": 9
     },
     "remoteok": {
       "ok": true,
