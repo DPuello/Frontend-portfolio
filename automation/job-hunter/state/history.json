@@ -14,13 +14,16 @@
     "jobicy:168883",
     "jobicy:169229",
     "jobicy:155385",
-    "greenhouse:anthropic:5119468008"
+    "greenhouse:anthropic:5119468008",
+    "greenhouse:vercel:6273062004",
+    "greenhouse:anthropic:5396384008",
+    "remotive:2091179"
   ],
-  "lastRunAt": "2026-12-16T06:11:06.223Z",
+  "lastRunAt": "2026-12-16T21:26:58.164Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "himalayas": {
       "ok": true,
@@ -32,7 +35,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "remoteok": {
       "ok": true,
@@ -40,7 +43,7 @@
     },
     "greenhouse": {
       "ok": true,
-      "count": 67
+      "count": 68
     }
   }
 }
