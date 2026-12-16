@@ -1,135 +1,132 @@
 {
-  "createdAt": "2026-12-15T10:23:26.772Z",
+  "createdAt": "2026-12-16T06:11:06.221Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "jobicy:168905",
+        "id": "jobicy:169229",
         "source": "jobicy",
-        "title": "Senior Software Engineer, Product/AI",
-        "company": "Customer.io",
-        "location": "LATAM,  Canada,  USA",
+        "title": "Fuse - AI Engineer, People Operations",
+        "company": "Silver.dev",
+        "location": "LATAM",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2",
-        "applyUrl": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2",
-        "applyEmail": "jobs@customer.io",
-        "channel": "email",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-14T08:30:40+00:00",
-        "description": "Hi, I’m Paul, VP of Engineering at Customer.io . We’re looking for curious, driven Fullstack (Product) Engineers who want to own big things and delight our customers. You’ll design, build, and ship the core product experiences our customers rely on - while helping the team push boundaries on what great communication tools can do. About Customer.io Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, Ember and AI help us ship fast and scale with confidence. What We Value Ownership You own problems end to end. You move fast, act like an owner, and thrive in ambiguity. You've led complex projects before, whether officially or not, and you're ready to do it again. Engineers with product taste You think like a user, not just an engineer. You care about frontend polish, backend performance, and everything in between. A healthy skepticism for “the way things are done” You bring rigor and creativity. Best practices matter - but never more than forward motion. What You’ll Do Build fullstack features in Go, React, and Ember that power key customer workflows Collaborate with others to turn ideas into shipped customer value Share knowledge and raise the bar through sharing your progress publicly with short videos, thoughtful writing, and mentorship Participate in an on-call rotation as required, supporting the reliability of the systems you build Help evolve our systems to scale with more customers, messages, and use cases Use AI agents to make multi-file changes by scoping the work, writing the prompt, and verifying the output What we're looking for 7+ years of experience building and scaling backend services and product-facing features Fluency in TypeScript, React (or similar), and a statically typed backend language like Go A strong care for frontend polish, backend performance, and the overall customer experience Proficiency with APIs, relational databases, and writing testable, performant code A bias for action over perfection, and pride in owning technical decisions Compensation & Benefits We believe in transparency. Starting salary for this role is $150,000 - $250,000 USD (or equivalent in local currency) depending on experience and subject to market rate adjustment. In addition to base salary, this role includes an equity grant in the form of stock options, so you share in the success you help build. We know our people are what make us great, and we’re committed to taking great care of them. Our inclusive benefits package supports your well-being and growth, including 100% coverage of medical, dental, vision, mental health, and supplemental insurance premiums for you and your family. We also offer 16 weeks paid parental leave, unlimited PTO, stipends for remote work and wellness, a professional development budget, and more. See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision. Application - We review everyone with care. Tell us why you're interested. Recruiter Call (30 mins) - Let’s chat about what you’re looking for and how we work. Hiring Manager Interview (60 mins) - Talk with one of our hiring managers about your working style and a project ",
-        "eligible": true,
-        "score": 100,
-        "monthlyUsd": 12500,
-        "monthlyCopEstimate": 52500000,
-        "matchedSignals": [
-          "typescript",
-          "react",
-          "AI:agent",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:168905",
-        "rank": 1,
-        "language": "en",
-        "aiScore": 100,
-        "salarySummary": "~52.5M COP/mes (~$12500 USD/mes)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, react, AI:agent, AI:typescript).",
-          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
-          "Aplicación directa por email (jobs@customer.io) con envío automático de CV."
-        ],
-        "subject": "Senior Software Engineer, Product/AI Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Customer.io team,\n\nI'm excited to apply for the Senior Software Engineer, Product/AI role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:168904",
-        "source": "jobicy",
-        "title": "Senior Software Engineer, Backend",
-        "company": "Customer.io",
-        "location": "LATAM,  Canada,  USA",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/168904-senior-software-engineer-backend-6",
-        "applyUrl": "https://jobicy.com/jobs/168904-senior-software-engineer-backend-6",
-        "applyEmail": "jobs@customer.io",
-        "channel": "email",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-14T08:30:15+00:00",
-        "description": "Hi, I’m Paul, VP of Engineering at Customer.io . We’re looking for experienced backend engineers who care deeply about reliability, performance, and scalability. You’ll design, build, and evolve the systems that power communication at massive scale - while helping us push the boundaries of what great engineering can look like. About Customer.io Over 9,000 companies - from scrappy startups to global brands - use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behavioral data. Under the hood: Go, React, Ember and AI help us ship fast and scale with confidence. What We Value Ownership You own problems end to end. You move fast, act like an owner, and thrive in ambiguity. You've led complex projects before, whether officially or not, and you're ready to do it again. Engineers with product taste You think like a user, not just an engineer. You care how your systems power real customer value - and how to make them better. A healthy skepticism for “the way things are done.” You bring rigor and creativity. Best practices matter - but never more than forward motion. What You’ll Do Design and build distributed systems in Go that help customers send timely, relevant messages at scale Collaborate across teams to debug issues and deliver reliable solutions Own problems end to end - from architecture and schema design to testing, deployment, and monitoring Participate in an on-call rotation as required, supporting the reliability of the systems you build Share knowledge and raise the bar through sharing your progress publicly with short videos, thoughtful writing, and mentorship Use AI agents to make multi-file changes by scoping the work, writing the prompt, and verifying the output What we're looking for 7+ years of experience building scalable, distributed systems in Go (or similar statically typed languages) Comfort working in cloud-native environments (AWS, GCP) Familiarity with relational databases (we use MySQL) and an understanding of performance tradeoffs Experience with observability tooling and operating production systems A bias for action over perfection, and pride in owning technical decisions Compensation & Benefits We believe in transparency. Starting salary for this role is $150,000 - $200,000 USD (or equivalent in local currency) depending on experience and subject to market rate adjustment. In addition to base salary, this role includes an equity grant in the form of stock options, so you share in the success you help build. We know our people are what make us great, and we’re committed to taking great care of them. Our inclusive benefits package supports your well-being and growth, including 100% coverage of medical, dental, vision, mental health, and supplemental insurance premiums for you and your family . We also offer 16 weeks paid parental leave , unlimited PTO , stipends for remote work and wellness, a professional development budget, and more. See full benefits here → Our Process No gotchas, no trick questions - just a clear, human process designed to help both of us make an informed decision. Application - We review everyone with care. Tell us why you're interested. Recruiter Call (30 mins) - Let’s chat about what you’re looking for and how we work. Hiring Manager Interview (60 mins) - Talk with one of our hiring managers about y",
-        "eligible": true,
-        "score": 95,
-        "monthlyUsd": 12500,
-        "monthlyCopEstimate": 52500000,
-        "matchedSignals": [
-          "react",
-          "aws",
-          "AI:agent",
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:168904",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 95,
-        "salarySummary": "~52.5M COP/mes (~$12500 USD/mes)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (react, aws, AI:agent, AI:architecture).",
-          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
-          "Aplicación directa por email (jobs@customer.io) con envío automático de CV."
-        ],
-        "subject": "Senior Software Engineer, Backend Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Customer.io team,\n\nI'm excited to apply for the Senior Software Engineer, Backend role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:168883",
-        "source": "jobicy",
-        "title": "Software Engineer - Turso",
-        "company": "Supabase",
-        "location": "Anywhere",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-        "applyUrl": "https://jobicy.com/jobs/168883-software-engineer-turso",
+        "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+        "applyUrl": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-14T08:26:00+00:00",
-        "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a Software Engineer to join our Turso core database team and help bring forward the future of agentic databases. Turso is both an Open Source database that replaces SQLite—with an ongoing project to also support the Postgres interface—and a Cloud offering where users can create databases on demand. You’ll work closely with customers and other teams at Supabase to build the future of what databases look like in a world where users and agents are creating millions of databases a day. This role is ideal for someone who thrives in async, fast-paced environments and is excited about building database technology tools that scale to billions. What You’ll Be Responsible For Driving the progress of the Turso Open Source database, in particular the Postgres compatibility layer. Making sure code works , and never breaks, and putting the systems and guarantees in place for that to happen. Maintaining the Turso Cloud operations, including the Cloud API and data plane operations. Improving the scalability of the Turso Cloud operations to support a 100x larger number of databases You Might Be a Good Fit If You Have written databases before, and/or other high-stakes low-level systems like Hypervisors, OS Kernels, storage devices, etc. Have experience working with remote teams and Open Source communities. Have a passion and experience for correct systems that work, and have the experience in the tools to make that happen: Deterministic Simulation Testing, formal verification methods, fuzz and differential testing, etc. Have experience deploying, operating and debugging large scale software systems in production in cloud environments such as AWS & Kubernetes Have experience improving the observability, reliability and performance of complex cloud systems. Are comfortable working in Rust. Are comfortable with LLM-assisted development and evals. Are comfortable working with Embedded databases. Communicate clearly across both technical and non-technical audiences. Are energized by solving real-world problems for developers Are comfortable navigating ambiguity and moving quickly What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. Health Benefits Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. Annual Off-Sites Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. Flexible Work We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. Professional Development Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything t",
+        "publishedAt": "2026-12-15T13:44:34+00:00",
+        "description": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending operations. Our remote-first team spans the Americas, with hubs in Colombia and Argentina. We are united by one mission: to redefine the lending experience through intelligent automation and an exceptional borrower journey. Location: Remote — LATAM Contract: Full-time (B2B contractor) Team: People Operations Reports to: Head of People Operations Build the AI agents, automations and integrations that run People Operations at Fuse, so a small team can hire, onboard and grow our people as fast as the company grows. The Role People Operations makes sure every team at Fuse has the right person at the right time, and that each new person gets up to speed fast. Today that work runs across several platforms: Pipol for hiring, Fuse Academy for onboarding, and our platforms for performance, events and time off. Your job is to turn them into one AI-driven system. You design the agents, connect the platforms through APIs and MCP, and decide how much of the work runs on its own. You own how well those agents perform, not only whether they run. This is an AI engineering role, embedded in People Operations. You do not run interviews, fill vacancies, organize events or build Fuse's core product. The People team and the hiring managers make the decisions about people; you make sure the system gives them everything they need and that the process runs without manual work. What You Will Own The People platforms. Pipol, Fuse Academy and the performance, events and time-off platforms work as one system, with clear data, roles and permissions. The integrations. You connect the platforms with each other and with the tools around them (Willo, Fireflies, Apollo, Slack, Gmail and Calendar), so information flows from the first contact to onboarding without copying it by hand. The automations and agents. You build, run and improve the AI agents and automations that remove manual work: CV screening and profile validation, interview and video analysis, emails and reminders by stage, onboarding flows, pulse surveys, and time-off requests with their coverage plan. Security and data quality. You protect sensitive candidate and employee data, with clear permissions and in line with Compliance and SOC 2. You detect incomplete or outdated records and make the fix part of the process. Documentation. How each platform, integration and agent works, so the system does not depend on you and others can extend it. Support to the team. You answer the technical questions of the People team and the hiring managers about the People platforms. Agent quality and roadmap. You keep the agents current: you move them to newer models as they come out, measure their output against real decisions (for example, how well AI candidate scores match who gets hired), and extend the system with new data, flows and agents as the business changes. How Success Is Measured One connected system. The People platforms share data and hand off work to each other, with no information copied by hand between them. Less manual work. Every quarter, more of the repetitive work of the People team runs through automations and agents. Reliable data. People data is available through MCP, so leadership can build and iterate OKR dashboards with ",
         "eligible": true,
-        "score": 66,
+        "score": 71,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "aws",
-          "AI:llm",
+          "AI:ai engineer",
           "AI:agent",
-          "AI:agentic"
+          "AI:mcp"
         ]
       },
       "pick": {
-        "jobId": "jobicy:168883",
-        "rank": 3,
+        "jobId": "jobicy:169229",
+        "rank": 1,
         "language": "en",
-        "aiScore": 66,
+        "aiScore": 71,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (aws, AI:llm, AI:agent, AI:agentic).",
+          "Alineado con roles de crecimiento IA (AI:ai engineer, AI:agent, AI:mcp).",
+          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Fuse - AI Engineer, People Operations Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Silver.dev team,\n\nI'm excited to apply for the Fuse - AI Engineer, People Operations role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "jobicy:155385",
+        "source": "jobicy",
+        "title": "AI Platform Engineer",
+        "company": "Supabase",
+        "location": "Anywhere",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+        "applyUrl": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-16T02:56:11+00:00",
+        "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are hiring a AI Platform Engineer to build the execution layer for Supabase's internal AI systems. Supabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. We are standing up a new central team to build those systems, enable the teams, and embed AI operations throughout the organization. You are the engineer on that team. The execution layer is yours. You will build the platform that actually runs agents: an event-triggered queue, a headless model-agnostic runtime, durable state so work survives a restart, a human review gate, atomic rollback, and full logging of every prompt, tool call and decision so any run can be reconstructed. You will build the evaluation layer that makes any of it trustworthy, because an agent that cannot be measured cannot be trusted with anything beyond reading. And you will build the agents themselves, across everything from executive reporting down to a layer of agents that watch the platform and improve it. This is a governance-heavy environment by design, and that is the interesting part of the problem. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Some capabilities are permanently off limits: an agent may read and report, it may carry a human-authored update into a system of record once a human consents, and it may initiate contact within a strict budget, but it may never autonomously write a commitment (an owner, a due date, a status) into a shared work system. Your job is to make that structurally impossible rather than merely forbidden. You will be the only engineer on this platform. You will close open architecture decisions yourself, own the infrastructure end to end, and instrument the system so it reports its own return. What You'll Be Responsible For In this role, you'll: Ship the agent platform to production. An event-triggered queue, a headless model-agnostic runtime (choosing the runtime is an open decision you will close), durable state that survives a failed run, a human review gate, atomic rollback, and complete run logging in the warehouse. Own the evaluation layer, and switch on the gate that depends on it. Golden suites with behavioral assertions rather than intuition, judge criteria with a written rubric, safety cases that must pass on every run, and a CI gate that blocks a regression from merging. This is the precondition for every agent that does anything beyond read internal data. Build and register the agent portfolio. Reporting, drafting, linting, triage and question-answering agents across the executive, team-lead and individual-contributor layers, plus a meta layer that observes the platform and improves it. Enforce governance in code. Risk tiers the pipeline actually enforces, least-privilege credentials per agent, tool-permission gates, a decision audit log, and autonomy classes where the dangerous class has no code path rather than a warning label. Nothing runs without a registered owner, tier, tool grant and human ga",
+        "eligible": true,
+        "score": 65,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:agent",
+          "AI:architecture"
+        ]
+      },
+      "pick": {
+        "jobId": "jobicy:155385",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 65,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:agent, AI:architecture).",
           "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Software Engineer - Turso Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Supabase team,\n\nI'm excited to apply for the Software Engineer - Turso role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "AI Platform Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Supabase team,\n\nI'm excited to apply for the AI Platform Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "greenhouse:anthropic:5119468008",
+        "source": "greenhouse:anthropic",
+        "boardToken": "anthropic",
+        "externalJobId": "5119468008",
+        "title": "Staff+ Software Engineer, People Products",
+        "company": "Anthropic",
+        "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
+        "salaryRaw": "",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119468008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5119468008",
+        "applyEmail": null,
+        "channel": "greenhouse_api",
+        "tags": [],
+        "publishedAt": "2026-12-10T15:06:58-05:00",
+        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;heading&quot;><strong>About the Role</strong></h2> <p>In case you hadn’t noticed, Anthropic is growing fast. Really, really fast. The People Products team exists to support Anthropic’s mission by defining the blueprint for AI at work. We help hire the best person in the world for every job, ensure manager effectiveness, ramp new hires successfully, and ensure that we apply first principles thinking in how we shape Anthropic’s culture through the tools we build. We cover the entire employee lifecycle from hiring to onboarding, teamwork, and promotions.&nbsp;</p> <p>&nbsp;</p> <p>You’ll work directly with Claude, with access to capabilities no external team has, on problems that are genuinely unsolved. You’ll move fast — prototype to production in days or weeks. We believe in cross-functional thinkers who can reason across product, design, and engineering. You’ll be given high autonomy, own your decisions, and ship constantly. If you’ve experienced the pain of bad people practices and want to be the person who fixes them at the most consequential AI company in the world, this is that job.</p> <p>&nbsp;</p> <h2 class=&quot;heading&quot;><strong>Responsibilities</strong></h2> <ul> <li> <p>Build full-stack end-to-end across the People Products portfolio.</p> </li> <li> <p>Design and implement AI-native workflows: build tools, evals, prompts, and products. You’ll help define what is possible in applied AI for people processes.</p> </li> <li> <p>Work directly with internal stakeholders — HR teams, recruiters, managers — to understand problems, gather feedback, and iterate quickly without waiting for requirements to be handed down. No gatekeeping, you are expected to talk to your customers.</p> </li> <li> <p>Make product and architecture decisions independently in a low-structure environment: knowing when to cut scope, when to ship, and when to ask for input.</p> </li> <li> <p>Contribute ideas for how the team works, what it builds, and where applied AI can have the most leverage in people workflows.</p> </li> </ul> <p>&nbsp;</p> <h2 class=&quot;heading&quot;><strong>You Might Be a Good Fit If You:</strong></h2> <ul> <li>Have 8+ years of relevant experience as a Fullstack or product engineer, with a track record of leading complex, multi-month projects or teams as a tech lead or equivalent&nbsp;</li> <li>Have shipped LLM-native features or applications.</li> <li> <p>Derive joy from hard work and the act of creation.</p> </li> <li> <p>Are experienced enough to build big features independently, and make great architectural decisions along the way.</p> </li> <li> <p>Are self-sufficient end-to-end: you can go from idea to production without needing a designer, PM, or architect to unblock you.</p> </li> <li> <p>Move fast without cutting corners: you hold a high quality bar and know how to make smart tradeoffs under time pressure.</p> </li> <li> <p>Engage directly with users and criticism: you’re comfortable talking to internal customers, hearing hard feedback, and incorporating it quickly.</p> </li> <li> <p>Are genuinely mission",
+        "eligible": true,
+        "score": 65,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:product engineer",
+          "AI:llm",
+          "AI:claude",
+          "AI:architecture"
+        ]
+      },
+      "pick": {
+        "jobId": "greenhouse:anthropic:5119468008",
+        "rank": 3,
+        "language": "en",
+        "aiScore": 65,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:product engineer, AI:llm, AI:claude, AI:architecture).",
+          "Modalidad remota compatible (Remote-Friendly (Travel Required) | San Francisco, CA) y stack principal React/TypeScript/Mobile.",
+          "Postulación directa vía API pública de Greenhouse."
+        ],
+        "subject": "Staff+ Software Engineer, People Products Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, People Products role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
