@@ -17,9 +17,12 @@
     "greenhouse:anthropic:5119468008",
     "greenhouse:vercel:6273062004",
     "greenhouse:anthropic:5396384008",
-    "remotive:2091179"
+    "remotive:2091179",
+    "jobicy:149161",
+    "jobicy:169513",
+    "greenhouse:anthropic:5257650008"
   ],
-  "lastRunAt": "2026-12-16T21:26:58.164Z",
+  "lastRunAt": "2026-12-17T18:07:17.347Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
@@ -35,7 +38,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "remoteok": {
       "ok": true,
@@ -43,7 +46,7 @@
     },
     "greenhouse": {
       "ok": true,
-      "count": 68
+      "count": 66
     }
   }
 }

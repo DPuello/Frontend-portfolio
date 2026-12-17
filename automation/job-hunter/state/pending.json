@@ -1,131 +1,128 @@
 {
-  "createdAt": "2026-12-16T21:26:58.162Z",
+  "createdAt": "2026-12-17T18:07:17.345Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "greenhouse:vercel:6273062004",
-        "source": "greenhouse:vercel",
-        "boardToken": "vercel",
-        "externalJobId": "6273062004",
-        "title": "Security Software Engineer, Detection & Response",
-        "company": "Vercel",
-        "location": "Remote - United States",
+        "id": "jobicy:149161",
+        "source": "jobicy",
+        "title": "Senior Integrations Engineer",
+        "company": "NTT DATA",
+        "location": "LATAM",
         "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
-        "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
+        "url": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
+        "applyUrl": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
         "applyEmail": null,
-        "channel": "greenhouse_api",
-        "tags": [],
-        "publishedAt": "2026-12-09T12:25:00-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2>About Vercel:</h2> <p><span data-sheets-root=&quot;1&quot;>Vercel is the agentic infrastructure company, freeing people and agents to ship what&#39;s next. For more than a decade we&#39;ve helped builders move from idea to production with speed, security, and exceptional developer experience.</span></p> <p><span data-sheets-root=&quot;1&quot;>Now we&#39;re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.</span></p></div><h2><strong>About the role</strong></h2> <p>As a Security Software Engineer, Detection &amp; Response, you&#39;ll build the detections, telemetry pipelines, and response tooling that catch attackers moving through identity systems, cloud infrastructure, build pipelines, and customer-facing products. In your first 6 to 12 months, you&#39;ll turn threats and hunts into tested detections in Panther, close visibility gaps across identity, cloud, and endpoints, and ship response tooling that gives incident responders back critical minutes. You&#39;ll own problems end to end, from understanding the threat to shipping the code to proving it works, and help shape how AI agents take on security operations work without giving up human judgment. This is a remote role, open to candidates in the United States, Canada, and the United Kingdom.</p> <h2><strong>What you&#39;ll do</strong></h2> <ul> <li>Write and tune detection logic in Panther, shipped through code review, automated tests, and CI/CD, and know what each detection covers, what it misses, and how to respond when it fires</li> <li>Close visibility gaps across identity, cloud, endpoints, and build and deployment systems, and validate telemetry and detections with adversary emulation</li> <li>Build and operate the pipelines and sensors that collect, normalize, enrich, and store security data across cloud workloads and endpoints</li> <li>Build tools for investigation, enrichment, evidence collection, host isolation, and credential revocation, and help evolve Vector, Vercel&#39;s AI-powered triage system</li> <li>Participate in on-call and incident response, and turn what you learn into better detections, tooling, and preventative controls</li> </ul> <h2><strong>What you need</strong></h2> <ul> <li>4+ years of experience building detection engineering, security infrastructure, or incident response systems in production</li> <li>Designed, shipped, and operated detections, telemetry pipelines, security tools, or response automation, and can explain the tradeoffs and results</li> <li>Write maintainable production code, such as Python or another suitable language, using tests, code review, and CI/CD to ship safely</li> <li>Investigated security events and validated detections, tuning noise without losing true positives</li> <li>Worked with cloud infrastructure, ideally AWS, including logging, IAM, networking, and containers, and used SQL to investigate data in a SIEM or comparable detection pipeline</li> <li>Operated security agents, sensors, collectors, or other production systems at scale, and can reason about reliability, performance overhead, and rollout safety</li> </ul> <h2><strong>Bonus if you</strong></h2> <ul> <li>Have experience with Go, Rust, Terraform, osquery, or eBPF</li> <li>Have a background in adversary emulation or endpoint security engineering</li> <li>Have built AI-driven security automation or age",
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-17T02:41:08+00:00",
+        "description": "Job Title: Senior Integrations Engineer Location Preference: 100% remote in LATAM with preference in Chile working EST Time Zone Duration: 1-Year Assignment with possibility of extension NTT DATA is a team of more than 139,000 diverse professionals operating in more than 50 countries worldwide. Our sectors of activity include telecommunications, finance, industry, utilities, energy, public administration, and health. Our mission? Offer technological solutions, business, strategy, development, and application maintenance while being a benchmark in consulting. Thanks to the collaboration between teams, the human quality of our people, and the fact that we do not conform to what is established, we always seek innovation that brings us closer to the future. Our essence has led us to the forefront of technology, breaking paradigms and providing solutions that truly respond to each client's needs. Our talent has led us to be one of the top six technology companies in the world. Because #Greattech, needs #GreatPeople, like you NTT Data seeks high-achieving team players who quickly adapt to new challenges and entrepreneurial ventures. We are looking for a Senior Integrations Engineer to work with our global client for a fully remote opportunity in LATAM working EST hours. Position Summary Data integration engineer specialized in designing, developing, and operating enterprise data pipelines on ETL tools; Informatica IDMC (Intelligent Data Management Cloud / IICS) as the primary platform, with strong capabilities in feeding the Databricks Lakehouse. Able to work across cloud-agnostic environments (Azure, AWS, GCP) and to apply AI-assisted development with CLAIRE GPT and CLAIRE Copilot to accelerate the build cycle and reduce time-to-delivery. Key Responsibilities Design and implement ingestion, transformation, and distribution pipelines with CDI and Cloud Mass Ingestion. Build and optimize ingestion and ELT into the Databricks Lakehouse using IDMC for Databricks and Delta Lake patterns. Migrate PowerCenter workloads to IDMC using structured methodology and internal accelerators. Operate and maintain integration infrastructure (Secure Agents, runtimes) on Azure and AWS under SLA standards. Apply CLAIRE GPT/Copilot to optimize the mapping development cycle and reduce delivery time. Requirements Technical Skills: Informatica IDMC · Integration Core Cloud Data Integration (CDI): Mapping Designer, SQL ELT with pushdown optimization (full/source/target), Taskflows, mapping partitioning, Dynamic Mappings, parameterization, file listeners, intelligent structure models (CLAIRE-powered), and performance tuning. Cloud Mass Ingestion (CMI): batch and near-real-time ingestion from heterogeneous sources across its variants: Mass Ingestion Databases (CDC), Files, Applications, and Streaming. Cloud Application Integration (CAI): Process Designer, service connectors, guides, and business processes; API and microservices integration. PowerCenter to IDMC: migration and modernization of on-premises pipelines using structured methodology, CDI-PC, and migration accelerators. Platform operations: administration of Secure Agents and runtime environments (Secure Agent Groups), monitoring, and SLA management. Databricks Integration IDMC for Databricks: ingestion and ELT into the Databricks Lakehouse with CDI and Cloud Mass Ingestion, Delta Lake load patterns, and SQL ELT pushdown to Databricks SQL. Connectivity through the Databricks connector (Partner Connect), Unity Ca",
         "eligible": true,
-        "score": 62,
+        "score": 64,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "python",
           "aws",
-          "AI:agent",
-          "AI:agentic"
+          "AI:agent"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:vercel:6273062004",
+        "jobId": "jobicy:149161",
         "rank": 1,
         "language": "en",
-        "aiScore": 62,
+        "aiScore": 64,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (python, aws, AI:agent, AI:agentic).",
-          "Modalidad remota compatible (Remote - United States) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
+          "Alineado con roles de crecimiento IA (aws, AI:agent).",
+          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Security Software Engineer, Detection & Response Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Vercel team,\n\nI'm excited to apply for the Security Software Engineer, Detection & Response role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Integrations Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi NTT DATA team,\n\nI'm excited to apply for the Senior Integrations Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "greenhouse:anthropic:5396384008",
+        "id": "jobicy:169513",
+        "source": "jobicy",
+        "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+        "company": "Truelogic",
+        "location": "LATAM",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+        "applyUrl": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-17T04:12:08+00:00",
+        "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client Our client is an award-winning, independent creative and advertising agency with a rich history of redefining the industry through bold ideas and innovative thinking. Since its founding in 1965, the company has partnered with some of the world's most recognized brands to deliver impactful, results-driven marketing solutions. Combining creativity, data, technology, and strategic business insight, the agency develops integrated campaigns across digital, social, media, and performance marketing, helping brands build meaningful connections with audiences and drive measurable business growth. Job Summary We are seeking a Senior C#/.NET Backend Engineer with deep Microsoft Azure expertise to help build and scale serverless middleware for an enterprise e-commerce platform. In this role, you will extend an existing production proof of concept into multiple load-balanced Azure Function Apps, integrating Shopify Plus (including Shop Pay) and BigCommerce with several enterprise systems. You will join the client's Web team, focusing on Azure architecture, backend integration engineering, scalability, and reliability. This is a 4-month contract opportunity, with an anticipated start date around December 10, offering the chance to contribute to a critical e-commerce integration project in an enterprise environment. Responsibilities Extend an existing, in-production proof of concept into a suite of load-balanced Azure Function Apps using C#/.NET. Build event-driven integrations between Shopify Plus, BigCommerce, and multiple enterprise systems using Azure Functions, API Management, Service Bus, and/or Event Grid. Develop automated workflows for timed product trials, trial expirations, and delayed payment captures. Implement modular enterprise functionality, including cross-platform order routing, inventory synchronization, and automated notifications. Design reliable and secure middleware solutions, implementing authentication, Key Vault secrets management, idempotency, retry logic, and centralized logging across Azure services. Securely validate and process webhooks, including HMAC signature verification and asynchronous processing. Collaborate with the client's Shopify development team to define and implement interfaces between the storefront and middleware. Maintain an efficient feedback and collaboration cycle, providing and responding to feedback within 24 hours. Qualifications and Job Requirements Must-have qualifications Strong professional experience in C#/.NET backend development. Heavy enterprise-scale Azure experience (large, high-volume middle",
+        "eligible": true,
+        "score": 59,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:architecture"
+        ]
+      },
+      "pick": {
+        "jobId": "jobicy:169513",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 59,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:architecture).",
+          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Truelogic team,\n\nI'm excited to apply for the Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "greenhouse:anthropic:5257650008",
         "source": "greenhouse:anthropic",
         "boardToken": "anthropic",
-        "externalJobId": "5396384008",
-        "title": "IT Systems Engineer, Mobile Client Platform Engineer ",
+        "externalJobId": "5257650008",
+        "title": "Staff+ Software Engineer, Inference Velocity",
         "company": "Anthropic",
-        "location": "Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC",
+        "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
         "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008",
-        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
         "applyEmail": null,
         "channel": "greenhouse_api",
         "tags": [],
         "publishedAt": "2026-12-10T15:06:58-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>The Endpoint team (Client Platform Engineering) manages the laptops and handsets every Anthropic employee works on, plus the infrastructure underneath them. We treat the fleet as a distributed platform, not a collection of devices, and every piece of configuration ships as code through pull requests, CI, staging, and a canary group. Today the mobile side of the fleet is BYOD. This role exists to change that. You will design and implement a corporate-issued mobile device program (managed company phones and managed Apple accounts) in every region Anthropic operates in, and take it from early design to production.</p> <p>The team is deliberately lean and runs with high autonomy. You’ll define what a corporate mobile program looks like at Anthropic and own the platform decisions that get it there.</p> <h2>Responsibilities</h2> <ul> <li>Design the corporate-issued mobile device program: device standards, what we issue to whom, and how the program grows from a first region to everywhere Anthropic operates</li> <li>Own the global logistics of issuing hardware: procurement partners, regional coverage, spares, and refresh cycles</li> <li>Bring mobile configuration into the team’s config-as-code pipeline so mobile policies are reviewed, tested, and progressively rolled out like the rest of the fleet</li> <li>Build zero-touch enrollment: Apple Business Manager and ADE with managed Apple accounts on iOS, the zero-touch equivalent on Android, so a new phone works the first time without hands-on setup</li> <li>Own policy, compliance, and device lifecycle for the corporate fleet, from issue to wipe</li> <li>Build telemetry on the corporate fleet: which devices are checking in, OS and patch state, drift between reported and actual state</li> <li>Own managed app distribution for mobile, from app approval through update rollout</li> <li>Partner with Corporate Security on device posture, device trust signals, and travel devices for international trips</li> <li>Decide how corporate-issued and BYOD coexist, and own that boundary as the program rolls out</li> </ul> <h2>You may be a good fit if you</h2> <ul> <li>Have owned a global or multi-region mobile device program end to end, with 8+ years managing corporate fleets at thousands-of-devices scale</li> <li>Go deep on iOS device management: enrollment flows, Apple Business Manager and ADE, APNs and certificate lifecycle, declarative device management</li> <li>Have worked with Android device management and can hold your own in a mixed fleet</li> <li>Treat device configuration as code and have moved past clicking in consoles</li> <li>Have run the infrastructure under an MDM, not just administered a SaaS console: a self-hosted MDM server, AWS, Terraform, and configuration that ships as code</li> <li>Have built or launched a corporate device program, not just operated one, and can decide how it coexists with BYOD</li> <li>Excel at ambiguous problems that touch several teams at once</li> <li>Communicate technical concepts clearly to any audience</li> <li>View IT Engineering as requ",
+        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;heading&quot;>About the role</h2> <p>Anthropic&#39;s Inference organization serves Claude to millions of users and enterprise customers with the speed, reliability, and efficiency that frontier AI demands. We build across GPUs, TPUs, and Trainium, and the complexity of our development environment grows with every platform we add. We&#39;re looking for a Staff engineer to be the technical lead for Inference Developer Productivity: the team that makes every engineer in the org dramatically more effective at building, testing, and shipping inference software.</p> <p>This is a senior IC role with broad technical ownership. You&#39;ll set technical direction for the team&#39;s toolchains, workflows, and feedback loops, and you&#39;ll be the one making the hard calls on architecture, prioritization, and tradeoffs across heterogeneous accelerator platforms. You&#39;ll pair with the team&#39;s Engineering Manager, who owns hiring and people development, while you own the technical roadmap and drive the work. You&#39;ll also partner closely with Anthropic&#39;s central Infrastructure org, where company-wide developer productivity lives, to make sure Inference&#39;s multi-accelerator reality is well served without duplicating effort.</p> <p>This role is for someone who has been the technical anchor on a platform or infrastructure team before, who thinks in systems and feedback loops, and who gets real satisfaction from the moment another engineer stops fighting their environment and starts shipping.</p> <h2 class=&quot;heading&quot;>Key responsibilities</h2> <ul> <li>Set technical direction for Inference Developer Productivity, owning the architecture and roadmap for toolchains, dev environments, and CI/CD across GPU (CUDA), TPU, and Trainium platforms<br><br></li> <li>Be the technical owner of accelerator toolchain management: compilers, drivers, libraries, frameworks, kept current, compatible, and well-tested so Inference engineers focus on model serving instead of environment archaeology<br><br></li> <li>Design and build infrastructure for efficient accelerator usage during development, including devbox environments, pre- and post-land validation automation, and shared tooling that reduces the cost of working across heterogeneous hardware<br><br></li> <li>Define and instrument productivity metrics for the Inference org, building the dashboards and alerting that surface regressions early (smoke tests red for extended periods, build times creeping up, toolchain breakages) and drive them to resolution<br><br></li> <li>Proactively hunt down bottlenecks, toil, and friction across Inference engineering workflows, then design and build the systems that eliminate them<br><br></li> <li>Act as the technical counterpart to Anthropic&#39;s central Infrastructure org, aligning on shared developer productivity initiatives, contributing Inference-specific requirements, and making the call on build vs. adopt<br><br></li> <li>Mentor engineers on the team through design review, code review, and direct collaboration, raising the technical ba",
         "eligible": true,
-        "score": 62,
+        "score": 53,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "aws",
-          "AI:llm"
+          "AI:claude",
+          "AI:architecture"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:anthropic:5396384008",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 62,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (aws, AI:llm).",
-          "Modalidad remota compatible (Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
-        ],
-        "subject": "IT Systems Engineer, Mobile Client Platform Engineer  Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the IT Systems Engineer, Mobile Client Platform Engineer  role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "remotive:2091179",
-        "source": "remotive",
-        "title": "WordPress Theme & Plugin Developer",
-        "company": "Steward Web Development",
-        "location": "Americas, LATAM, Canada, USA timezones",
-        "salaryRaw": "$57K - $67K",
-        "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-        "applyUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "fullstack",
-          "wordpress",
-          "OOP",
-          "themes"
-        ],
-        "publishedAt": "2026-11-24T10:31:32",
-        "description": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team. Key Responsibilities Build custom WordPress themes that closely match designs with meticulous attention to detail Develop custom WordPress plugins with clean, well-structured code Take ownership of WordPress projects from concept to completion Refactor and update existing themes and templates Address other occasional full-stack developer tasks as needed for non-WordPress systems and situations (e.g. newsletter development) Provide limited support for clients who have issues or problems (secondary responsibility) Work Hours & Meetings You must be available to participate in meetings between 8:00 AM – 12:00 PM Los Angeles time (UTC-8) Your work hours will be negotiable. However, this is a full-time position, and the condition of this contract work is that you only work on our projects and on a full-time basis. Preference will be given to candidates that can closely align with our US timezone schedule. You have: At least 4 years of experience building custom WordPress themes and plugins Strong front-end development skills with an eye for detail Deep understanding of code organization, patterns, and OOP Strong English communication skills (written and verbal) The ability to work independently and complete objectives without explicit direction The ability to deliver polished work, self-review, and catch bugs before others do. This means that for any front-end development you do, it should be near pixel-perfect in alignment with the design you're working from.",
-        "eligible": true,
-        "score": 53,
-        "monthlyUsd": 5583,
-        "monthlyCopEstimate": 23400000,
-        "matchedSignals": []
-      },
-      "pick": {
-        "jobId": "remotive:2091179",
+        "jobId": "greenhouse:anthropic:5257650008",
         "rank": 3,
         "language": "en",
         "aiScore": 53,
-        "salarySummary": "~23.4M COP/mes (~$5583 USD/mes)",
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (Product/Frontend/Mobile).",
-          "Modalidad remota compatible (Americas, LATAM, Canada, USA timezones) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+          "Alineado con roles de crecimiento IA (AI:claude, AI:architecture).",
+          "Modalidad remota compatible (Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
+          "Postulación directa vía API pública de Greenhouse."
         ],
-        "subject": "WordPress Theme & Plugin Developer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Steward Web Development team,\n\nI'm excited to apply for the WordPress Theme & Plugin Developer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Staff+ Software Engineer, Inference Velocity Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Inference Velocity role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
