@@ -565,6 +565,8 @@ export function buildCoast(region: Region = "village") {
         true,
       );
   }
+  const vehicle = sea ? boat : carriage;
+  vehicle.userData.destination = "vehicle";
   let journey = 0;
   batches.forEach((materials, parent) =>
     materials.forEach((blocks, material) => {
@@ -658,6 +660,7 @@ export function buildCoast(region: Region = "village") {
     root,
     backdrop,
     parts,
+    vehicle,
     animate,
     dispose() {
       meshes.forEach((m) => m.dispose());

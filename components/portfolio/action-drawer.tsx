@@ -1,6 +1,12 @@
 "use client";
 
-import { useEffect, useRef, type MouseEvent, type ReactNode, type SyntheticEvent } from "react";
+import {
+  useEffect,
+  useRef,
+  type MouseEvent,
+  type ReactNode,
+  type SyntheticEvent,
+} from "react";
 
 export type Gesture =
   | "bow"
@@ -286,49 +292,81 @@ export function ActionDrawer({
   function toggle(event: MouseEvent<HTMLDetailsElement>) {
     const details = detailsRef.current;
     const target = event.target as HTMLElement;
-    if (!details || !target.closest("summary") || target.closest("details") !== details) return;
+    if (
+      !details ||
+      !target.closest("summary") ||
+      target.closest("details") !== details
+    )
+      return;
     event.preventDefault();
-    const body = details.querySelector<HTMLElement>(":scope > .gesture-body");
+    const body = details.querySelector<HTMLElement>(":scope > .gesture-fold");
     const opening = !details.open || closingRef.current;
-    const interruptedHeight = animationRef.current && body ? body.getBoundingClientRect().height : null;
-    const interruptedOpacity = animationRef.current && body ? Number(getComputedStyle(body).opacity) : null;
-    animationRef.current?.cancel();
     closingRef.current = !opening;
-    if (opening) {
+    details.toggleAttribute("data-closing", !opening);
+    if (!details.open) {
       onOpening?.();
       details.open = true;
     }
-    if (!body || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !body.animate) {
-      details.open = opening;
-      body?.style.removeProperty("overflow");
-      body?.style.removeProperty("box-sizing");
+    function settle() {
+      if (!details) return;
+      details.open = !closingRef.current;
+      details.removeAttribute("data-closing");
+      animationRef.current?.cancel();
       animationRef.current = null;
       closingRef.current = false;
+    }
+    if (
+      !body ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !body.animate
+    ) {
+      settle();
       return;
     }
-    body.style.overflow = "hidden";
-    body.style.boxSizing = "border-box";
-    const height = body.scrollHeight;
+    // Rewind the same SVG tracks from their current time, including partial hits.
+    for (const track of details
+      .querySelector(".gesture-art")
+      ?.getAnimations({ subtree: true }) ?? []) {
+      if (!("animationName" in track)) continue;
+      if (opening && track.playbackRate > 0) continue;
+      const end = Number(track.effect?.getComputedTiming().endTime);
+      track.updatePlaybackRate(opening ? 1 : -Math.max(1, end / 340));
+      track.play();
+    }
+    const running = animationRef.current;
+    if (running) {
+      running.reverse();
+      return;
+    }
     const animation = body.animate(
-      opening
-        ? [{ height: `${interruptedHeight ?? 0}px`, opacity: interruptedOpacity ?? 0 }, { height: `${height}px`, opacity: 1 }]
-        : [{ height: `${interruptedHeight ?? height}px`, opacity: interruptedOpacity ?? 1 }, { height: "0px", opacity: 0 }],
-      { duration: 280, easing: "cubic-bezier(.2,.8,.2,1)" },
+      [
+        { gridTemplateRows: "0fr", opacity: 0, transform: "translateY(-6px)" },
+        { gridTemplateRows: "1fr", opacity: 1, transform: "none" },
+      ],
+      { duration: 380, easing: "cubic-bezier(.35,0,.2,1)", fill: "both" },
     );
+    if (!opening) {
+      animation.currentTime = 380;
+      animation.reverse();
+    }
     animationRef.current = animation;
-    animation.onfinish = () => {
-      if (!opening) details.open = false;
-      body.style.removeProperty("overflow");
-      body.style.removeProperty("box-sizing");
-      closingRef.current = false;
-      animationRef.current = null;
-    };
+    animation.onfinish = settle;
   }
 
   return (
-    <details ref={detailsRef} id={id} className={"gesture gesture-" + kind} onClick={toggle} onToggle={onToggle}>
+    <details
+      ref={detailsRef}
+      id={id}
+      className={"gesture gesture-" + kind}
+      onClick={toggle}
+      onToggle={onToggle}
+    >
       <ActionSummary kind={kind} label={label} name={name} />
-      <div className="gesture-body">{children}</div>
+      <div className="gesture-fold">
+        <div className="gesture-clip">
+          <div className="gesture-body">{children}</div>
+        </div>
+      </div>
     </details>
   );
 }

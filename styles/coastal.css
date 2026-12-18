@@ -472,3 +472,59 @@
     @keyframes arrive-on-trail { from { opacity:.68; transform:translateY(14px) } to {opacity:1; transform:none} }
   }
 }
+
+/* The inner clip can shrink to zero even when a map finishes loading. */
+.gesture-fold { display:grid; grid-template-rows:1fr; min-width:0; }
+.gesture-clip { min-height:0; min-width:0; overflow:clip; }
+.gesture[data-closing] > summary .gesture-sign::after { transform:rotate(90deg); }
+.gesture[data-closing] .gesture-clip { pointer-events:none; }
+.portfolio {
+  --lift: cubic-bezier(.2,.78,.22,1);
+  --rim-wood:#977348;
+}
+.portfolio .gesture-trigger {
+  min-height:58px; border:1px solid var(--rim-wood); border-radius:5px;
+  background:#fff3d6; color:#193f38; box-shadow:0 4px var(--rim-wood),inset 0 3px #fffbea;
+  transition:background-color .24s, border-color .24s, transform .24s var(--lift), box-shadow .24s var(--lift);
+}
+.portfolio .gesture-trigger:hover { filter:none; }
+.portfolio .gesture[open]:not([data-closing]) > summary {
+  background:#ffdf95; box-shadow:0 2px #876034,inset 0 3px #ffefbf;
+}
+.gesture-sign { transition:rotate .35s var(--lift); }
+.gesture[open]:not([data-closing]) .gesture-sign { rotate:180deg; }
+.portfolio .gesture-art { transition:translate .28s var(--lift); }
+.portfolio :is(.miga-buttons button,.miga-buttons select,.miga-rotate,.shelf-actions button,.journey-stops button,.journey-controls button,.journey-links a,.contact-actions a) {
+  transition:translate .22s var(--lift),background-color .22s, color .22s, opacity .24s,box-shadow .22s;
+}
+.portfolio :is(.miga-buttons button,.miga-buttons select,.miga-rotate,.shelf-actions button) {
+  cursor:pointer; background:#fff6dc; color:#17493e; border:1px solid #789468; box-shadow:0 3px #598364;
+}
+.portfolio .miga-buttons .miga-mode { background:#d5f2cf; }
+.portfolio .miga-buttons button:disabled,.portfolio .shelf-actions button:disabled { opacity:.48; cursor:default; box-shadow:none; }
+.miga-rotate { transition:rotate .54s var(--lift),translate .2s !important; }
+.shelf-track { flex:1; height:5px; align-self:center; background:#91bf6e; margin-inline:5px 14px; position:relative; }
+.shelf-track::before {
+  content:""; display:block; width:100%; height:100%; background:#327360;
+  transform-origin:left; transform:scaleX(var(--progress,0));
+}
+.shelf-track::after {
+  content:""; position:absolute; top:-4px; left:calc((100% - 12px) * var(--progress,0));
+  width:12px; height:12px; background:#ffce64; box-shadow:0 3px #986336, inset 0 2px #fff2b1;
+}
+.voxel-model.chest { transition:translate .35s var(--lift),rotate .35s var(--lift); }
+.chest-body::before { content:"";position:absolute;inset:0 5px;border-inline:4px solid #f3b758;box-shadow:inset 0 4px #794128; }
+.chest-glow::before,.chest-glow::after { content:""; position:absolute; width:6px; height:6px; background:#fff4a6; box-shadow:2px 2px #ce8733; }
+.chest-glow::before { left:-14px; top:13px; }
+.chest-glow::after { right:-17px; top:6px; }
+.portfolio :is(button,a,summary,select,canvas):focus-visible { outline:3px solid #10565b; outline-offset:4px; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .gesture:not([open]) > summary:is(:hover,:focus-visible) .gesture-art { translate:3px -2px; }
+  .voxel-object:is(:hover,:focus-visible) .chest { translate:0 -4px; rotate:y 7deg; }
+  .voxel-object:not(.is-active):is(:hover,:focus-visible) .chest-lid { transform:rotateX(-18deg); }
+  .portfolio :is(.miga-buttons button,.shelf-actions button,.journey-stops button,.journey-links a,.contact-actions a):not(:disabled):hover { translate:0 -2px; }
+  .portfolio .gesture-trigger:hover { background:#ffebba; box-shadow:0 5px var(--rim-wood),inset 0 3px #fffbea; }
+}
+.portfolio :is(.miga-buttons button,.shelf-actions button,.journey-stops button,.miga-rotate):not(:disabled):active { translate:0 2px; box-shadow:none; }
+.portfolio .gesture-trigger:active { transform:translateY(2px); box-shadow:0 1px var(--rim-wood); }
+@media (prefers-reduced-motion:reduce) { .portfolio .miga-rotate { transition:none !important; } }

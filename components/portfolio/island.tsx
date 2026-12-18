@@ -204,7 +204,7 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const view = useRef<ReturnType<typeof islandView> | null>(null),
     cursor = useRef<Tile | null>(null);
-  const [angle, setAngle] = useState(0),
+  const angle = useRef(0),
     [tool, setTool] = useState<Tool>("food");
   const [eaten, pending, , phase, active] = useSyncExternalStore(
     sim.subscribe,
@@ -234,7 +234,7 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
         );
       el.width = Math.max(1, Math.round(rect.width * ratio));
       el.height = Math.max(1, Math.round(rect.height * ratio));
-      if (el.getContext("2d")) view.current = islandView(el, angle);
+      if (el.getContext("2d")) view.current = islandView(el, angle.current);
       draw();
     }
     function visible(on: boolean) {
@@ -265,7 +265,7 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
       window.removeEventListener("resize", resize);
       view.current = null;
     };
-  }, [sim, angle]);
+  }, [sim]);
   function point(clientX: number, clientY: number) {
     const el = canvas.current!,
       r = el.getBoundingClientRect();
@@ -347,7 +347,16 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
           className="miga-rotate"
           aria-label={w.rotate}
           title={w.rotate}
-          onClick={() => setAngle((a) => (a + 1) % 4)}
+          onClick={(event) => {
+            angle.current += 1;
+            event.currentTarget.style.rotate = angle.current * 90 + "deg";
+            const instant = matchMedia(
+              "(prefers-reduced-motion: reduce)",
+            ).matches;
+            view.current?.rotate(instant);
+            cursor.current = null;
+            view.current?.draw(sim.world, null, instant);
+          }}
         >
           ⟳
         </button>
@@ -394,11 +403,13 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
                 : "New round"
               : w[tool]}
           </button>
-          {phase === "awake" && (
-            <button className="miga-mode" onClick={() => sim.toss()}>
-              {locale === "es" ? "Lanzar ovillo" : "Toss yarn"}
-            </button>
-          )}
+          <button
+            disabled={phase !== "awake"}
+            className="miga-mode"
+            onClick={() => sim.toss()}
+          >
+            {locale === "es" ? "Lanzar ovillo" : "Toss yarn"}
+          </button>
           <select
             aria-label={locale === "es" ? "Acción en la isla" : "Island action"}
             value={tool}

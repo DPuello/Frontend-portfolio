@@ -17,10 +17,19 @@ export function ProjectShelf({
     if (!node) return;
     function sync() {
       if (!node) return;
-      setBounds({
+      const next = {
         start: node.scrollLeft < 2,
         end: node.scrollLeft + node.clientWidth >= node.scrollWidth - 2,
-      });
+      };
+      setBounds((old) =>
+        old.start === next.start && old.end === next.end ? old : next,
+      );
+      node.parentElement?.style.setProperty(
+        "--progress",
+        String(
+          node.scrollLeft / Math.max(1, node.scrollWidth - node.clientWidth),
+        ),
+      );
     }
     sync();
     const observer =
@@ -34,20 +43,21 @@ export function ProjectShelf({
   }, []);
   function advance(direction: number) {
     const node = shelf.current;
-    if (!node) return;
+    if (!node || node.children.length < 2) return;
     const stride =
       (node.children[1] as HTMLElement).offsetLeft -
       (node.children[0] as HTMLElement).offsetLeft;
     node.scrollBy({
       left: direction * stride,
       behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "auto"
+        ? "instant"
         : "smooth",
     });
   }
   return (
     <div className="shelf">
       <div className="shelf-actions">
+        <span className="shelf-track" aria-hidden="true" />
         <button
           disabled={bounds.start}
           onClick={() => advance(-1)}
@@ -72,7 +82,6 @@ export function ProjectShelf({
         aria-label={
           locale === "es" ? "Archivo de proyectos" : "Project archive"
         }
-
       >
         {children}
       </div>

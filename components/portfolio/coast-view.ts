@@ -49,7 +49,7 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     : null;
   const ray = new T.Raycaster(),
     pointer = new T.Vector2();
-  const objects = model.parts.map((p) => p.object);
+  const objects = main ? model.parts.map((p) => p.object) : [model.vehicle];
   const states = model.parts.map(() => 0);
   let hover = "",
     focus = "",
@@ -91,7 +91,27 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     camera.updateProjectionMatrix();
     request();
   }
+  const vehicleCenter = new T.Vector3();
   function pick() {
+    if (!main) {
+      // Fill the gaps between individual blocks and allow a 44px touch target.
+      const centerY =
+        region === "about" ? -1.45 : region === "contact" ? 1.18 : 0.96;
+      vehicleCenter
+        .set(0, centerY, 0)
+        .applyMatrix4(model.vehicle.matrixWorld)
+        .project(camera);
+      const halfWidth =
+        region === "experience" ? 2.75 : region === "contact" ? 1.5 : 1.1;
+      const halfHeight = region === "contact" ? 1.3 : 1;
+      if (
+        Math.abs(pointer.x - vehicleCenter.x) <=
+          Math.max(halfWidth / camera.right, (44 * dpr) / width) &&
+        Math.abs(pointer.y - vehicleCenter.y) <=
+          Math.max(halfHeight / camera.top, (44 * dpr) / height)
+      )
+        return "vehicle";
+    }
     ray.setFromCamera(pointer, camera);
     let object: T.Object3D | undefined = ray.intersectObjects(objects, true)[0]
       ?.object;
@@ -137,7 +157,7 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
       el.parentElement?.dataset.travel === "true",
       dt,
     );
-    if (main && inside) {
+    if (inside) {
       hover = pick();
       canvas.style.cursor = hover ? "pointer" : "default";
     }
@@ -196,19 +216,41 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     },
     opts,
   );
-  if (main)
-    el.addEventListener(
-      "click",
-      (e) => {
-        point(e);
-        const id = pick();
-        if (id)
-          nav
-            ?.querySelector<HTMLAnchorElement>('a[href="#' + id + '"]')
+  el.addEventListener(
+    "click",
+    (e) => {
+      point(e);
+      const id = pick();
+      if (id === "vehicle") {
+        el.parentElement
+          ?.querySelector<HTMLButtonElement>(".travel-action")
+          ?.click();
+        return;
+      }
+      if (id)
+        nav?.querySelector<HTMLAnchorElement>('a[href="#' + id + '"]')?.click();
+    },
+    opts,
+  );
+  if (!main) {
+    // Let the moving vehicle pass in front of a landmark's invisible hit area.
+    el.parentElement
+      ?.querySelector<HTMLButtonElement>(".landmark-action")
+      ?.addEventListener(
+        "click",
+        (event) => {
+          if (!event.detail || (event.target as HTMLElement).closest("span"))
+            return;
+          point(event);
+          if (pick() !== "vehicle") return;
+          event.stopPropagation();
+          el.parentElement
+            ?.querySelector<HTMLButtonElement>(".travel-action")
             ?.click();
-      },
-      opts,
-    );
+        },
+        opts,
+      );
+  }
   for (const name of ["focusin", "pointerover"])
     nav?.addEventListener(
       name,

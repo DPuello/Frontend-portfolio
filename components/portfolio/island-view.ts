@@ -34,7 +34,7 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
   const size = Math.min(w / 17.4, h / 11.7),
     ox = w * 0.5,
     oy = h * 0.6;
-  const yaw = (((angle % 4) + 0.53) * Math.PI) / 2,
+  let yaw = (((angle % 4) + 0.53) * Math.PI) / 2,
     cs = Math.cos(yaw),
     sn = Math.sin(yaw);
   function project(x: number, y: number, z: number) {
@@ -122,31 +122,64 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
     bg.fillStyle = i % 3 ? "#c8e7da" : "#b1d8d3";
     bg.fillRect(x, y, size * (0.2 + (i % 4) * 0.14), size * 0.052);
   }
-  [...ground]
-    .sort((a, b) => depth(a) - depth(b))
-    .forEach((b) => drawBlock(bg, b));
+  const water = document.createElement("canvas");
+  water.width = w;
+  water.height = h;
+  water.getContext("2d")!.drawImage(base, 0, 0);
+  const floor = [...ground];
+  function paintGround() {
+    bg.clearRect(0, 0, w, h);
+    bg.drawImage(water, 0, 0);
+    floor.sort((a, b) => depth(a) - depth(b)).forEach((b) => drawBlock(bg, b));
+  }
+  paintGround();
   const props = [...terrain].sort((a, b) => depth(a) - depth(b));
   // Bake each fixed prop once so moving animals can still pass behind individual blocks.
-  const sprites = props.map((b) => {
-    const [x, y] = project(b[0], b[1], b[2]);
-    const halfW =
-      Math.ceil((size * (Math.abs(cs) * b[3] + Math.abs(sn) * b[5])) / 2) + 2;
-    const halfH =
-      Math.ceil(
-        (size *
-          ((Math.abs(sn) * b[3] + Math.abs(cs) * b[5]) * 0.48 + b[4] * 0.89)) /
-          2,
-      ) + 2;
-    const left = Math.floor(x - halfW),
-      top = Math.floor(y - halfH);
-    const image = document.createElement("canvas");
-    image.width = halfW * 2 + 2;
-    image.height = halfH * 2 + 2;
-    const layer = image.getContext("2d")!;
-    layer.translate(-left, -top);
-    drawBlock(layer, b);
-    return { image, left, top, depth: depth(b) };
-  });
+  function bake() {
+    return props.map((b) => {
+      const [x, y] = project(b[0], b[1], b[2]);
+      const halfW =
+        Math.ceil((size * (Math.abs(cs) * b[3] + Math.abs(sn) * b[5])) / 2) + 2;
+      const halfH =
+        Math.ceil(
+          (size *
+            ((Math.abs(sn) * b[3] + Math.abs(cs) * b[5]) * 0.48 +
+              b[4] * 0.89)) /
+            2,
+        ) + 2;
+      const left = Math.floor(x - halfW),
+        top = Math.floor(y - halfH);
+      const image = document.createElement("canvas");
+      image.width = halfW * 2 + 2;
+      image.height = halfH * 2 + 2;
+      const layer = image.getContext("2d")!;
+      layer.translate(-left, -top);
+      drawBlock(layer, b);
+      return { image, left, top, depth: depth(b) };
+    });
+  }
+  let sprites = bake();
+  let startAngle = angle,
+    goal = angle,
+    started = 0;
+  function rotate(instant: boolean) {
+    startAngle = angle;
+    goal += 1;
+    started = performance.now();
+    if (instant) updateAngle(1);
+  }
+  function updateAngle(t: number) {
+    angle = startAngle + (goal - startAngle) * t * t * (3 - 2 * t);
+    yaw = (((angle % 4) + 0.53) * Math.PI) / 2;
+    sn = Math.sin(yaw);
+    cs = Math.cos(yaw);
+    paintGround();
+    if (t === 1) {
+      angle = goal;
+      props.sort((a, b) => depth(a) - depth(b));
+      sprites = bake();
+    }
+  }
   function pick(px: number, py: number, allowSpecial = true): Tile {
     const horizontal = (px - ox) / size;
     function plane(y: number) {
@@ -202,6 +235,10 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
     );
   }
   function draw(world: Island, hover: Tile | null, reduced: boolean) {
+    if (angle !== goal)
+      updateAngle(
+        reduced ? 1 : Math.min(1, (performance.now() - started) / 560),
+      );
     ctx.clearRect(0, 0, w, h);
     ctx.drawImage(base, 0, 0);
     const s = world.state,
@@ -550,13 +587,15 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
       raft(0, 0.02, 0, 0.72, 0.19, 1.32, "#a47d59");
       raft(0.22, 0.08, 0.15, 0.07, 0.08, 0.62, "#d9b98b");
     }
+    if (angle !== goal) blocks.push(...props);
     blocks.sort((a, b) => depth(a) - depth(b));
     let i = 0;
-    for (const prop of sprites) {
-      while (i < blocks.length && depth(blocks[i]) < prop.depth)
-        drawBlock(ctx, blocks[i++]);
-      ctx.drawImage(prop.image, prop.left, prop.top);
-    }
+    if (angle === goal)
+      for (const prop of sprites) {
+        while (i < blocks.length && depth(blocks[i]) < prop.depth)
+          drawBlock(ctx, blocks[i++]);
+        ctx.drawImage(prop.image, prop.left, prop.top);
+      }
     while (i < blocks.length) drawBlock(ctx, blocks[i++]);
     if (hover?.surface) {
       const [x, y] = project(hover.x, hover.h + 0.06, hover.z);
@@ -576,5 +615,5 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
       }
     }
   }
-  return { draw, pick };
+  return { draw, pick, rotate };
 }

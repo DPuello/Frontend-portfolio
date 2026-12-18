@@ -116,3 +116,37 @@ test("landscape actions and normal scrolling", async ({ page }) => {
   await light.click();
   await expect(light).toHaveAttribute("aria-pressed", "false");
 });
+test("rapid drawer reversals settle and release the clip", async ({ page }) => {
+  await page.goto("/es");
+  const drawer = page.locator("#project-archive");
+  await drawer.scrollIntoViewIfNeeded();
+  await drawer.evaluate(async (el) => {
+    const trigger = el.querySelector("summary")!;
+    for (const delay of [125, 55, 0]) {
+      trigger.click();
+      await new Promise((resolve) => setTimeout(resolve, delay));
+    }
+  });
+  await expect(drawer).toHaveAttribute("open", "");
+  await expect(drawer.locator(".shelf-actions")).toBeVisible();
+  await expect
+    .poll(() =>
+      drawer
+        .locator(".gesture-fold")
+        .evaluate((el) => el.getAnimations().length),
+    )
+    .toBe(0);
+  await drawer.locator("summary").click();
+  await expect(drawer).not.toHaveAttribute("open", "");
+});
+test("mobile train responds between carriages", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 820 });
+  await page.goto("/es");
+  const scene = page.locator('[data-region="experience"]');
+  await scene.evaluate((el) =>
+    el.scrollIntoView({ behavior: "instant", block: "center" }),
+  );
+  await expect(scene.locator("canvas")).toBeVisible();
+  await scene.click({ position: { x: 90, y: 124 } });
+  await expect(scene).toHaveAttribute("data-travel", "true");
+});
