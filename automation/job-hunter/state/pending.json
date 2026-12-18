@@ -1,128 +1,143 @@
 {
-  "createdAt": "2026-12-17T18:07:17.345Z",
+  "createdAt": "2026-12-18T17:56:04.176Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "jobicy:149161",
-        "source": "jobicy",
-        "title": "Senior Integrations Engineer",
-        "company": "NTT DATA",
-        "location": "LATAM",
+        "id": "remoteok:1139081",
+        "source": "remoteok",
+        "title": "Senior Frontend Engineer (React",
+        "company": "FinStrat Management",
+        "location": "Latin America",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
-        "applyUrl": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
         "applyEmail": null,
         "channel": "external",
         "tags": [
-          "Software Engineering"
+          "programming"
         ],
-        "publishedAt": "2026-12-17T02:41:08+00:00",
-        "description": "Job Title: Senior Integrations Engineer Location Preference: 100% remote in LATAM with preference in Chile working EST Time Zone Duration: 1-Year Assignment with possibility of extension NTT DATA is a team of more than 139,000 diverse professionals operating in more than 50 countries worldwide. Our sectors of activity include telecommunications, finance, industry, utilities, energy, public administration, and health. Our mission? Offer technological solutions, business, strategy, development, and application maintenance while being a benchmark in consulting. Thanks to the collaboration between teams, the human quality of our people, and the fact that we do not conform to what is established, we always seek innovation that brings us closer to the future. Our essence has led us to the forefront of technology, breaking paradigms and providing solutions that truly respond to each client's needs. Our talent has led us to be one of the top six technology companies in the world. Because #Greattech, needs #GreatPeople, like you NTT Data seeks high-achieving team players who quickly adapt to new challenges and entrepreneurial ventures. We are looking for a Senior Integrations Engineer to work with our global client for a fully remote opportunity in LATAM working EST hours. Position Summary Data integration engineer specialized in designing, developing, and operating enterprise data pipelines on ETL tools; Informatica IDMC (Intelligent Data Management Cloud / IICS) as the primary platform, with strong capabilities in feeding the Databricks Lakehouse. Able to work across cloud-agnostic environments (Azure, AWS, GCP) and to apply AI-assisted development with CLAIRE GPT and CLAIRE Copilot to accelerate the build cycle and reduce time-to-delivery. Key Responsibilities Design and implement ingestion, transformation, and distribution pipelines with CDI and Cloud Mass Ingestion. Build and optimize ingestion and ELT into the Databricks Lakehouse using IDMC for Databricks and Delta Lake patterns. Migrate PowerCenter workloads to IDMC using structured methodology and internal accelerators. Operate and maintain integration infrastructure (Secure Agents, runtimes) on Azure and AWS under SLA standards. Apply CLAIRE GPT/Copilot to optimize the mapping development cycle and reduce delivery time. Requirements Technical Skills: Informatica IDMC · Integration Core Cloud Data Integration (CDI): Mapping Designer, SQL ELT with pushdown optimization (full/source/target), Taskflows, mapping partitioning, Dynamic Mappings, parameterization, file listeners, intelligent structure models (CLAIRE-powered), and performance tuning. Cloud Mass Ingestion (CMI): batch and near-real-time ingestion from heterogeneous sources across its variants: Mass Ingestion Databases (CDC), Files, Applications, and Streaming. Cloud Application Integration (CAI): Process Designer, service connectors, guides, and business processes; API and microservices integration. PowerCenter to IDMC: migration and modernization of on-premises pipelines using structured methodology, CDI-PC, and migration accelerators. Platform operations: administration of Secure Agents and runtime environments (Secure Agent Groups), monitoring, and SLA management. Databricks Integration IDMC for Databricks: ingestion and ELT into the Databricks Lakehouse with CDI and Cloud Mass Ingestion, Delta Lake load patterns, and SQL ELT pushdown to Databricks SQL. Connectivity through the Databricks connector (Partner Connect), Unity Ca",
+        "publishedAt": "2026-12-17T05:00:08+00:00",
+        "description": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth ",
         "eligible": true,
-        "score": 64,
+        "score": 100,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
+          "next.js",
+          "typescript",
+          "react",
+          "expo",
           "aws",
-          "AI:agent"
+          "tailwind",
+          "AI:agent",
+          "AI:agentic"
         ]
       },
       "pick": {
-        "jobId": "jobicy:149161",
+        "jobId": "remoteok:1139081",
         "rank": 1,
         "language": "en",
-        "aiScore": 64,
+        "aiScore": 100,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (aws, AI:agent).",
-          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (next.js, typescript, react, expo).",
+          "Modalidad remota compatible (Latin America) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Senior Integrations Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi NTT DATA team,\n\nI'm excited to apply for the Senior Integrations Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Frontend Engineer (React Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi FinStrat Management team,\n\nI'm excited to apply for the Senior Frontend Engineer (React role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "jobicy:169513",
-        "source": "jobicy",
-        "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
-        "company": "Truelogic",
-        "location": "LATAM",
+        "id": "greenhouse:vercel:5788954004",
+        "source": "greenhouse:vercel",
+        "boardToken": "vercel",
+        "externalJobId": "5788954004",
+        "title": "Software Engineer, Trust & Safety",
+        "company": "Vercel",
+        "location": "Remote - United States",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
-        "applyUrl": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-17T04:12:08+00:00",
-        "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client Our client is an award-winning, independent creative and advertising agency with a rich history of redefining the industry through bold ideas and innovative thinking. Since its founding in 1965, the company has partnered with some of the world's most recognized brands to deliver impactful, results-driven marketing solutions. Combining creativity, data, technology, and strategic business insight, the agency develops integrated campaigns across digital, social, media, and performance marketing, helping brands build meaningful connections with audiences and drive measurable business growth. Job Summary We are seeking a Senior C#/.NET Backend Engineer with deep Microsoft Azure expertise to help build and scale serverless middleware for an enterprise e-commerce platform. In this role, you will extend an existing production proof of concept into multiple load-balanced Azure Function Apps, integrating Shopify Plus (including Shop Pay) and BigCommerce with several enterprise systems. You will join the client's Web team, focusing on Azure architecture, backend integration engineering, scalability, and reliability. This is a 4-month contract opportunity, with an anticipated start date around December 10, offering the chance to contribute to a critical e-commerce integration project in an enterprise environment. Responsibilities Extend an existing, in-production proof of concept into a suite of load-balanced Azure Function Apps using C#/.NET. Build event-driven integrations between Shopify Plus, BigCommerce, and multiple enterprise systems using Azure Functions, API Management, Service Bus, and/or Event Grid. Develop automated workflows for timed product trials, trial expirations, and delayed payment captures. Implement modular enterprise functionality, including cross-platform order routing, inventory synchronization, and automated notifications. Design reliable and secure middleware solutions, implementing authentication, Key Vault secrets management, idempotency, retry logic, and centralized logging across Azure services. Securely validate and process webhooks, including HMAC signature verification and asynchronous processing. Collaborate with the client's Shopify development team to define and implement interfaces between the storefront and middleware. Maintain an efficient feedback and collaboration cycle, providing and responding to feedback within 24 hours. Qualifications and Job Requirements Must-have qualifications Strong professional experience in C#/.NET backend development. Heavy enterprise-scale Azure experience (large, high-volume middle",
-        "eligible": true,
-        "score": 59,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:169513",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 59,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:architecture).",
-          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Truelogic team,\n\nI'm excited to apply for the Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "greenhouse:anthropic:5257650008",
-        "source": "greenhouse:anthropic",
-        "boardToken": "anthropic",
-        "externalJobId": "5257650008",
-        "title": "Staff+ Software Engineer, Inference Velocity",
-        "company": "Anthropic",
-        "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-        "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
-        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
+        "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
+        "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
         "applyEmail": null,
         "channel": "greenhouse_api",
         "tags": [],
-        "publishedAt": "2026-12-10T15:06:58-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;heading&quot;>About the role</h2> <p>Anthropic&#39;s Inference organization serves Claude to millions of users and enterprise customers with the speed, reliability, and efficiency that frontier AI demands. We build across GPUs, TPUs, and Trainium, and the complexity of our development environment grows with every platform we add. We&#39;re looking for a Staff engineer to be the technical lead for Inference Developer Productivity: the team that makes every engineer in the org dramatically more effective at building, testing, and shipping inference software.</p> <p>This is a senior IC role with broad technical ownership. You&#39;ll set technical direction for the team&#39;s toolchains, workflows, and feedback loops, and you&#39;ll be the one making the hard calls on architecture, prioritization, and tradeoffs across heterogeneous accelerator platforms. You&#39;ll pair with the team&#39;s Engineering Manager, who owns hiring and people development, while you own the technical roadmap and drive the work. You&#39;ll also partner closely with Anthropic&#39;s central Infrastructure org, where company-wide developer productivity lives, to make sure Inference&#39;s multi-accelerator reality is well served without duplicating effort.</p> <p>This role is for someone who has been the technical anchor on a platform or infrastructure team before, who thinks in systems and feedback loops, and who gets real satisfaction from the moment another engineer stops fighting their environment and starts shipping.</p> <h2 class=&quot;heading&quot;>Key responsibilities</h2> <ul> <li>Set technical direction for Inference Developer Productivity, owning the architecture and roadmap for toolchains, dev environments, and CI/CD across GPU (CUDA), TPU, and Trainium platforms<br><br></li> <li>Be the technical owner of accelerator toolchain management: compilers, drivers, libraries, frameworks, kept current, compatible, and well-tested so Inference engineers focus on model serving instead of environment archaeology<br><br></li> <li>Design and build infrastructure for efficient accelerator usage during development, including devbox environments, pre- and post-land validation automation, and shared tooling that reduces the cost of working across heterogeneous hardware<br><br></li> <li>Define and instrument productivity metrics for the Inference org, building the dashboards and alerting that surface regressions early (smoke tests red for extended periods, build times creeping up, toolchain breakages) and drive them to resolution<br><br></li> <li>Proactively hunt down bottlenecks, toil, and friction across Inference engineering workflows, then design and build the systems that eliminate them<br><br></li> <li>Act as the technical counterpart to Anthropic&#39;s central Infrastructure org, aligning on shared developer productivity initiatives, contributing Inference-specific requirements, and making the call on build vs. adopt<br><br></li> <li>Mentor engineers on the team through design review, code review, and direct collaboration, raising the technical ba",
+        "publishedAt": "2026-12-17T17:05:38-05:00",
+        "description": "<div class=&quot;content-intro&quot;><h2>About Vercel:</h2> <p><span data-sheets-root=&quot;1&quot;>Vercel is the agentic infrastructure company, freeing people and agents to ship what&#39;s next. For more than a decade we&#39;ve helped builders move from idea to production with speed, security, and exceptional developer experience.</span></p> <p><span data-sheets-root=&quot;1&quot;>Now we&#39;re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.</span></p></div><p>As a Software Engineer on our Trust &amp; Safety team at Vercel, you’ll build and operate systems that protect millions of developers and projects from abuse at internet scale. You’ll analyze real-world threat actor behavior, detect emerging abuse patterns across large datasets, and design production-ready mitigations to keep the platform safe without slowing developers. This role blends security engineering, data analysis, and applied LLM techniques, working closely with product, infrastructure, and security teams to turn evolving threats into scalable defenses.</p> <p>If you’re based within a pre-determined commuting distance of one of our offices (SF, NY, London, or Berlin), the role includes in-office anchor days on Monday, Tuesday, and Friday. If you&#39;re located beyond that distance, the role is fully remote. For location-specific details, please connect with our recruiting team.</p> <h2>What you will do:</h2> <ul> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Analyze threat actor behavior and evolving abuse patterns across large, heterogeneous datasets to inform detection logic, policy decisions, and scalable mitigations.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Research, prototype, and implement state-of-the-art LLM-driven techniques for abuse detection, classification, and prevention.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Design and develop production-ready systems that detect and disrupt abusive behavior across the Vercel platform.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Build, maintain, and fine-tune internal tools, datasets, and evaluation pipelines for trust and safety workflows.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Collaborate closely with security, product, and infrastructure teams to bring research ideas into stable, scalable production systems.</li> </ul> <h2>About You:</h2> <ul> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>5+ years of experience in abuse prevention, trust &amp; safety, or security engineering.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Strong programming skills in JavaScript/TypeScript and Python.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Hands-on experience working with LLMs, including prompt engineering, evaluation, and fine-tuning.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Collaborate closely with security, product, and infrastructure teams to bring research ideas into stable, scalable production systems.</li> <li>Solid understanding of cloud infrastructure, including AWS.</li> <li>Strong understanding of real-world threat actor behavior and abuse tactics.</li> <li>Experience",
         "eligible": true,
-        "score": 53,
+        "score": 84,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "AI:claude",
-          "AI:architecture"
+          "typescript",
+          "python",
+          "aws",
+          "AI:llm",
+          "AI:agent",
+          "AI:agentic",
+          "AI:typescript"
         ]
       },
       "pick": {
-        "jobId": "greenhouse:anthropic:5257650008",
-        "rank": 3,
+        "jobId": "greenhouse:vercel:5788954004",
+        "rank": 2,
         "language": "en",
-        "aiScore": 53,
+        "aiScore": 84,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:claude, AI:architecture).",
-          "Modalidad remota compatible (Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (typescript, python, aws, AI:llm).",
+          "Modalidad remota compatible (Remote - United States) y stack principal React/TypeScript/Mobile.",
           "Postulación directa vía API pública de Greenhouse."
         ],
-        "subject": "Staff+ Software Engineer, Inference Velocity Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Inference Velocity role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Engineer, Trust & Safety Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Vercel team,\n\nI'm excited to apply for the Software Engineer, Trust & Safety role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "jobicy:153308",
+        "source": "jobicy",
+        "title": "Chief Technology Officer",
+        "company": "Toptal",
+        "location": "LATAM,  Canada,  Europe",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
+        "applyUrl": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-18T02:28:42+00:00",
+        "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe , Toptal is the world’s largest fully remote workforce . We take the best elements of virtual teams and combine them with a support structure that encourages innovation, social interaction, and fun. We see no borders, move at a fast pace, and are never afraid to break the mold. Position Description: As Chief Technology Officer, you will drive execution for the product and engineering teams and put AI at the core of everything the company builds. You will own Toptal’s full technical architecture and you will build it AI-first—utilizing best practices for agentic engineering. AI is not a workstream inside the engineer team—its core to it. You will create and own the AI architecture and best practices the rest of the company utilizes. You will also own the initiatives that put agents into production. You should know how to build and fine-tune foundation models from the ground up, how to engineer best-in-class harnesses, and how to create best practices for agentic engineering that engineering teams adopt to 10x their productivity—without sacrificing quality. Your mindset will be that of a builder and an architect, someone who solves problems in the system itself. No problem will be too large or too small for you to solve yourself. You will set the technical direction and hold the cadenced meetings that turns technical strategy into working, production-ready outcomes. You will be in the design reviews and in the code, not adjacent to them. You will move fast, and you will ensure our engineering team is never the reason an initiative slows down. You are the technical owner of all Toptal’s products. You will collaborate closely with Product to design infrastructure that exposes Toptal’s core business logic through modular interfaces the rest of the business can build on. Alongside a group of hands-on executives, your engineering discipline directly shapes Toptal’s growth, profitability, and operational excellence. You will own resourcing and workforce planning as a doer: scoping the work, sizing the teams, planning headcount against it, defining the role and the bar for every seat. None of that is beneath the role, and we are not interested in someone who thinks these tasks can be done properly by handing it off to HR. Hiring is the highest-leverage work you do, and we want someone who is visibly excited about hiring A-players—with a sense of urgency. Then, you lead the team. You will set the standards, develop people against those standards, and know exactly who is meeting those standards. You will be one of Toptal’s foremost experts on AI, and you will stay ahead of a field that never stops moving. You will coach engineers on agentic best practices, show the executive team what is newly possible with the new AI tooling, and push AI into every function at Toptal. This role runs on high-energy execution and attention to detail. You will bring urgency to every part of it and measure yourself on outcomes. We are not looking for someone to oversee this work. We are looking for someone to drive it and get into the detiwls. This is a remote position. Resumes and communication must be submitted in English. Responsibilities: The following information is intended to describe the general nature and level of work being performed. It ",
+        "eligible": true,
+        "score": 76,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "expo",
+          "AI:agent",
+          "AI:agentic",
+          "AI:architecture",
+          "AI:expo"
+        ]
+      },
+      "pick": {
+        "jobId": "jobicy:153308",
+        "rank": 3,
+        "language": "en",
+        "aiScore": 76,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (expo, AI:agent, AI:agentic, AI:architecture).",
+          "Modalidad remota compatible (LATAM,  Canada,  Europe) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Chief Technology Officer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Toptal team,\n\nI'm excited to apply for the Chief Technology Officer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
