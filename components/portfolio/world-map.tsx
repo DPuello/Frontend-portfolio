@@ -11,6 +11,7 @@ export function WorldMap({
   locale?: "es" | "en";
 }) {
   const [active, setActive] = useState(false);
+  const [travel, setTravel] = useState(false);
   const target =
     region === "experience"
       ? "career-route"
@@ -86,6 +87,7 @@ export function WorldMap({
       className={region === "village" ? "world-map" : "landscape"}
       data-region={region}
       data-active={active}
+      data-travel={travel}
     >
       <div className="coast-fallback" aria-hidden="true">
         <svg viewBox="0 0 600 190" preserveAspectRatio="none" focusable="false">
@@ -110,6 +112,27 @@ export function WorldMap({
         </svg>
       </div>
       <div ref={host} className="world-map-canvas" aria-hidden="true" />
+      {region !== "village" && (
+        <button
+          type="button"
+          className="travel-action"
+          aria-pressed={travel}
+          onClick={() => setTravel((value) => !value)}
+        >
+          {region === "experience"
+            ? spanish
+              ? "Tren"
+              : "Train"
+            : region === "about"
+              ? spanish
+                ? "Teleférico"
+                : "Cable car"
+              : spanish
+                ? "Velero"
+                : "Sailboat"}
+          <span aria-hidden="true">{travel ? " ←" : " →"}</span>
+        </button>
+      )}
       {region !== "village" && (
         <button
           type="button"

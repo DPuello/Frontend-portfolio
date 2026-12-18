@@ -97,14 +97,20 @@ test("landscape actions and normal scrolling", async ({ page }) => {
     const scene = page.locator('[data-region="' + name + '"]');
     await scene.scrollIntoViewIfNeeded();
     await expect(scene.locator("canvas")).toBeVisible();
-    const trigger = scene.locator("button");
+    const trigger = scene.locator(".landmark-action");
     await trigger.click();
     await expect(page.locator("#" + target)).toHaveAttribute("open", "");
     await expect(trigger).toHaveAttribute("aria-expanded", "true");
     await page.locator("#" + target + " summary").click();
     await expect(trigger).toHaveAttribute("aria-expanded", "false");
   }
-  const light = page.locator('[data-region="contact"] button');
+  for (const ride of await page.locator(".travel-action").all()) {
+    await ride.click();
+    await expect(ride).toHaveAttribute("aria-pressed", "true");
+    await ride.click();
+    await expect(ride).toHaveAttribute("aria-pressed", "false");
+  }
+  const light = page.locator('[data-region="contact"] .landmark-action');
   await light.click();
   await expect(light).toHaveAttribute("aria-pressed", "true");
   await light.click();

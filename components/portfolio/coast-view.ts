@@ -77,7 +77,7 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     if (!w || !h) return;
     width = Math.round(w * dpr);
     height = Math.round(h * dpr);
-    const half = Math.max(14.4, (5.8 * w) / h);
+    const half = Math.max(main ? 14.4 : 13, ((main ? 5.8 : 5.15) * w) / h);
     const landmark =
       region === "contact" ? 7 : region === "experience" ? 5 : -4.8;
     el.parentElement?.style.setProperty(
@@ -129,7 +129,14 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     camera.updateMatrixWorld();
     model.root.position.x = wind * 0.06;
     const activated = el.parentElement?.dataset.active === "true";
-    model.animate(quiet.matches ? 0 : clock, wind, quiet.matches, activated);
+    model.animate(
+      quiet.matches ? 0 : clock,
+      wind,
+      quiet.matches,
+      activated,
+      el.parentElement?.dataset.travel === "true",
+      dt,
+    );
     if (main && inside) {
       hover = pick();
       canvas.style.cursor = hover ? "pointer" : "default";
@@ -260,7 +267,7 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
   const state = new MutationObserver(request);
   state.observe(el.parentElement!, {
     attributes: true,
-    attributeFilter: ["data-active"],
+    attributeFilter: ["data-active", "data-travel"],
   });
   const size = new ResizeObserver(resize);
   size.observe(el);

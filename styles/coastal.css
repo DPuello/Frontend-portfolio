@@ -424,3 +424,51 @@
 .landmark-action:active span { transform: translateY(1px); }
 #career-route, #toolkit { scroll-margin-top: 100px; }
 .experience-section, .about-section { border: none; }
+
+/* Keep the controls on the near bank, outside the moving silhouettes. */
+.travel-action {
+  position: absolute; left: 26%; bottom: 3%; transform: translateX(-50%);
+  background: transparent; border: 0; color: #14493e; cursor: pointer;
+  padding: 6px 8px; font: 600 clamp(11px, 1.1vw, 15px)/1.35 var(--mono);
+  transition: color .25s, translate .25s;
+}
+[data-region=about] .travel-action { left: 74%; }
+.travel-action::before { content: ""; position: absolute; inset: -9px -4px; }
+.travel-action span { display: inline-block; transition: translate .32s; }
+.travel-action:is(:hover,:focus-visible) span { translate: 4px 0; }
+.travel-action[aria-pressed=true]:hover span { translate: -4px 0; }
+.travel-action:active { translate: 0 2px; }
+.landscape:has(.map-unavailable) .travel-action { display: none; }
+.landscape { margin-block: -1px; z-index: 1; }
+.landscape canvas { animation: settle-world .48s ease-out both; }
+@keyframes settle-world { from {opacity:0} to {opacity:1} }
+.landscape + .section, .landscape + .contact-section { padding-top: clamp(32px,4vw,76px); }
+.experience-list { position: relative; padding-inline-start: 26px; }
+.experience-list::before {
+  content:""; position:absolute; left:5px; top:0; bottom:0;
+  width:3px; background:#79ae8c; box-shadow: 3px 0 #afcfaa;
+}
+.experience-list li { position:relative; }
+.experience-list li:hover { transform:none; background:transparent; }
+.experience-list li::before {
+  content:""; position:absolute; left:-25px; top:calc(50% - 6px);
+  width:12px; height:12px; background:#fff2bd; border:3px solid #326551;
+  box-shadow: 0 3px #326551; transition: transform .32s, background-color .32s;
+}
+.experience-list li:hover::before { transform:translateY(-4px); background:#ffb54e; }
+.voxel-section .kicker::before {
+  content:""; display:inline-block; width:9px; height:9px; margin-right:13px;
+  background:#ffcc68; box-shadow: 3px 0 #bd7439, 0 3px #945531, 3px 3px #945531;
+}
+.about-section .kicker::before { background:#f8ffff; box-shadow:3px 0 #759fac,0 3px #427583,3px 3px #427583; }
+.contact-panel .kicker::before { background:#ff754c; box-shadow:3px 0 #cd5434,0 3px #994733,3px 3px #994733; }
+@media (prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:view()) {
+    .case-body, .experience-list li, .about-intro > div, .contact-panel > h2 {
+      animation: arrive-on-trail linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+    @keyframes arrive-on-trail { from { opacity:.68; transform:translateY(14px) } to {opacity:1; transform:none} }
+  }
+}

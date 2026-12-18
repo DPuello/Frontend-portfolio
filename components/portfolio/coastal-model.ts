@@ -480,6 +480,92 @@ export function buildCoast(region: Region = "village") {
     for (let j = 0; j < 4; j++)
       b(root, -8 + j * 2, 0.35, 1.8, 0.25, 1.25, 0.26, wood);
   }
+  // Vehicles are local groups so the entire trip only changes one transform.
+  const carriage = group(root, 0, 0, forest ? 3.7 : 1.8);
+  const steam: T.Group[] = [];
+  if (forest) {
+    for (let i = -42; i <= 42; i++)
+      b(root, i * 0.54, 0.06, 3.7, 0.28, 0.095, 1.18, wood);
+    for (const z of [3.34, 4.06]) b(root, 0, 0.13, z, 46, 0.095, 0.095, glass);
+    for (const x of [-1.36, 1.36]) {
+      b(carriage, x, 0.72, 0, 2.55, 0.62, 1.12, 0xce4830);
+      b(carriage, x, 1.25, 0, 2.48, 0.68, 1.06, trim);
+      b(carriage, x, 1.65, 0, 2.69, 0.18, 1.28, glass);
+      for (const j of [-1, 0, 1])
+        b(carriage, x + j * 0.74, 1.27, 0.54, 0.56, 0.47, 0.07, 0x316479);
+      for (const j of [-1, 1]) {
+        b(carriage, x + j * 0.87, 0.39, 0.48, 0.42, 0.43, 0.24, 0x283744);
+        b(carriage, x + j * 0.87, 0.39, 0.61, 0.18, 0.18, 0.04, 0xfabb45);
+      }
+    }
+    b(carriage, 2.24, 1.9, 0, 0.32, 0.43, 0.36, timber);
+    for (let i = 0; i < 4; i++) {
+      const puff = group(carriage, 0, 0, 0);
+      b(puff, 0, 0, 0, 0.32, 0.34, 0.34, 0xfff6dc, true);
+      steam.push(puff);
+    }
+  }
+  if (alpine) {
+    const cable = group(root, 5, 4.55, 1.8);
+    cable.rotation.z = 0.11943;
+    b(cable, 0, 0, 0, 19, 0.069, 0.08, glass);
+    for (const x of [-2, 12]) {
+      const h = 4.55 + (x - 5) * 0.12;
+      b(root, x, h / 2, 1.8, 0.2, h, 0.3, glass);
+      b(root, x, h, 1.8, 0.72, 0.26, 0.55, timber);
+      b(root, x, 0.35, 1.8, 0.64, 0.7, 0.64, 0x647785);
+    }
+    b(carriage, 0, -0.38, 0, 0.14, 0.8, 0.14, glass);
+    b(carriage, 0, -1.45, 0, 1.88, 1.42, 1.16, 0xe85330);
+    b(carriage, 0, -1.27, 0, 1.95, 0.75, 1.21, 0x234b62);
+    b(carriage, 0, -1.27, 0.62, 0.12, 0.76, 0.08, trim);
+    b(carriage, 0, -0.78, 0, 2.12, 0.19, 1.36, 0xffbb41);
+    for (let i = 0; i < 48; i++) {
+      const x = rand() * 32 - 16;
+      b(
+        root,
+        x,
+        0.044,
+        rand() * 4 + 2,
+        0.33 + rand(),
+        0.052,
+        0.34,
+        0xf6ffff,
+        true,
+      );
+    }
+  }
+  if (sea) {
+    for (const x of [-11, -9, 11, 13]) {
+      b(root, x, 1.18, 0, 0.34, 2.36, 0.34, wood);
+      for (const side of [-1, 1])
+        for (let i = 0; i < 4; i++)
+          b(
+            root,
+            x + side * (0.22 + i * 0.36),
+            2.52 - 0.09 * i * i,
+            0,
+            0.52,
+            0.3,
+            0.68,
+            i % 2 ? 0x60aa52 : 0x318060,
+          );
+      b(root, x, 2.8, 0, 0.52, 0.42, 0.54, 0x85c45a);
+    }
+    for (let i = 0; i < 9; i++)
+      b(
+        boat,
+        -1.46 - i * 0.21,
+        0.075,
+        0.45 + i * 0.064,
+        0.22,
+        0.04,
+        0.13,
+        0xeafffa,
+        true,
+      );
+  }
+  let journey = 0;
   batches.forEach((materials, parent) =>
     materials.forEach((blocks, material) => {
       const mesh = new T.InstancedMesh(box, material, blocks.length);
@@ -507,7 +593,41 @@ export function buildCoast(region: Region = "village") {
     wind: number,
     quiet: boolean,
     active: boolean,
+    travel: boolean,
+    dt: number,
   ) {
+    const goal = travel ? 1 : 0;
+    journey = quiet
+      ? goal
+      : journey +
+        Math.sign(goal - journey) *
+          Math.min(Math.abs(goal - journey), dt / (sea ? 4 : 3));
+    const progress = journey * journey * (3 - 2 * journey);
+    if (forest) {
+      carriage.position.x = -7 + 16 * progress;
+      steam.forEach((puff, i) => {
+        const t = (time * 0.68 + i * 0.25) % 1;
+        puff.visible = !quiet;
+        puff.position.set(
+          2.24 - t * (travel ? 1.14 : -1.14),
+          2.13 + t * 1.32,
+          0,
+        );
+        puff.scale.setScalar(Math.sin(t * Math.PI) * 1.22);
+      });
+    }
+    if (alpine) {
+      carriage.position.x = 2 + 8 * progress;
+      carriage.position.y = 4.55 + (carriage.position.x - 5) * 0.12;
+      carriage.rotation.z = quiet
+        ? 0
+        : 0.028 * Math.sin(time * 1.75) +
+          0.075 * Math.sin(journey * Math.PI * 2);
+    }
+    if (sea) {
+      boat.position.x = -0.1 + 4.75 * progress;
+      boat.position.z = 2.2 + 2.1 * progress;
+    }
     backdrop.position.x = wind * 0.18;
     clouds.forEach((g, i) => {
       g.position.x =
