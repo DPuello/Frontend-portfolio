@@ -30,20 +30,59 @@ export function buildCoast() {
     seed = (seed * 16807) % 2147483647;
     return (seed - 1) / 2147483646;
   }
-  const grass = [0x88bc70, 0x96c77a, 0x80b66b, 0x9bc87d];
-  for (let x = -12; x <= 12; x++) {
-    for (let z = -5; z <= 5; z++) {
-      const edge = Math.pow(x / 13, 6) + Math.pow(z / 6, 6);
-      if (edge > 0.86 + random() * .22) continue;
-      const path = Math.abs(z - (1.7 + Math.sin(x * .33) * .55)) < .85;
-      const shore = edge > .55;
-      block(root, x, -.65 - (shore ? .1 : 0), z, 1, 1.05, 1, shore ? 0xad8057 : 0x936d4b);
-      block(root, x, -.02, z, 1, .25, 1, path ? 0xd6bd8e : shore ? 0xd5bc87 : grass[Math.floor(random() * grass.length)]);
-      if (!path && !shore && z > 2 && random() > .77) {
-        block(root, x, .22, z, .12, .36, .12, 0x598b50);
-        block(root, x, .43, z, .24, .18, .24, random() > .5 ? 0xf6cc75 : 0xe99881);
+  // A continuous field, seen straight along its depth axis. Its horizon stays
+  // horizontal while the very same cubes change from sky blue to grass green.
+  const fieldGeometry = new THREE.BoxGeometry(1, 1, 1);
+  const normals = fieldGeometry.getAttribute("normal");
+  const faceColors = [];
+  for (let i = 0; i < normals.count; i++) {
+    const shade = normals.getY(i) > .5 ? 1 : normals.getZ(i) > .5 ? .82 : .9;
+    faceColors.push(shade, shade, shade);
+  }
+  fieldGeometry.setAttribute("color", new THREE.Float32BufferAttribute(faceColors, 3));
+  const fieldMaterial = new THREE.MeshBasicMaterial({ vertexColors: true });
+  const columns = 161, rows = 48;
+  const field = new THREE.InstancedMesh(fieldGeometry, fieldMaterial, columns * rows);
+  const transform = new THREE.Object3D();
+  const sky = new THREE.Color(0xbdebf0);
+  const grass = new THREE.Color(0x91c477);
+  const pathColor = new THREE.Color(0xd9bc87);
+  const color = new THREE.Color();
+  const variations = Array.from({ length: columns * rows }, () => random());
+  function resizeField(horizonDepth: number) {
+    const back = -Math.max(6, horizonDepth);
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < columns; col++) {
+        const index = row * columns + col;
+        const x = (col - (columns - 1) / 2) * 1.15;
+        // Neighboring columns share a level horizon with small voxel steps.
+        const edge = back + Math.round(Math.sin(col * .19) + Math.sin(col * .07)) * .45;
+        const step = (42 - edge) / rows;
+        const z = edge + (row + .5) * step;
+        const p = Math.min(1, Math.max(0, (z - edge) / Math.max(1, -edge + 1)));
+        const stagger = (Math.sin(col * .72) * .045 + variations[index] * .035) * Math.sin(p * Math.PI);
+        const q = Math.min(1, Math.max(0, p + stagger));
+        const t = q * q * (3 - 2 * q);
+        transform.position.set(x, -.06, z);
+        transform.scale.set(1.15, .35, step);
+        transform.updateMatrix();
+        field.setMatrixAt(index, transform.matrix);
+        color.copy(sky).lerp(grass, t);
+        if (Math.abs(x) < 15 && Math.abs(z - (1.7 + Math.sin(x * .33) * .55)) < .85)
+          color.lerp(pathColor, .9);
+        color.multiplyScalar(1 - t * variations[index] * .09);
+        field.setColorAt(index, color);
       }
     }
+    field.instanceMatrix.needsUpdate = true;
+    if (field.instanceColor) field.instanceColor.needsUpdate = true;
+    field.computeBoundingSphere();
+  }
+  resizeField(12);
+  for (let n = 0; n < 65; n++) {
+    const x = (random() - .5) * 50, z = 3 + random() * 15;
+    block(root, x, .23, z, .12, .35, .12, 0x598b50);
+    if (n % 3 === 0) block(root, x, .43, z, .24, .18, .24, n % 2 ? 0xf6cc75 : 0xe99881);
   }
   for (const x of [-11, -8, -3, 3, 9, 11]) {
     const z = -3.8;
@@ -55,6 +94,7 @@ export function buildCoast() {
   const positions = [[-7, -.7], [0, -1.8], [7, -.6]];
   positions.forEach(([x, z], kind) => {
     const house = group(root, x, .12, z);
+    house.rotation.y = -.22;
     house.userData.destination = destinations[kind];
     const stone = 0xbda47b, wood = 0x926342, glass = 0x6eb9bc;
     block(house, 0, .1, 0, 3.7, .2, 3, stone);
@@ -115,5 +155,8 @@ export function buildCoast() {
     root.add(batch);
     instances.push(batch);
   });
-  return { root, parts, dispose() { instances.forEach(m => m.dispose()); box.dispose(); materials.forEach(m => m.dispose()); } };
+  return { root, field, parts, resizeField, dispose() {
+    field.dispose(); fieldGeometry.dispose(); fieldMaterial.dispose();
+    instances.forEach(m => m.dispose()); box.dispose(); materials.forEach(m => m.dispose());
+  } };
 }

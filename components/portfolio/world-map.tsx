@@ -18,7 +18,7 @@ export function WorldMap() {
       const scene = new THREE.Scene();
       const camera = new THREE.OrthographicCamera(-14, 14, 7, -7, .1, 100);
       const coast = buildCoast();
-      scene.add(coast.root, new THREE.HemisphereLight(0xfff8e8, 0x749c80, 2));
+      scene.add(coast.root, coast.field, new THREE.HemisphereLight(0xfff8e8, 0x749c80, 2));
       const sun = new THREE.DirectionalLight(0xffe8ba, 2.4);
       sun.position.set(-8, 14, 10);
       scene.add(sun);
@@ -63,7 +63,7 @@ export function WorldMap() {
         angle += (targetAngle - angle) * blend;
         tilt += (targetTilt - tilt) * blend;
         coast.root.rotation.y = angle;
-        camera.position.set(12 + (motion.matches ? 0 : scroll * .8), 15 + tilt * 10, 20);
+        camera.position.set(0, 12 + tilt * 10 + (motion.matches ? 0 : scroll * .35), 20);
         camera.lookAt(0, 0, 0);
         let moving = Math.abs(angle - targetAngle) + Math.abs(tilt - targetTilt) > .0002;
         coast.parts.forEach(({ joint, destination, kind }) => {
@@ -90,6 +90,7 @@ export function WorldMap() {
         const half = Math.max(15, 7 / ratio);
         camera.left = -half; camera.right = half;
         camera.top = half / ratio; camera.bottom = -half / ratio;
+        coast.resizeField(camera.top * .7 / (12 / Math.hypot(12, 20)));
         camera.updateProjectionMatrix();
         request();
       }
@@ -174,15 +175,19 @@ export function WorldMap() {
   }, []);
   return <div className="world-map">
     <div className="coast-fallback" aria-hidden="true">
-      <svg viewBox="0 0 600 190" focusable="false">
-        <path fill="#92704e" d="M40 104 465 42 575 91 575 109 150 171 40 122Z" />
-        <path fill="#91c477" d="M40 104 465 42 575 91 150 153Z" />
-        <path fill="#dfc494" d="m82 113 422-62 22 10-423 62Z" />
-        {[0, 1, 2].map((n) => <g key={n} transform={`translate(${120 + n * 140} ${90 - n * 20})`}>
-          <path fill="#e8c995" d="M0 0 55-8 55-40 0-32Z" />
-          <path fill="#a87952" d="m55-8 17 8 0-32-17-8Z" />
-          <path fill={["#c77451", "#ae855b", "#528c83"][n]} d="m-5-32 60-9 22 9-61 9Z" />
-          <path fill="#72583e" d="m20-4 10-2 0-20-10 2Z" />
+      <svg viewBox="0 0 600 190" preserveAspectRatio="none" focusable="false">
+        <rect width="600" height="190" fill="#bdebf0" />
+        {Array.from({ length: 12 }, (_, row) => Array.from({ length: 30 }, (_, col) => {
+          const p = Math.min(1, row / 7);
+          const color = [189 + (145 - 189) * p, 235 + (196 - 235) * p, 240 + (119 - 240) * p];
+          return <rect key={row * 30 + col} x={col * 20} y={48 + row * 12} width="20.2" height="12.2"
+            fill={`rgb(${color.map(Math.round).join(",")})`} />;
+        }))}
+        {[0, 1, 2].map((n) => <g key={n} transform={`translate(${100 + n * 175} 100)`}>
+          <path fill="#e8c995" d="M0 0h55v-32H0Z" />
+          <path fill="#a87952" d="m55 0 12-6v-32l-12 6Z" />
+          <path fill={["#c77451", "#ae855b", "#528c83"][n]} d="m-4-32 12-8h52l11 8H-4Z" />
+          <path fill="#72583e" d="M20 0v-20h10V0Z" />
         </g>)}
       </svg>
     </div>
