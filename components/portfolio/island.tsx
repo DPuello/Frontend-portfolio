@@ -339,7 +339,7 @@ export function IslandScene({ locale }: { locale: PortfolioLocale }) {
             }
             if (e.key === "Enter" || e.key === " ") {
               e.preventDefault();
-              act(current);
+              act(cursor.current ?? current);
             }
           }}
         />

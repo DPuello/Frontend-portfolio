@@ -1,34 +1,32 @@
 "use client";
 
 import { useState } from "react";
-import { ActionSummary } from "./action-drawer";
+import { flushSync } from "react-dom";
+import { ActionDrawer } from "./action-drawer";
 import dynamic from "next/dynamic";
 import type { PortfolioLocale } from "./content";
 
-const CareerMap = dynamic(() =>
-  import("./career-map").then((module) => module.CareerMap),
+const CareerMap = dynamic(
+  () => import("./career-map").then((module) => module.CareerMap),
+  { loading: () => <div className="journey-loading" aria-hidden="true" /> },
 );
 
 export function MapDrawer({ locale }: { locale: PortfolioLocale }) {
   const [open, setOpen] = useState(false);
   return (
-    <details
-      className="gesture gesture-train"
+    <ActionDrawer
+      kind="train"
+      onOpening={() => flushSync(() => setOpen(true))}
       onToggle={(event) => setOpen(event.currentTarget.open)}
-    >
-      <ActionSummary
-        kind="train"
         label={
           locale === "es"
             ? "Recorrer mi trayectoria en el mapa"
             : "Explore my career map"
         }
-      />
+    >
       {open && (
-        <div className="gesture-body">
           <CareerMap locale={locale} />
-        </div>
       )}
-    </details>
+    </ActionDrawer>
   );
 }

@@ -1,4 +1,6 @@
-import type { ReactNode } from "react";
+"use client";
+
+import { useEffect, useRef, type MouseEvent, type ReactNode, type SyntheticEvent } from "react";
 
 export type Gesture =
   | "bow"
@@ -262,15 +264,69 @@ export function ActionDrawer({
   kind,
   label,
   name,
+  id,
+  onToggle,
+  onOpening,
   children,
 }: {
   kind: Gesture;
   label: string;
   name?: string;
+  id?: string;
+  onToggle?: (event: SyntheticEvent<HTMLDetailsElement>) => void;
+  onOpening?: () => void;
   children: ReactNode;
 }) {
+  const detailsRef = useRef<HTMLDetailsElement>(null);
+  const animationRef = useRef<Animation | null>(null);
+  const closingRef = useRef(false);
+
+  useEffect(() => () => animationRef.current?.cancel(), []);
+
+  function toggle(event: MouseEvent<HTMLDetailsElement>) {
+    const details = detailsRef.current;
+    const target = event.target as HTMLElement;
+    if (!details || !target.closest("summary") || target.closest("details") !== details) return;
+    event.preventDefault();
+    const body = details.querySelector<HTMLElement>(":scope > .gesture-body");
+    const opening = !details.open || closingRef.current;
+    const interruptedHeight = animationRef.current && body ? body.getBoundingClientRect().height : null;
+    const interruptedOpacity = animationRef.current && body ? Number(getComputedStyle(body).opacity) : null;
+    animationRef.current?.cancel();
+    closingRef.current = !opening;
+    if (opening) {
+      onOpening?.();
+      details.open = true;
+    }
+    if (!body || window.matchMedia("(prefers-reduced-motion: reduce)").matches || !body.animate) {
+      details.open = opening;
+      body?.style.removeProperty("overflow");
+      body?.style.removeProperty("box-sizing");
+      animationRef.current = null;
+      closingRef.current = false;
+      return;
+    }
+    body.style.overflow = "hidden";
+    body.style.boxSizing = "border-box";
+    const height = body.scrollHeight;
+    const animation = body.animate(
+      opening
+        ? [{ height: `${interruptedHeight ?? 0}px`, opacity: interruptedOpacity ?? 0 }, { height: `${height}px`, opacity: 1 }]
+        : [{ height: `${interruptedHeight ?? height}px`, opacity: interruptedOpacity ?? 1 }, { height: "0px", opacity: 0 }],
+      { duration: 280, easing: "cubic-bezier(.2,.8,.2,1)" },
+    );
+    animationRef.current = animation;
+    animation.onfinish = () => {
+      if (!opening) details.open = false;
+      body.style.removeProperty("overflow");
+      body.style.removeProperty("box-sizing");
+      closingRef.current = false;
+      animationRef.current = null;
+    };
+  }
+
   return (
-    <details className={"gesture gesture-" + kind}>
+    <details ref={detailsRef} id={id} className={"gesture gesture-" + kind} onClick={toggle} onToggle={onToggle}>
       <ActionSummary kind={kind} label={label} name={name} />
       <div className="gesture-body">{children}</div>
     </details>

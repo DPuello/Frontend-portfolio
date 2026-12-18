@@ -16,6 +16,8 @@ import { ActionDrawer } from "./action-drawer";
 import { MapDrawer } from "./arcade";
 import { ViewportMotion } from "./viewport-motion";
 import { VoxelObject } from "./voxel-objects";
+import { WorldMap } from "./world-map";
+import { TerrainTransition } from "./terrain-transition";
 
 type IconName = "arrow" | "down" | "download" | "plus" | "up" | "mail";
 
@@ -235,6 +237,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
         <main id="main-content" tabIndex={-1}>
           <ViewportMotion />
           <section aria-labelledby="hero-title" className="hero">
+            <WorldMap />
             <div className="hero-content wrap">
               <div className="hero-copy">
                 <div>
@@ -262,6 +265,11 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                 </div>
               </div>
               <IslandScene locale={locale} />
+              <nav className="world-destinations" aria-label={locale === "es" ? "Explorar la isla" : "Explore the island"}>
+                <a href="#projects"><span className="destination-icon destination-icon--work" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL TALLER" : "THE WORKSHOP"}</small><strong>{locale === "es" ? "Proyectos" : "Projects"}</strong></span><b aria-hidden="true">↗</b></a>
+                <a href="#experience"><span className="destination-icon destination-icon--path" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL CAMINO" : "THE JOURNEY"}</small><strong>{locale === "es" ? "Experiencia" : "Experience"}</strong></span><b aria-hidden="true">↗</b></a>
+                <a href="#about"><span className="destination-icon destination-icon--home" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "LA CASA" : "THE HOUSE"}</small><strong>{locale === "es" ? "Sobre mí" : "About me"}</strong></span><b aria-hidden="true">↗</b></a>
+              </nav>
               <div className="hero-foot">
                 <span>
                   <i />
@@ -288,18 +296,20 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </div>
           </section>
 
+          <TerrainTransition />
+
           <section
             aria-labelledby="work-title"
             className="section work-section wrap voxel-section"
             id="projects"
           >
-            <div className="section-head">
+            <div className="section-head section-head--scene">
               <div>
                 <p className="kicker">{text.workLabel}</p>
                 <h2 id="work-title">{text.workTitle}</h2>
               </div>
               <p>{text.workIntro}</p>
-              <VoxelObject kind="chest" locale={locale} />
+              <VoxelObject kind="chest" locale={locale} target="project-archive" />
             </div>
             <div className="case-layout">
               {cases.map((project) => (
@@ -369,6 +379,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
               <p className="kicker">{text.archiveLabel}</p>
               <h3>{text.archiveTitle}</h3>
               <ActionDrawer
+                id="project-archive"
                 kind="pinata"
                 label={
                   locale === "es"
@@ -405,7 +416,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             id="experience"
           >
             <div className="wrap">
-              <div className="section-head">
+              <div className="section-head section-head--scene">
                 <div>
                   <p className="kicker">{text.experienceLabel}</p>
                   <h2 id="experience-title">{text.experienceTitle}</h2>
@@ -435,7 +446,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             id="about"
           >
             <div className="about-intro">
-              <VoxelObject kind="telescope" locale={locale} />
+              <VoxelObject kind="telescope" locale={locale} target="toolkit" />
               <div>
                 <p className="kicker">{text.aboutLabel}</p>
                 <h2 id="about-title">{text.aboutTitle}</h2>
@@ -454,6 +465,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
               </div>
             </div>
             <ActionDrawer
+              id="toolkit"
               kind="camera"
               label={
                 locale === "es" ? "Ver mis herramientas" : "See my toolkit"
