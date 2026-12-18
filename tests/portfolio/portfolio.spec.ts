@@ -5,16 +5,22 @@ for (const locale of ["/", "/es"]) {
     test(`${locale} at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 850 });
       const errors: string[] = [];
-      page.on("pageerror", error => errors.push(error.message));
+      page.on("pageerror", (error) => errors.push(error.message));
       await page.goto(locale);
       await expect(page.locator("h1")).toHaveCount(1);
       for (const id of ["projects", "experience", "about", "contact"]) {
         await expect(page.locator(`#${id}`)).toBeAttached();
       }
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBeTruthy();
-      const cv = page.locator('a[download]').first();
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth + 1,
+        ),
+      ).toBeTruthy();
+      const cv = page.locator("a[download]").first();
       await expect(cv).toBeVisible();
-      expect((await page.request.get(await cv.getAttribute("href") || "")).ok()).toBeTruthy();
+      expect(
+        (await page.request.get((await cv.getAttribute("href")) || "")).ok(),
+      ).toBeTruthy();
       expect(errors).toEqual([]);
     });
   }
@@ -24,7 +30,10 @@ test("drawers reverse and navigation remains usable", async ({ page }) => {
   await page.goto("/es");
   await page.locator(".world-destinations a").first().click();
   await expect(page).toHaveURL(/#projects/);
-  const summary = page.locator("details > summary").filter({ hasText: "Leer caso de estudio" }).first();
+  const summary = page
+    .locator("details > summary")
+    .filter({ hasText: "Leer caso de estudio" })
+    .first();
   await summary.click();
   await expect(summary.locator("..")).toHaveAttribute("open", "");
   await summary.click();
@@ -49,13 +58,19 @@ test("reduced motion and keyboard navigation", async ({ page }) => {
 test("navigation survives without WebGL", async ({ page }) => {
   await page.addInitScript(() => {
     const original = HTMLCanvasElement.prototype.getContext;
-    HTMLCanvasElement.prototype.getContext = function (type: string, ...args: unknown[]) {
+    HTMLCanvasElement.prototype.getContext = function (
+      this: HTMLCanvasElement,
+      type: string,
+      ...args: unknown[]
+    ) {
       if (type.includes("webgl")) return null;
       return (original as Function).call(this, type, ...args);
     } as typeof original;
   });
   await page.goto("/es");
-  await expect(page.locator(".coast-fallback")).toBeVisible();
+  const fallback = page.locator(".coast-fallback");
+  await expect(fallback).toHaveCount(4);
+  for (const scene of await fallback.all()) await expect(scene).toBeVisible();
   await page.locator(".world-destinations a").nth(2).click();
   await expect(page).toHaveURL(/#about/);
 });
@@ -71,4 +86,27 @@ test("hero text and actions do not overlap", async ({ page }) => {
     expect(title!.y + title!.height).toBeLessThanOrEqual(actions!.y + 1);
     expect(actions!.y + actions!.height).toBeLessThanOrEqual(map!.y + 1);
   }
+});
+
+test("landscape actions and normal scrolling", async ({ page }) => {
+  await page.goto("/es");
+  for (const [name, target] of [
+    ["experience", "career-route"],
+    ["about", "toolkit"],
+  ]) {
+    const scene = page.locator('[data-region="' + name + '"]');
+    await scene.scrollIntoViewIfNeeded();
+    await expect(scene.locator("canvas")).toBeVisible();
+    const trigger = scene.locator("button");
+    await trigger.click();
+    await expect(page.locator("#" + target)).toHaveAttribute("open", "");
+    await expect(trigger).toHaveAttribute("aria-expanded", "true");
+    await page.locator("#" + target + " summary").click();
+    await expect(trigger).toHaveAttribute("aria-expanded", "false");
+  }
+  const light = page.locator('[data-region="contact"] button');
+  await light.click();
+  await expect(light).toHaveAttribute("aria-pressed", "true");
+  await light.click();
+  await expect(light).toHaveAttribute("aria-pressed", "false");
 });

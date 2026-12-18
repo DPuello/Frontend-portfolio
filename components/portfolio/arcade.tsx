@@ -15,7 +15,7 @@ export function MapDrawer({ locale }: { locale: PortfolioLocale }) {
   const [open, setOpen] = useState(false);
   return (
     <ActionDrawer
-      kind="train"
+      id="career-route" kind="train"
       onOpening={() => flushSync(() => setOpen(true))}
       onToggle={(event) => setOpen(event.currentTarget.open)}
         label={

@@ -267,8 +267,8 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
               <WorldMap />
               <nav className="world-destinations" aria-label={locale === "es" ? "Explorar la isla" : "Explore the island"}>
                 <a href="#projects"><span className="destination-icon destination-icon--work" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL TALLER" : "THE WORKSHOP"}</small><strong>{locale === "es" ? "Proyectos" : "Projects"}</strong></span><b aria-hidden="true">↗</b></a>
-                <a href="#experience"><span className="destination-icon destination-icon--path" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL CAMINO" : "THE JOURNEY"}</small><strong>{locale === "es" ? "Experiencia" : "Experience"}</strong></span><b aria-hidden="true">↗</b></a>
-                <a href="#about"><span className="destination-icon destination-icon--home" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "LA CASA" : "THE HOUSE"}</small><strong>{locale === "es" ? "Sobre mí" : "About me"}</strong></span><b aria-hidden="true">↗</b></a>
+                <a href="#experience"><span className="destination-icon destination-icon--path" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL MOLINO" : "THE WINDMILL"}</small><strong>{locale === "es" ? "Experiencia" : "Experience"}</strong></span><b aria-hidden="true">↗</b></a>
+                <a href="#about"><span className="destination-icon destination-icon--home" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL OBSERVATORIO" : "THE OBSERVATORY"}</small><strong>{locale === "es" ? "Sobre mí" : "About me"}</strong></span><b aria-hidden="true">↗</b></a>
               </nav>
               <div className="hero-foot">
                 <span>
@@ -277,7 +277,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                 </span>
                 <span className="status-line">
                   <i />
-                  {text.availability}
+                  {locale === "es" ? "Disponible para trabajo remoto" : "Open to remote work"}
                 </span>
               </div>
               <dl
@@ -410,20 +410,19 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </div>
           </section>
 
-          <TerrainTransition biome="experience" />
+          <TerrainTransition biome="experience" locale={locale} />
           <section
             aria-labelledby="experience-title"
             className="section experience-section voxel-section"
             id="experience"
           >
             <div className="wrap">
-              <div className="section-head section-head--scene">
+              <div className="section-head">
                 <div>
                   <p className="kicker">{text.experienceLabel}</p>
                   <h2 id="experience-title">{text.experienceTitle}</h2>
                 </div>
                 <p>{text.experienceIntro}</p>
-                <VoxelObject kind="windmill" locale={locale} />
               </div>
               <ol className="experience-list">
                 {career.map((job) => (
@@ -441,14 +440,13 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </div>
           </section>
 
-          <TerrainTransition biome="about" />
+          <TerrainTransition biome="about" locale={locale} />
           <section
             aria-labelledby="about-title"
             className="section about-section wrap voxel-section"
             id="about"
           >
             <div className="about-intro">
-              <VoxelObject kind="telescope" locale={locale} target="toolkit" />
               <div>
                 <p className="kicker">{text.aboutLabel}</p>
                 <h2 id="about-title">{text.aboutTitle}</h2>
@@ -484,14 +482,13 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </ActionDrawer>
           </section>
 
-          <TerrainTransition biome="contact" />
+          <TerrainTransition biome="contact" locale={locale} />
           <section
             aria-labelledby="contact-title"
             className="contact-section wrap voxel-section"
             id="contact"
           >
             <div className="contact-panel">
-              <VoxelObject kind="lighthouse" locale={locale} />
               <div>
                 <p className="kicker">
                   <span />

@@ -1,162 +1,550 @@
-import * as THREE from "three";
+import * as T from "three";
 
+export type Region = "village" | "experience" | "about" | "contact";
 export const destinations = ["projects", "experience", "about"] as const;
+export const surfaces = {
+  village: 0xade080,
+  experience: 0xd5ecd1,
+  about: 0xe4eff5,
+  contact: 0xa4e6e4,
+};
 
-export function buildCoast() {
-  const root = new THREE.Group();
-  const box = new THREE.BoxGeometry(1, 1, 1);
-  const materials = new Map<number, THREE.MeshLambertMaterial>();
-  const parts: { object: THREE.Group; destination: string; joint: THREE.Group; kind: number }[] = [];
-  function group(parent: THREE.Group, x = 0, y = 0, z = 0) {
-    const child = new THREE.Group();
-    child.position.set(x, y, z);
-    parent.add(child);
-    return child;
-  }
-  function block(parent: THREE.Group, x: number, y: number, z: number, w: number, h: number, d: number, color: number) {
-    let material = materials.get(color);
-    if (!material) {
-      material = new THREE.MeshLambertMaterial({ color });
-      materials.set(color, material);
-    }
-    const mesh = new THREE.Mesh(box, material);
-    mesh.position.set(x, y, z);
-    mesh.scale.set(w, h, d);
-    parent.add(mesh);
-    return mesh;
-  }
-  let seed = 47;
-  function random() {
+export function buildCoast(region: Region = "village") {
+  const root = new T.Group();
+  const backdrop = new T.Group();
+  const box = new T.BoxGeometry();
+  const lit = new T.MeshLambertMaterial();
+  const flat = new T.MeshBasicMaterial();
+  const batches = new Map<T.Group, Map<T.Material, [T.Matrix4, T.Color][]>>();
+  const meshes: T.InstancedMesh[] = [];
+  const parts: {
+    object: T.Group;
+    destination: string;
+    joint: T.Group;
+    kind: number;
+  }[] = [];
+  const crowns: T.Group[] = [],
+    clouds: T.Group[] = [];
+  const leaves: T.Group[] = [];
+  const temp = new T.Object3D();
+  let seed = 928;
+  function rand() {
     seed = (seed * 16807) % 2147483647;
-    return (seed - 1) / 2147483646;
+    return seed / 2147483647;
   }
-  // A continuous field, seen straight along its depth axis. Its horizon stays
-  // horizontal while the very same cubes change from sky blue to grass green.
-  const fieldGeometry = new THREE.BoxGeometry(1, 1, 1);
-  const normals = fieldGeometry.getAttribute("normal");
-  const faceColors = [];
-  for (let i = 0; i < normals.count; i++) {
-    const shade = normals.getY(i) > .5 ? 1 : normals.getZ(i) > .5 ? .82 : .9;
-    faceColors.push(shade, shade, shade);
+  function group(parent: T.Group, x: number, y: number, z: number) {
+    const g = new T.Group();
+    g.position.set(x, y, z);
+    parent.add(g);
+    return g;
   }
-  fieldGeometry.setAttribute("color", new THREE.Float32BufferAttribute(faceColors, 3));
-  const fieldMaterial = new THREE.MeshBasicMaterial({ vertexColors: true });
-  const columns = 161, rows = 48;
-  const field = new THREE.InstancedMesh(fieldGeometry, fieldMaterial, columns * rows);
-  const transform = new THREE.Object3D();
-  const sky = new THREE.Color(0xbdebf0);
-  const grass = new THREE.Color(0x91c477);
-  const pathColor = new THREE.Color(0xd9bc87);
-  const color = new THREE.Color();
-  const variations = Array.from({ length: columns * rows }, () => random());
-  function resizeField(horizonDepth: number) {
-    const back = -Math.max(6, horizonDepth);
-    for (let row = 0; row < rows; row++) {
-      for (let col = 0; col < columns; col++) {
-        const index = row * columns + col;
-        const x = (col - (columns - 1) / 2) * 1.15;
-        // Neighboring columns share a level horizon with small voxel steps.
-        const edge = back + Math.round(Math.sin(col * .19) + Math.sin(col * .07)) * .45;
-        const step = (42 - edge) / rows;
-        const z = edge + (row + .5) * step;
-        const p = Math.min(1, Math.max(0, (z - edge) / Math.max(1, -edge + 1)));
-        const stagger = (Math.sin(col * .72) * .045 + variations[index] * .035) * Math.sin(p * Math.PI);
-        const q = Math.min(1, Math.max(0, p + stagger));
-        const t = q * q * (3 - 2 * q);
-        transform.position.set(x, -.06, z);
-        transform.scale.set(1.15, .35, step);
-        transform.updateMatrix();
-        field.setMatrixAt(index, transform.matrix);
-        color.copy(sky).lerp(grass, t);
-        if (Math.abs(x) < 15 && Math.abs(z - (1.7 + Math.sin(x * .33) * .55)) < .85)
-          color.lerp(pathColor, .9);
-        color.multiplyScalar(1 - t * variations[index] * .09);
-        field.setColorAt(index, color);
+  function b(
+    g: T.Group,
+    x: number,
+    y: number,
+    z: number,
+    w: number,
+    h: number,
+    d: number,
+    c: number,
+    unlit = false,
+  ) {
+    const material = unlit ? flat : lit;
+    let byMaterial = batches.get(g);
+    if (!byMaterial) {
+      byMaterial = new Map();
+      batches.set(g, byMaterial);
+    }
+    let list = byMaterial.get(material);
+    if (!list) {
+      list = [];
+      byMaterial.set(material, list);
+    }
+    temp.position.set(x, y, z);
+    temp.scale.set(w, h, d);
+    temp.updateMatrix();
+    list.push([temp.matrix.clone(), new T.Color(c)]);
+  }
+  const village = region === "village",
+    forest = region === "experience",
+    alpine = region === "about",
+    sea = region === "contact";
+  const base = surfaces[region];
+  const wood = 0x824733,
+    timber = 0x603728,
+    trim = 0xffedbd,
+    glass = 0x285360;
+  // Separate depth planes keep the horizon level and the foreground continuous.
+  for (let i = -48; i <= 48; i++) {
+    const x = i * 0.75;
+    for (let layer = 0; layer < 2; layer++) {
+      const wave =
+        Math.sin(i * 0.22 + layer * 2.4) +
+        0.55 * Math.sin(i * 0.46 + layer) +
+        rand() * 0.38;
+      const height =
+        Math.round((alpine ? 2.9 + wave * 1.2 : 1.5 + wave * 0.65) * 3) / 3;
+      const y =
+        Math.max(0.3, height) * (layer ? 0.62 : 1) * (alpine ? 0.85 : 1);
+      const z = layer ? -5.6 : -7.6;
+      const c = alpine
+        ? [0x90b2c6, 0x658ca0]
+        : sea
+          ? [0x89c9cc, 0x62aeaa]
+          : [0x91cfbd, 0x65b291];
+      b(backdrop, x, y / 2 - 1, z, 0.755, y + 2, 1.65, c[layer], true);
+      if (alpine && y > 2.8)
+        b(backdrop, x, y + 0.02, z, 0.76, 0.34, 1.66, 0xf6fdff, true);
+    }
+  }
+  for (let k = 0; k < (village || sea ? 7 : 0); k++) {
+    const cloud = group(
+      backdrop,
+      (k - 3) * 7.7 + 1,
+      1.65 + rand() * 1.25,
+      -8.8,
+    );
+    cloud.userData.x = cloud.position.x;
+    clouds.push(cloud);
+    for (let j = 0; j < 5; j++) {
+      const h = [0.25, 0.48, 0.82, 0.54, 0.27][j];
+      b(cloud, (j - 2) * 0.63, h / 2, 0, 0.65, h, 0.72, 0xfffef3, true);
+      b(cloud, (j - 2) * 0.63, -0.05, 0.04, 0.65, 0.13, 0.74, 0xe1f6f6, true);
+    }
+  }
+  // All landscape blocks use fixed coordinates. A natural edge leads into the reading surface.
+  b(root, 0, -0.52, 10, 78, 0.94, 32, base, true);
+  for (let i = -38; i <= 38; i++) {
+    const x = i * 0.9;
+    const end = 7 + Math.round(1.35 * Math.sin(i * 0.32) + rand() * 1.6);
+    for (let j = -5; j <= end; j++) {
+      const path =
+        !sea && !alpine && Math.abs(j - 2 - Math.sin(x * 0.44) * 0.73) < 0.78;
+      const bank =
+        sea && (x < -4 + Math.sin(j) * 1.3 || x > 11 - Math.sin(j)) && j < 4;
+      const palette = sea
+        ? bank
+          ? [0xefd098, 0xffdfac]
+          : [0x4dc7c6, 0x5dd5ce, 0x57cfcf]
+        : alpine
+          ? [0x9cbac0, 0xabcaca, 0xa2c1c4]
+          : forest
+            ? [0x79bb82, 0x68aa76, 0x76b880]
+            : [0x94ce64, 0xa2d96e, 0x9ed168, 0x9ad35f];
+      const c = path
+        ? [0xedc688, 0xf3d19b, 0xeac68e][Math.floor(rand() * 3)]
+        : palette[Math.floor(rand() * palette.length)];
+      const top = j >= end - 1 ? base : c;
+      b(root, x, -0.12, j, 0.902, 0.245, 1.005, top, true);
+      if (j < end - 1 && rand() < 0.24)
+        b(
+          root,
+          x + 0.2,
+          0.012,
+          j,
+          0.33,
+          0.018,
+          0.12,
+          sea ? 0xc1f5e8 : path ? 0xd9b37b : alpine ? 0xd6e4e7 : 0xbde681,
+          true,
+        );
+      if (!sea && !path && !alpine && j > 3 && j < end - 1 && rand() < 0.29) {
+        for (let l = 0; l < 3; l++) {
+          const h = 0.09 + rand() * 0.19;
+          b(root, x + l * 0.1, h / 2, j, 0.065, h, 0.065, 0x478847);
+          if (l === 1)
+            b(
+              root,
+              x + 0.1,
+              h,
+              j,
+              0.16,
+              0.13,
+              0.13,
+              rand() > 0.5 ? 0xfffbdf : 0xff9e4d,
+              true,
+            );
+        }
       }
     }
-    field.instanceMatrix.needsUpdate = true;
-    if (field.instanceColor) field.instanceColor.needsUpdate = true;
-    field.computeBoundingSphere();
   }
-  resizeField(12);
-  for (let n = 0; n < 65; n++) {
-    const x = (random() - .5) * 50, z = 3 + random() * 15;
-    block(root, x, .23, z, .12, .35, .12, 0x598b50);
-    if (n % 3 === 0) block(root, x, .43, z, .24, .18, .24, n % 2 ? 0xf6cc75 : 0xe99881);
-  }
-  for (const x of [-11, -8, -3, 3, 9, 11]) {
-    const z = -3.8;
-    block(root, x, .8, z, .38, 1.5, .38, 0x895e40);
-    for (let k = 0; k < 3; k++) {
-      block(root, x, 1.55 + k * .42, z, 1.65 - k * .42, .48, 1.45 - k * .35, [0x438464, 0x55956a, 0x76ad70][k]);
-    }
-  }
-  const positions = [[-7, -.7], [0, -1.8], [7, -.6]];
-  positions.forEach(([x, z], kind) => {
-    const house = group(root, x, .12, z);
-    house.rotation.y = -.22;
-    house.userData.destination = destinations[kind];
-    const stone = 0xbda47b, wood = 0x926342, glass = 0x6eb9bc;
-    block(house, 0, .1, 0, 3.7, .2, 3, stone);
-    let joint: THREE.Group;
-    if (kind === 0) {
-      block(house, 0, .95, 0, 3.2, 1.65, 2.35, 0xe8c995);
-      for (let k = 0; k < 4; k++)
-        block(house, 0, 1.85 + k * .19, 0, 3.65, .2, 2.85 - k * .56, 0xc77451);
-      block(house, .65, .65, 1.19, .65, 1.15, .12, wood);
-      block(house, -.9, 1.05, 1.2, .8, .7, .12, glass);
-      joint = group(house, 0, 1.65, 1.18);
-      for (let k = 0; k < 8; k++)
-        block(joint, -1.4 + k * .4, -.08, .37, .4, .16, .8, k % 2 ? 0xf6d391 : 0xc87554);
-    } else if (kind === 1) {
-      for (let k = 0; k < 6; k++)
-        block(house, 0, .35 + k * .39, 0, 2.3 - k * .16, .4, 2.15 - k * .14, k % 2 ? stone : 0xcbb88e);
-      block(house, 0, 2.55, 0, 1.8, .3, 1.8, 0xa86c48);
-      joint = group(house, 0, 1.75, 1.18);
-      block(joint, 0, 0, .08, .32, .32, .35, wood);
-      for (let k = 0; k < 4; k++) {
-        const arm = group(joint);
-        arm.rotation.z = k * Math.PI / 2;
-        block(arm, 0, .85, 0, .13, 1.65, .14, wood);
-        for (let n = 0; n < 4; n++)
-          block(arm, .23, .55 + n * .3, 0, .4, .22, .12, 0xe9c78b);
-      }
+  function tree(x: number, z: number, s: number, pine = false) {
+    b(
+      root,
+      x + 0.39 * s,
+      0.018,
+      z + 0.28,
+      1.85 * s,
+      0.02,
+      0.96 * s,
+      forest ? 0x488467 : 0x67a551,
+      true,
+    );
+    b(root, x, 0.85 * s, z, 0.36 * s, 1.7 * s, 0.38 * s, wood);
+    const crown = group(root, x, 1.12 * s, z);
+    crown.scale.setScalar(s);
+    crowns.push(crown);
+    if (pine) {
+      for (let j = 0; j < 4; j++)
+        b(
+          crown,
+          0,
+          j * 0.52,
+          0,
+          2.08 - j * 0.46,
+          0.72,
+          2.08 - j * 0.46,
+          [0x277461, 0x398d69, 0x52a46c, 0x80bf6e][j],
+        );
     } else {
-      block(house, 0, .95, 0, 3.1, 1.65, 2.6, 0xe4c49a);
-      block(house, 0, 1.8, 0, 3.4, .25, 2.9, 0xab7353);
-      for (let k = 0; k < 4; k++)
-        block(house, 0, 2.05 + k * .22, 0, 2.25 - k * .42, .24, 2.1 - k * .4, 0x528c83);
-      block(house, -.85, 1, 1.32, .7, .65, .12, glass);
-      block(house, .7, .7, 1.32, .62, 1.15, .12, wood);
-      joint = group(house, .85, 2, .5);
-      block(joint, 0, .32, 0, .15, .65, .15, wood);
-      block(joint, 0, .67, 0, .32, .32, 1, 0x547b88);
-      block(joint, 0, .67, .52, .38, .38, .13, 0xf4c77d);
+      b(crown, 0, 0.6, 0, 2.25, 1.22, 1.84, 0x478c49);
+      b(crown, -0.44, 1.23, 0, 1.92, 0.85, 1.65, 0x76b94c);
+      b(crown, 0.69, 0.9, 0.14, 1.26, 0.89, 1.88, 0x63ad47);
+      b(crown, -0.32, 1.74, -0.1, 1.35, 0.34, 1.13, 0x9fd856);
+      for (let n = 0; n < 8; n++)
+        b(
+          crown,
+          rand() * 1.97 - 1,
+          0.45 + rand() * 0.7,
+          0.94,
+          0.24,
+          0.22,
+          0.19,
+          n % 3 ? 0x589d40 : 0xe88337,
+        );
     }
-    parts.push({ object: house, destination: destinations[kind], joint, kind });
-  });
-  // Batch the stationary ground and vegetation by material.
-  const batches = new Map<THREE.Material, THREE.Mesh[]>();
-  for (const child of [...root.children]) {
-    if (!(child instanceof THREE.Mesh) || Array.isArray(child.material)) continue;
-    const list = batches.get(child.material) ?? [];
-    list.push(child);
-    batches.set(child.material, list);
-    root.remove(child);
+    if (Math.abs(x) < 14 && leaves.length < 16) {
+      const leaf = group(root, x, 1.5 * s, z + 0.92);
+      leaf.userData = { x, s };
+      leaves.push(leaf);
+      b(leaf, 0, 0, 0, 0.17, 0.065, 0.13, 0xe8b944);
+    }
   }
-  const instances: THREE.InstancedMesh[] = [];
-  batches.forEach((meshes, material) => {
-    const batch = new THREE.InstancedMesh(box, material, meshes.length);
-    meshes.forEach((mesh, index) => {
-      mesh.updateMatrix();
-      batch.setMatrixAt(index, mesh.matrix);
-    });
-    batch.instanceMatrix.needsUpdate = true;
-    root.add(batch);
-    instances.push(batch);
+  if (!sea)
+    for (let i = -17; i <= 17; i++) {
+      const x = i * 1.9;
+      if (
+        (alpine && Math.sin(i * 1.32) > 0.14) ||
+        forest ||
+        (village && (Math.abs(x) > 11 || Math.abs(Math.abs(x) - 3.8) < 0.65))
+      )
+        tree(
+          x + rand() * 0.6,
+          -3.4 + rand() * 1.1,
+          (0.5 + rand() * 0.53) * (alpine ? 0.78 : 1),
+          forest || alpine,
+        );
+    }
+  if (alpine) {
+    for (const x of [-12, -9, 1.5, 8, 10.4, 13])
+      tree(x, 0.3 + rand(), 0.85 + rand() * 0.48, true);
+    for (let j = 0; j < 15; j++) {
+      const x = -4.1 + j * 0.53;
+      b(root, x, 0.029, 1.9 + j * 0.3, 0.85, 0.04, 0.62, 0xd6e4e7, true);
+    }
+    for (let j = 0; j < 18; j++) {
+      const x = rand() * 27 - 13.5;
+      b(root, x, 0.14, 3 + rand() * 3, 0.45, 0.27, 0.52, 0x82999f);
+    }
+  }
+  if (village)
+    for (const x of [-12.6, -4.35, 4.5, 12.2])
+      tree(x, -0.8, 1.12 + rand() * 0.3);
+  if (forest)
+    for (const x of [-13, -9, -7, -2, 1, 9, 12])
+      tree(x, 0.2, 0.88 + rand() * 0.6, true);
+  function windowPane(g: T.Group, x: number, y: number, z: number) {
+    b(g, x, y, z, 0.79, 0.86, 0.13, timber);
+    b(g, x, y, z + 0.07, 0.62, 0.68, 0.09, glass);
+    b(g, x, y, z + 0.13, 0.055, 0.68, 0.05, trim);
+    b(g, x, y + 0.08, z + 0.13, 0.62, 0.055, 0.05, trim);
+    b(g, x, y - 0.46, z + 0.08, 0.98, 0.13, 0.28, trim);
+  }
+  function house(kind: number, x: number, z: number) {
+    const g = group(root, x, 0.04, z);
+    g.rotation.y = kind === 2 ? 0.25 : -0.27;
+    g.userData.destination = destinations[kind];
+    b(
+      root,
+      x + 0.57,
+      0.023,
+      z + 0.38,
+      4.42,
+      0.028,
+      3.08,
+      alpine ? 0x7398a2 : forest ? 0x478265 : 0x699e4a,
+      true,
+    );
+    b(g, 0, 0.11, 0, 3.84, 0.22, 3.04, 0xb28c64);
+    let joint: T.Group;
+    if (kind === 0) {
+      b(g, 0, 1.14, 0, 3.44, 1.9, 2.55, 0xf2cb8d);
+      for (const side of [-1, 1])
+        b(g, side * 1.64, 1.16, 1.31, 0.16, 1.97, 0.17, wood);
+      for (let j = 0; j < 6; j++) {
+        b(
+          g,
+          0,
+          2.13 + j * 0.185,
+          0,
+          4.04,
+          0.21,
+          3.26 - j * 0.55,
+          j % 2 ? 0xd45f36 : 0xe37742,
+        );
+        for (let n = 0; n < 3; n++)
+          b(
+            g,
+            -1.67 + n * 1.25 + (j % 2) * 0.27,
+            2.23 + j * 0.185,
+            1.54 - j * 0.275,
+            0.28,
+            0.022,
+            0.16,
+            0xf39654,
+          );
+      }
+      b(g, 1.23, 2.96, -0.38, 0.49, 1.22, 0.48, wood);
+      b(g, 1.23, 3.55, -0.38, 0.65, 0.2, 0.62, timber);
+      windowPane(g, -0.75, 1.16, 1.31);
+      b(g, 0.68, 0.95, 1.32, 0.91, 1.55, 0.16, wood);
+      b(g, 0.68, 1.27, 1.42, 0.56, 0.46, 0.055, glass);
+      b(g, 0.97, 0.81, 1.46, 0.12, 0.11, 0.08, 0xffd356);
+      joint = group(g, 0, 1.98, 1.39);
+      for (let j = 0; j < 9; j++) {
+        const c = j % 2 ? trim : 0xe86439;
+        b(joint, -1.6 + j * 0.4, 0, 0.44, 0.4, 0.14, 0.94, c);
+        b(joint, -1.6 + j * 0.4, -0.14, 0.9, 0.4, 0.24, 0.12, c);
+      }
+      for (let j = 0; j < 3; j++)
+        b(g, -1.43 + j * 0.46, 0.43, 1.77, 0.43, 0.42, 0.48, 0xb97942);
+    } else if (kind === 1) {
+      for (let j = 0; j < 7; j++)
+        b(
+          g,
+          0,
+          0.43 + j * 0.402,
+          0,
+          2.62 - j * 0.155,
+          0.415,
+          2.5 - j * 0.14,
+          j % 2 ? 0xffe7b5 : 0xe4ca98,
+        );
+      for (let j = 0; j < 4; j++)
+        b(
+          g,
+          0,
+          3.08 + j * 0.23,
+          0,
+          2.32 - j * 0.53,
+          0.25,
+          2.32 - j * 0.53,
+          0xb44b32,
+        );
+      b(g, 0, 0.75, 1.28, 0.74, 1.1, 0.15, wood);
+      b(g, 0, 2.22, 1.23, 0.34, 0.34, 1.04, timber);
+      joint = group(g, 0, 2.23, 1.8);
+      for (let k = 0; k < 4; k++)
+        for (let j = 0; j < 6; j++) {
+          const v = 0.22 + j * 0.32,
+            sign = k < 2 ? 1 : -1;
+          const horizontal = k % 2 === 0;
+          b(
+            joint,
+            horizontal ? v * sign : 0,
+            horizontal ? 0 : v * sign,
+            0,
+            horizontal ? 0.33 : 0.12,
+            horizontal ? 0.12 : 0.33,
+            0.13,
+            timber,
+          );
+          if (j > 0)
+            b(
+              joint,
+              horizontal ? v * sign : -0.24 * sign,
+              horizontal ? 0.24 * sign : v * sign,
+              0,
+              horizontal ? 0.28 : 0.38,
+              horizontal ? 0.38 : 0.28,
+              0.09,
+              trim,
+            );
+        }
+      b(joint, 0, 0, 0.12, 0.38, 0.38, 0.28, 0xd38f42);
+    } else {
+      b(g, 0, 1.05, 0, 3.35, 1.82, 2.64, 0xffdfad);
+      b(g, 0, 1.97, 0, 3.76, 0.32, 3.04, wood);
+      for (let j = 0; j < 5; j++)
+        b(
+          g,
+          0,
+          2.24 + j * 0.247,
+          0,
+          2.8 - j * 0.36,
+          0.26,
+          2.65 - j * 0.35,
+          j % 2 ? 0x347875 : 0x459590,
+        );
+      windowPane(g, -0.89, 1.14, 1.35);
+      b(g, 0.63, 0.96, 1.35, 0.78, 1.48, 0.17, wood);
+      joint = group(g, 0.38, 2.91, 0.55);
+      b(joint, 0, 0.29, 0.77, 0.52, 0.49, 1.83, 0x355063);
+      b(joint, 0, 0.29, 1.69, 0.68, 0.65, 0.18, 0xf4bd54);
+      b(joint, 0, 0.29, 1.81, 0.5, 0.46, 0.1, 0x84d8e4);
+      joint.rotation.x = -0.29;
+    }
+    parts.push({ object: g, destination: destinations[kind], joint, kind });
+  }
+  if (village) {
+    house(0, -8, 0);
+    house(1, 0, -0.55);
+    house(2, 8, 0);
+  }
+  if (forest) house(1, 5, -0.4);
+  if (alpine) house(2, -4.8, 0);
+  const lamp = group(root, 7, 3.67, 0);
+  lamp.scale.x = 0.001;
+  const boat = group(root, 1, 0, 2.2);
+  if (sea) {
+    b(boat, 0, 0.26, 0, 2.56, 0.38, 0.88, 0xae5036);
+    b(boat, 0, 0.48, 0, 2.9, 0.12, 1.07, trim);
+    b(boat, 0, 1.44, 0, 0.09, 2.14, 0.09, timber);
+    for (let i = 0; i < 6; i++) {
+      const w = 1.2 - i * 0.18;
+      b(boat, -w / 2 - 0.08, 0.77 + i * 0.28, 0, w, 0.28, 0.14, trim);
+      b(
+        boat,
+        w * 0.36 + 0.07,
+        0.8 + i * 0.22,
+        0,
+        w * 0.72,
+        0.22,
+        0.1,
+        0xffa349,
+      );
+    }
+    b(boat, 0.28, 2.48, 0, 0.59, 0.21, 0.14, 0xe15330);
+    for (let i = 0; i < 6; i++)
+      b(
+        root,
+        7,
+        0.3 + i * 0.56,
+        0,
+        2.05 - i * 0.16,
+        0.57,
+        2.05 - i * 0.16,
+        i % 2 ? 0xe05e40 : trim,
+      );
+    b(root, 7, 3.34, 0, 2, 0.2, 2, glass);
+    b(root, 7, 3.75, 0, 1.12, 0.7, 1.12, 0xffdb76, true);
+    b(root, 7, 4.17, 0, 1.58, 0.21, 1.58, glass);
+    b(root, 7, 4.36, 0, 0.98, 0.21, 0.98, glass);
+    for (let j = 0; j < 5; j++)
+      b(
+        root,
+        7,
+        0.15 - j * 0.06,
+        0,
+        3 + j * 0.79,
+        0.23,
+        3 + j * 0.67,
+        0x657b7e,
+      );
+    for (let j = 0; j < 5; j++)
+      b(
+        lamp,
+        0.68 + j * 0.43,
+        0,
+        0,
+        0.43,
+        0.21 + j * 0.075,
+        0.22 + j * 0.09,
+        0xffefa3,
+        true,
+      );
+    for (let j = 0; j < 48; j++)
+      b(
+        root,
+        rand() * 7 - 2,
+        0.06,
+        rand() * 9 - 2,
+        0.35 + rand() * 0.85,
+        0.07,
+        0.16,
+        0xd6faf0,
+        true,
+      );
+    for (let j = 0; j < 15; j++)
+      b(root, -8 + j * 0.5, 0.32, 1, 0.475, 0.2, 1.66, 0xbb804d);
+    for (let j = 0; j < 4; j++)
+      b(root, -8 + j * 2, 0.35, 1.8, 0.25, 1.25, 0.26, wood);
+  }
+  batches.forEach((materials, parent) =>
+    materials.forEach((blocks, material) => {
+      const mesh = new T.InstancedMesh(box, material, blocks.length);
+      blocks.forEach(([matrix, color], i) => {
+        mesh.setMatrixAt(i, matrix);
+        mesh.setColorAt(i, color);
+      });
+      mesh.castShadow = mesh.receiveShadow = material === lit;
+      parent.add(mesh);
+      meshes.push(mesh);
+    }),
+  );
+  // A shadow-only receiver preserves the exact grass palette in direct sunlight.
+  const shadowMaterial = new T.ShadowMaterial({
+    opacity: 0.26,
+    color: 0x123e45,
   });
-  return { root, field, parts, resizeField, dispose() {
-    field.dispose(); fieldGeometry.dispose(); fieldMaterial.dispose();
-    instances.forEach(m => m.dispose()); box.dispose(); materials.forEach(m => m.dispose());
-  } };
+  const receiver = new T.Mesh(box, shadowMaterial);
+  receiver.scale.set(52, 0.01, 16);
+  receiver.position.set(0, 0.043, 0);
+  receiver.receiveShadow = true;
+  root.add(receiver);
+  function animate(
+    time: number,
+    wind: number,
+    quiet: boolean,
+    active: boolean,
+  ) {
+    backdrop.position.x = wind * 0.18;
+    clouds.forEach((g, i) => {
+      g.position.x =
+        g.userData.x +
+        Math.sin(time * 0.18 + i) * 0.55 +
+        wind * (i % 2 ? 0.37 : -0.37);
+      g.scale.x = 1 + Math.abs(wind) * 0.12;
+    });
+    crowns.forEach((g, i) => {
+      g.rotation.z = quiet
+        ? 0
+        : Math.sin(time * 1.55 + i) * 0.038 + wind * 0.028;
+    });
+    leaves.forEach((g, i) => {
+      const p = (time * 0.22 + i * 0.367) % 1;
+      g.visible = !quiet && p < 0.8;
+      g.position.x = g.userData.x + Math.sin(p * 9 + i) * 0.54 + p * 0.95;
+      g.position.y = (0.8 - p) * 2.45 * g.userData.s + 0.08;
+      g.rotation.z = p * 8 + i;
+    });
+    boat.position.y = quiet ? 0 : Math.sin(time * 1.8) * 0.082;
+    boat.rotation.z = quiet ? 0 : Math.sin(time * 1.4) * 0.045;
+    lamp.rotation.y = quiet ? 0 : time * 0.95;
+    const light = active ? 1 : 0.001;
+    lamp.scale.x = quiet ? light : lamp.scale.x + (light - lamp.scale.x) * 0.18;
+  }
+  return {
+    root,
+    backdrop,
+    parts,
+    animate,
+    dispose() {
+      meshes.forEach((m) => m.dispose());
+      box.dispose();
+      lit.dispose();
+      flat.dispose();
+      shadowMaterial.dispose();
+    },
+  };
 }
