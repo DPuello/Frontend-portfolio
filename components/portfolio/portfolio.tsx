@@ -237,7 +237,6 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
         <main id="main-content" tabIndex={-1}>
           <ViewportMotion />
           <section aria-labelledby="hero-title" className="hero">
-            <WorldMap />
             <div className="hero-content wrap">
               <div className="hero-copy">
                 <div>
@@ -265,6 +264,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                 </div>
               </div>
               <IslandScene locale={locale} />
+              <WorldMap />
               <nav className="world-destinations" aria-label={locale === "es" ? "Explorar la isla" : "Explore the island"}>
                 <a href="#projects"><span className="destination-icon destination-icon--work" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL TALLER" : "THE WORKSHOP"}</small><strong>{locale === "es" ? "Proyectos" : "Projects"}</strong></span><b aria-hidden="true">↗</b></a>
                 <a href="#experience"><span className="destination-icon destination-icon--path" aria-hidden="true"><i /><i /><i /></span><span><small>{locale === "es" ? "EL CAMINO" : "THE JOURNEY"}</small><strong>{locale === "es" ? "Experiencia" : "Experience"}</strong></span><b aria-hidden="true">↗</b></a>
@@ -410,6 +410,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </div>
           </section>
 
+          <TerrainTransition biome="experience" />
           <section
             aria-labelledby="experience-title"
             className="section experience-section voxel-section"
@@ -440,6 +441,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </div>
           </section>
 
+          <TerrainTransition biome="about" />
           <section
             aria-labelledby="about-title"
             className="section about-section wrap voxel-section"
@@ -482,6 +484,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
             </ActionDrawer>
           </section>
 
+          <TerrainTransition biome="contact" />
           <section
             aria-labelledby="contact-title"
             className="contact-section wrap voxel-section"

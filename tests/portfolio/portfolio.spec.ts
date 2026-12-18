@@ -1,0 +1,74 @@
+import { expect, test } from "@playwright/test";
+
+for (const locale of ["/", "/es"]) {
+  for (const width of [320, 390, 768, 820, 1024, 1440, 1920]) {
+    test(`${locale} at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 850 });
+      const errors: string[] = [];
+      page.on("pageerror", error => errors.push(error.message));
+      await page.goto(locale);
+      await expect(page.locator("h1")).toHaveCount(1);
+      for (const id of ["projects", "experience", "about", "contact"]) {
+        await expect(page.locator(`#${id}`)).toBeAttached();
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBeTruthy();
+      const cv = page.locator('a[download]').first();
+      await expect(cv).toBeVisible();
+      expect((await page.request.get(await cv.getAttribute("href") || "")).ok()).toBeTruthy();
+      expect(errors).toEqual([]);
+    });
+  }
+}
+
+test("drawers reverse and navigation remains usable", async ({ page }) => {
+  await page.goto("/es");
+  await page.locator(".world-destinations a").first().click();
+  await expect(page).toHaveURL(/#projects/);
+  const summary = page.locator("details > summary").filter({ hasText: "Leer caso de estudio" }).first();
+  await summary.click();
+  await expect(summary.locator("..")).toHaveAttribute("open", "");
+  await summary.click();
+  await expect(summary.locator("..")).not.toHaveAttribute("open", "");
+  await summary.click();
+  await expect(summary.locator("..")).toHaveAttribute("open", "");
+});
+
+test("reduced motion and keyboard navigation", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/es");
+  const link = page.locator(".world-destinations a").nth(1);
+  await link.focus();
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/#experience/);
+  const summary = page.locator("details > summary").first();
+  await summary.focus();
+  await page.keyboard.press("Enter");
+  await expect(summary.locator("..")).toHaveAttribute("open", "");
+});
+
+test("navigation survives without WebGL", async ({ page }) => {
+  await page.addInitScript(() => {
+    const original = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (type: string, ...args: unknown[]) {
+      if (type.includes("webgl")) return null;
+      return (original as Function).call(this, type, ...args);
+    } as typeof original;
+  });
+  await page.goto("/es");
+  await expect(page.locator(".coast-fallback")).toBeVisible();
+  await page.locator(".world-destinations a").nth(2).click();
+  await expect(page).toHaveURL(/#about/);
+});
+
+test("hero text and actions do not overlap", async ({ page }) => {
+  for (const width of [320, 390, 820, 1440]) {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto("/es");
+    const title = await page.locator("h1").boundingBox();
+    const actions = await page.locator(".hero-actions").boundingBox();
+    const map = await page.locator(".world-map").boundingBox();
+    expect(title && actions && map).toBeTruthy();
+    expect(title!.y + title!.height).toBeLessThanOrEqual(actions!.y + 1);
+    expect(actions!.y + actions!.height).toBeLessThanOrEqual(map!.y + 1);
+  }
+});

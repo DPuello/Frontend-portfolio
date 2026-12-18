@@ -1,260 +1,191 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+
 export function WorldMap() {
   const host = useRef<HTMLDivElement>(null);
-
   useEffect(() => {
     const element = host.current;
     if (!element) return;
     let stopped = false;
     let cleanup = () => {};
-    import("three")
-      .then((THREE) => {
-        if (stopped) return;
-        const scene = new THREE.Scene();
-        const camera = new THREE.OrthographicCamera(-9, 9, 4.5, -4.5, 0.1, 100);
-        camera.position.set(12, 15, 20);
-        camera.lookAt(0, 0, 0);
-        let renderer: import("three").WebGLRenderer;
-        try {
-          renderer = new THREE.WebGLRenderer({
-            antialias: false,
-            alpha: true,
-            powerPreference: "low-power",
-          });
-        } catch {
+    Promise.all([import("three"), import("./coastal-model")]).then(([THREE, { buildCoast }]) => {
+      if (stopped) return;
+      let renderer: import("three").WebGLRenderer;
+      try {
+        renderer = new THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: "low-power" });
+      } catch { return; }
+      const scene = new THREE.Scene();
+      const camera = new THREE.OrthographicCamera(-14, 14, 7, -7, .1, 100);
+      const coast = buildCoast();
+      scene.add(coast.root, new THREE.HemisphereLight(0xfff8e8, 0x749c80, 2));
+      const sun = new THREE.DirectionalLight(0xffe8ba, 2.4);
+      sun.position.set(-8, 14, 10);
+      scene.add(sun);
+      const memory = (navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8;
+      let ratio = Math.min(devicePixelRatio || 1, memory <= 4 ? 1 : 1.5);
+      renderer.setPixelRatio(ratio);
+      element.appendChild(renderer.domElement);
+      const motion = matchMedia("(prefers-reduced-motion: reduce)");
+      const fine = matchMedia("(pointer: fine)");
+      const pointer = new THREE.Vector2();
+      const ray = new THREE.Raycaster();
+      const aim = new THREE.Vector2();
+      let hovered = "";
+      let frame = 0, last = 0, visible = false, lost = false, dirty = true;
+      let scroll = 0, angle = 0, tilt = 0, wheel = 0;
+      let slowFrames = 0;
+      let focused = "";
+      const poses = [0, 0, 0];
+      function request() {
+        dirty = true;
+        if (!frame && visible && !document.hidden && !lost) frame = requestAnimationFrame(draw);
+      }
+      function draw(time: number) {
+        frame = 0;
+        if (!visible || document.hidden || lost) { last = 0; return; }
+        if (last && time - last < 32 && !motion.matches) {
+          frame = requestAnimationFrame(draw);
           return;
         }
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-        renderer.setClearColor(0x000000, 0);
-        element.appendChild(renderer.domElement);
-        const geometry = new THREE.BoxGeometry(1, 1, 1);
-        const materials = new Map<
-          number,
-          import("three").MeshLambertMaterial
-        >();
-        function block(
-          group: import("three").Group,
-          x: number,
-          y: number,
-          z: number,
-          w: number,
-          h: number,
-          d: number,
-          color: number,
-        ) {
-          let material = materials.get(color);
-          if (!material) {
-            material = new THREE.MeshLambertMaterial({ color });
-            materials.set(color, material);
-          }
-          const mesh = new THREE.Mesh(geometry, material);
-          mesh.position.set(x, y, z);
-          mesh.scale.set(w, h, d);
-          group.add(mesh);
+        const dt = last ? Math.min((time - last) / 1000, .05) : .016;
+        if (last && time - last > 48) slowFrames++;
+        else slowFrames = Math.max(0, slowFrames - 1);
+        if (slowFrames > 30 && ratio > 1) {
+          ratio = Math.max(1, ratio - .25);
+          renderer.setPixelRatio(ratio);
+          slowFrames = 0;
         }
-        scene.add(new THREE.HemisphereLight(0xffffff, 0x71966c, 2.2));
-        const sun = new THREE.DirectionalLight(0xfff4d6, 2.2);
-        sun.position.set(-8, 14, 10);
-        scene.add(sun);
-        const world = new THREE.Group();
-        scene.add(world);
-        block(world, 0, -0.65, 0, 24, 1, 11, 0x986d4c);
-        block(world, 0, -0.05, 0, 24, 0.28, 11, 0x77af67);
-        block(world, 0, 0.12, 1.8, 23, 0.08, 1.15, 0xdac296);
-        const destinations = ["projects", "experience", "about"];
-        const buildings: import("three").Group[] = [];
-        for (let i = 0; i < 3; i++) {
-          const house = new THREE.Group();
-          house.position.set((i - 1) * 5, 0, -1);
-          house.userData.destination = destinations[i];
-          world.add(house);
-          buildings.push(house);
-          block(
-            house,
-            0,
-            0.8,
-            0,
-            2.8,
-            1.6,
-            2.2,
-            [0xe5c48e, 0xd9bd88, 0xf1d7a8][i],
-          );
-          block(
-            house,
-            0,
-            1.75,
-            0,
-            3.2,
-            0.35,
-            2.6,
-            [0xc47754, 0x947c58, 0xb26b59][i],
-          );
-          block(house, 0, 0.48, 1.14, 0.55, 0.95, 0.1, 0x825b3d);
-          block(house, -0.85, 0.95, 1.14, 0.48, 0.42, 0.1, 0x75b5b1);
-          block(house, 0.85, 0.95, 1.14, 0.48, 0.42, 0.1, 0x75b5b1);
-          if (i === 0) {
-            block(house, 0, 1.25, 1.3, 2.4, 0.14, 0.65, 0xf5e3b2);
-            block(house, 0, 1.15, 1.62, 2.4, 0.15, 0.12, 0xbd7054);
+        last = time;
+        const blend = motion.matches ? 1 : 1 - Math.exp(-dt * 9);
+        const targetAngle = fine.matches && !motion.matches ? aim.x * .065 : 0;
+        const targetTilt = fine.matches && !motion.matches ? aim.y * .035 : 0;
+        angle += (targetAngle - angle) * blend;
+        tilt += (targetTilt - tilt) * blend;
+        coast.root.rotation.y = angle;
+        camera.position.set(12 + (motion.matches ? 0 : scroll * .8), 15 + tilt * 10, 20);
+        camera.lookAt(0, 0, 0);
+        let moving = Math.abs(angle - targetAngle) + Math.abs(tilt - targetTilt) > .0002;
+        coast.parts.forEach(({ joint, destination, kind }) => {
+          const target = (hovered || focused) === destination ? 1 : 0;
+          poses[kind] += (target - poses[kind]) * blend;
+          if (Math.abs(target - poses[kind]) > .001) moving = true;
+          if (kind === 0) joint.rotation.x = -.3 * poses[kind];
+          if (kind === 1) {
+            if (!motion.matches) wheel += dt * (0.35 + poses[kind] * 1.8);
+            joint.rotation.z = wheel;
           }
-          if (i === 1) {
-            block(house, 0, 2.5, 0, 0.45, 1.3, 0.45, 0x8b6747);
-            block(house, 0, 3.1, 0, 1.6, 0.18, 0.25, 0xe0b66e);
-          }
-          if (i === 2) {
-            block(house, 1.25, 2.1, -0.5, 0.4, 0.8, 0.4, 0xa56b50);
-          }
-        }
-        for (const x of [-11, -8, -2.8, 2.8, 8, 11]) {
-          block(world, x, 0.75, -2.6, 0.4, 1.5, 0.4, 0x846143);
-          block(world, x, 1.8, -2.6, 1.4, 1.1, 1.3, 0x5d9a67);
-          block(world, x + 0.25, 2.35, -2.6, 0.85, 0.45, 0.8, 0x86b96e);
-        }
-        for (const [x, z] of [[-10, 3.8], [-7.5, 3.2], [-3, 4], [1.5, 3.6], [7.4, 3.7], [10, 4]]) {
-          block(world, x, .18, z, .7, .18, .55, 0x98c77d);
-          block(world, x + .2, .32, z, .13, .17, .13, 0xf8df94);
-        }
-        const clouds = [-8, 7].map((x) => {
-          const cloud = new THREE.Group();
-          cloud.position.set(x, 5.5, -5);
-          block(cloud, 0, 0, 0, 2.8, .55, .75, 0xf4fff7);
-          block(cloud, -.5, .38, 0, 1.3, .35, .7, 0xf4fff7);
-          block(cloud, .7, .25, 0, .85, .3, .7, 0xf4fff7);
-          world.add(cloud);
-          return { cloud, x };
+          if (kind === 2) joint.rotation.y = -.65 * poses[kind];
         });
-        const raycaster = new THREE.Raycaster();
-        const pointer = new THREE.Vector2();
-        let hovered: string | undefined;
-        let animationFrame = 0;
-        let previousTime = 0;
-        let previousDraw = 0;
-        let cloudTime = 0;
-        let visible = false;
-        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-        function animate(time: number) {
-          animationFrame = 0;
-          if (!visible || document.hidden) { previousTime = 0; return; }
-          if (time - previousDraw < 33 && !reducedMotion.matches) {
-            animationFrame = requestAnimationFrame(animate);
-            return;
-          }
-          previousDraw = time;
-          const elapsed = previousTime ? Math.min((time - previousTime) / 1000, 0.05) : 0.016;
-          previousTime = time;
-          cloudTime += elapsed;
-          const amount = reducedMotion.matches ? 1 : 1 - Math.exp(-elapsed * 10);
-          let moving = false;
-          buildings.forEach((building) => {
-            const target = building.userData.destination === hovered ? 0.25 : 0;
-            building.position.y += (target - building.position.y) * amount;
-            if (Math.abs(target - building.position.y) > 0.001) moving = true;
-            else building.position.y = target;
-          });
-          if (!reducedMotion.matches) {
-            clouds.forEach(({ cloud, x }, index) => {
-              cloud.position.x = x + Math.sin(cloudTime * .25 + index * 2) * .65;
-            });
-          }
-          renderer.render(scene, camera);
-          if ((moving || !reducedMotion.matches) && !document.hidden) animationFrame = requestAnimationFrame(animate);
-          else previousTime = 0;
-        }
-        function requestRender() {
-          if (!animationFrame && visible && !document.hidden) animationFrame = requestAnimationFrame(animate);
-        }
-        function pick(event: MouseEvent) {
-          const rect = renderer.domElement.getBoundingClientRect();
-          pointer.set(
-            ((event.clientX - rect.left) / rect.width) * 2 - 1,
-            -((event.clientY - rect.top) / rect.height) * 2 + 1,
-          );
-          raycaster.setFromCamera(pointer, camera);
-          const hit = raycaster.intersectObjects(buildings, true)[0];
-          let item: import("three").Object3D | undefined = hit?.object;
-          while (item && !item.userData.destination)
-            item = item.parent ?? undefined;
-          return item?.userData.destination as string | undefined;
-        }
-        function move(event: PointerEvent) {
-          const destination = pick(event);
-          renderer.domElement.style.cursor = destination ? "pointer" : "default";
-          if (destination === hovered) return;
-          hovered = destination;
-          requestRender();
-        }
-        function leave() {
-          hovered = undefined;
-          requestRender();
-        }
-        function click(event: MouseEvent) {
-          const id = pick(event);
-          if (id)
-            document
-              .getElementById(id)
-              ?.scrollIntoView({
-                behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-                  ? "auto"
-                  : "smooth",
-              });
-        }
-        renderer.domElement.addEventListener("pointermove", move);
-        renderer.domElement.addEventListener("pointerleave", leave);
-        renderer.domElement.addEventListener("click", click);
-        document.addEventListener("visibilitychange", requestRender);
-        reducedMotion.addEventListener?.("change", requestRender);
-        function resize() {
-          const width = element!.clientWidth;
-          if (!width) return;
-          const height = element!.clientHeight || Math.max(200, Math.min(330, width * 0.4));
-          renderer.setSize(width, height, false);
-          const ratio = width / height;
-          const halfWidth = Math.max(14, 6 * ratio);
-          camera.left = -halfWidth;
-          camera.right = halfWidth;
-          camera.top = halfWidth / ratio;
-          camera.bottom = -halfWidth / ratio;
-          camera.updateProjectionMatrix();
-          renderer.render(scene, camera);
-        }
-        const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(resize);
-        observer?.observe(element);
-        const visibility = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver(([entry]) => {
-          visible = entry.isIntersecting;
-          if (visible) requestRender();
-          else if (animationFrame) { cancelAnimationFrame(animationFrame); animationFrame = 0; previousTime = 0; }
-        });
-        if (visibility) visibility.observe(element);
-        else { visible = true; requestRender(); }
-        window.addEventListener("resize", resize);
-        resize();
-        cleanup = () => {
-          observer?.disconnect();
-          visibility?.disconnect();
-          window.removeEventListener("resize", resize);
-          document.removeEventListener("visibilitychange", requestRender);
-          reducedMotion.removeEventListener?.("change", requestRender);
-          renderer.domElement.removeEventListener("pointermove", move);
-          renderer.domElement.removeEventListener("pointerleave", leave);
-          renderer.domElement.removeEventListener("click", click);
-          if (animationFrame) cancelAnimationFrame(animationFrame);
-          geometry.dispose();
-          materials.forEach((material) => material.dispose());
-          renderer.dispose();
-          renderer.domElement.remove();
-        };
-      })
-      .catch(() => {});
-    return () => {
-      stopped = true;
-      cleanup();
-    };
+        if (dirty || moving || !motion.matches) renderer.render(scene, camera);
+        dirty = false;
+        if (moving || !motion.matches) frame = requestAnimationFrame(draw);
+        else last = 0;
+      }
+      function resize() {
+        const w = element!.clientWidth, h = element!.clientHeight;
+        if (!w || !h) return;
+        renderer.setSize(w, h, false);
+        const ratio = w / h;
+        const half = Math.max(15, 7 / ratio);
+        camera.left = -half; camera.right = half;
+        camera.top = half / ratio; camera.bottom = -half / ratio;
+        camera.updateProjectionMatrix();
+        request();
+      }
+      function pick(e: PointerEvent | MouseEvent) {
+        const r = renderer.domElement.getBoundingClientRect();
+        pointer.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+        ray.setFromCamera(pointer, camera);
+        const hit = ray.intersectObjects(coast.parts.map(p => p.object), true)[0];
+        let obj: import("three").Object3D | undefined = hit?.object;
+        while (obj && !obj.userData.destination) obj = obj.parent ?? undefined;
+        return obj?.userData.destination as string | undefined;
+      }
+      function move(e: PointerEvent) {
+        if (e.pointerType !== "mouse") return;
+        hovered = pick(e) || "";
+        aim.copy(pointer);
+        renderer.domElement.style.cursor = hovered ? "pointer" : "default";
+        request();
+      }
+      function leave() { hovered = ""; aim.set(0, 0); request(); }
+      const nav = element.closest(".hero")?.querySelector(".world-destinations");
+      function focusLink(e: Event) {
+        const link = (e.target as HTMLElement).closest("a");
+        focused = link?.getAttribute("href")?.replace("#", "") || "";
+        request();
+      }
+      function blurLink(e: Event) {
+        if (nav?.contains((e as FocusEvent).relatedTarget as Node | null)) return;
+        focused = ""; request();
+      }
+      nav?.addEventListener("focusin", focusLink);
+      nav?.addEventListener("focusout", blurLink);
+      function click(e: MouseEvent) {
+        const id = pick(e);
+        if (id) document.getElementById(id)?.scrollIntoView({ behavior: motion.matches ? "auto" : "smooth" });
+      }
+      function onScroll() {
+        const r = element!.getBoundingClientRect();
+        scroll = Math.max(-1, Math.min(1, (innerHeight / 2 - r.top - r.height / 2) / innerHeight));
+        request();
+      }
+      function contextLost(e: Event) { e.preventDefault(); lost = true; element!.classList.add("map-unavailable"); }
+      function contextRestored() { lost = false; element!.classList.remove("map-unavailable"); resize(); }
+      function visibilityChange() {
+        if (document.hidden && frame) { cancelAnimationFrame(frame); frame = 0; last = 0; }
+        else request();
+      }
+      const size = new ResizeObserver(resize);
+      size.observe(element);
+      const visibility = new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        if (visible) { onScroll(); request(); }
+        else if (frame) { cancelAnimationFrame(frame); frame = 0; last = 0; }
+      });
+      visibility.observe(element);
+      renderer.domElement.addEventListener("pointermove", move);
+      renderer.domElement.addEventListener("pointerleave", leave);
+      renderer.domElement.addEventListener("click", click);
+      renderer.domElement.addEventListener("webglcontextlost", contextLost);
+      renderer.domElement.addEventListener("webglcontextrestored", contextRestored);
+      window.addEventListener("scroll", onScroll, { passive: true });
+      document.addEventListener("visibilitychange", visibilityChange);
+      motion.addEventListener("change", request);
+      resize();
+      cleanup = () => {
+        size.disconnect(); visibility.disconnect();
+        window.removeEventListener("scroll", onScroll);
+        document.removeEventListener("visibilitychange", visibilityChange);
+        motion.removeEventListener("change", request);
+        nav?.removeEventListener("focusin", focusLink);
+        nav?.removeEventListener("focusout", blurLink);
+        renderer.domElement.removeEventListener("pointermove", move);
+        renderer.domElement.removeEventListener("pointerleave", leave);
+        renderer.domElement.removeEventListener("click", click);
+        renderer.domElement.removeEventListener("webglcontextlost", contextLost);
+        renderer.domElement.removeEventListener("webglcontextrestored", contextRestored);
+        if (frame) cancelAnimationFrame(frame);
+        coast.dispose(); renderer.dispose(); renderer.domElement.remove();
+      };
+    }).catch(() => {});
+    return () => { stopped = true; cleanup(); };
   }, []);
-
-  return (
-    <div className="world-map">
-      <div ref={host} className="world-map-canvas" aria-hidden="true" />
+  return <div className="world-map">
+    <div className="coast-fallback" aria-hidden="true">
+      <svg viewBox="0 0 600 190" focusable="false">
+        <path fill="#92704e" d="M40 104 465 42 575 91 575 109 150 171 40 122Z" />
+        <path fill="#91c477" d="M40 104 465 42 575 91 150 153Z" />
+        <path fill="#dfc494" d="m82 113 422-62 22 10-423 62Z" />
+        {[0, 1, 2].map((n) => <g key={n} transform={`translate(${120 + n * 140} ${90 - n * 20})`}>
+          <path fill="#e8c995" d="M0 0 55-8 55-40 0-32Z" />
+          <path fill="#a87952" d="m55-8 17 8 0-32-17-8Z" />
+          <path fill={["#c77451", "#ae855b", "#528c83"][n]} d="m-5-32 60-9 22 9-61 9Z" />
+          <path fill="#72583e" d="m20-4 10-2 0-20-10 2Z" />
+        </g>)}
+      </svg>
     </div>
-  );
+    <div ref={host} className="world-map-canvas" aria-hidden="true" />
+  </div>;
 }

@@ -265,7 +265,7 @@
 /* A continuous outdoor setting for the page and its interactive objects. */
 .portfolio { --ground: #f4f7ed; --panel: transparent; --line: #a3c5a4; --paper: #173e3d; --text: #315a54; --muted: #456e64; --accent: #145f73; background: #f4f7ed; color: #173e3d; }
 .site-header { background: #d8f0ed; border: 0; box-shadow: none; color: #173e3d; }
-.hero { position: relative; overflow: hidden; border: 0; background: linear-gradient(#a9e4f4 0%, #d2efea 50%, #a5d893 100%); }
+.hero { position: relative; overflow: hidden; border: 0; background: #bdebf0; }
 .hero-content { position: relative; z-index: 1; pointer-events: none; }
 .hero-content a, .hero-content button, .hero-content select, .hero-content canvas { pointer-events: auto; }
 .hero .hero-copy { align-self: start; padding-top: clamp(25px, 5vw, 75px); }
@@ -355,7 +355,7 @@
 .gesture-trigger:active { transform: translateY(1px); }
 .gesture .shaft, .gesture .wood, .gesture .target, .gesture .bat, .gesture .hind, .gesture .fore, .gesture .chip, .gesture .tram { transition: transform .32s cubic-bezier(.2,.8,.2,1); }
 .gesture .sweet, .gesture .flash, .gesture .led, .gesture .wave { transition: opacity .25s ease, transform .32s cubic-bezier(.2,.8,.2,1); }
-.gesture[open] > .gesture-body { animation: reveal-content .42s cubic-bezier(.2,.8,.2,1) both; }
+.gesture[open] > .gesture-body { animation: none; }
 .gesture-body { min-width: 0; }
 .journey-loading { min-height: 400px; background: #dcefd8; }
 @keyframes reveal-content { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
@@ -367,4 +367,51 @@
   .portfolio { scroll-behavior: auto; }
   .portfolio *, .portfolio *::before, .portfolio *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   [data-viewport-motion] { opacity: 1 !important; translate: none !important; }
+}
+
+/* The coast occupies its own space between the introduction and destinations. */
+.hero-content .world-map {
+  position: relative;
+  inset: auto;
+  grid-column: 1 / -1;
+  width: 100%;
+  height: clamp(240px, 36vw, 510px);
+  margin: 0;
+  pointer-events: auto;
+}
+.coast-fallback { position: absolute; inset: 0; background: #75c7c8; display: grid; place-items: center; }
+.coast-fallback svg { width: 100%; max-height: 100%; }
+.world-map:has(canvas) .coast-fallback { visibility: hidden; }
+.hero-content .world-map .world-map-canvas { position: absolute; inset: 0; background: transparent; }
+.world-map:has(.map-unavailable) .coast-fallback { visibility: visible; }
+.map-unavailable canvas { visibility: hidden; }
+.hero-content .world-destinations {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.hero-content .hero-foot, .hero-content .signal-strip { pointer-events: auto; }
+.world-map-canvas { background: #75c7c8; clip-path: polygon(0 7%, 100% 0, 100% 94%, 0 100%); }
+.world-map-canvas canvas { display: block; }
+.world-map-canvas.map-unavailable { background: #75c7c8; }
+.terrain-transition {
+  background: var(--terrain-to);
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 1fr);
+  height: clamp(38px, 5vw, 76px);
+  overflow: hidden;
+}
+.terrain-transition i {
+  background: var(--terrain-from);
+  background: color-mix(in srgb, var(--terrain-from), var(--terrain-to) var(--tile-progress, 0%));
+  transform: translateY(calc(-1 * var(--lift, 0px)));
+  box-shadow: inset 0 -3px #345a4017, inset 2px 0 #ffffff18;
+}
+@media (max-width: 800px) {
+  .hero-content .world-map { height: clamp(190px, 45vw, 340px); }
+}
+@media print {
+  .world-map, .terrain-transition, .miga-scene, .voxel-object, .site-header { display: none !important; }
+  .gesture-body, details:not([open]) > .gesture-body { display: block !important; }
+  .portfolio { color: #123844; background: white; }
 }

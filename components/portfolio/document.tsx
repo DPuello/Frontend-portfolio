@@ -15,8 +15,8 @@ export const documentMetadata: Metadata = {
 };
 
 export const documentViewport: Viewport = {
-  themeColor: "#121820",
-  colorScheme: "dark",
+  themeColor: "#bdebf0",
+  colorScheme: "light",
 };
 
 export function PortfolioDocument({
