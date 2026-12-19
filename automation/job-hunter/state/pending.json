@@ -1,143 +1,143 @@
 {
-  "createdAt": "2026-12-18T17:56:04.176Z",
+  "createdAt": "2026-12-19T17:24:17.185Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "remoteok:1139081",
-        "source": "remoteok",
-        "title": "Senior Frontend Engineer (React",
-        "company": "FinStrat Management",
-        "location": "Latin America",
-        "salaryRaw": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "programming"
-        ],
-        "publishedAt": "2026-12-17T05:00:08+00:00",
-        "description": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with strong React expertise, UI/UX design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skills with proficiency in Figma or similar design tools. Proven experience building enterprise-grade, dashboard- and chart-heavy applications. Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies. Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions. Experience with API integration, frontend architecture, state management, and reusable design systems. Strong portfolio demonstrating UI/UX design and frontend development capabilities. Preferred Qualifications Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications. Familiarity with financial reporting, accounting workflows, and financial analytics. Experience with Next.js, Tailwind CSS, and AWS. Experience building interfaces for AI-powered applications and Agentic AI solutions. Experience working in startups or fast-paced product development environments. Soft Skills Strong sense of ownership and accountability. Exceptional attention to detail and visual design sensibility. Excellent analytical, creative, and problem-solving skills. Strong communication and collaboration skills. Self-starter with the ability to work independently. Adaptable to emerging technologies and evolving business requirements. What We Offer Fully remote working environment. Competitive compensation. Opportunity to shape an innovative proprietary accounting platform. Exposure to AI-driven financial technology. Professional growth ",
-        "eligible": true,
-        "score": 100,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "next.js",
-          "typescript",
-          "react",
-          "expo",
-          "aws",
-          "tailwind",
-          "AI:agent",
-          "AI:agentic"
-        ]
-      },
-      "pick": {
-        "jobId": "remoteok:1139081",
-        "rank": 1,
-        "language": "en",
-        "aiScore": 100,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (next.js, typescript, react, expo).",
-          "Modalidad remota compatible (Latin America) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Senior Frontend Engineer (React Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi FinStrat Management team,\n\nI'm excited to apply for the Senior Frontend Engineer (React role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "greenhouse:vercel:5788954004",
-        "source": "greenhouse:vercel",
-        "boardToken": "vercel",
-        "externalJobId": "5788954004",
-        "title": "Software Engineer, Trust & Safety",
-        "company": "Vercel",
-        "location": "Remote - United States",
-        "salaryRaw": "",
-        "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
-        "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
-        "applyEmail": null,
-        "channel": "greenhouse_api",
-        "tags": [],
-        "publishedAt": "2026-12-17T17:05:38-05:00",
-        "description": "<div class=&quot;content-intro&quot;><h2>About Vercel:</h2> <p><span data-sheets-root=&quot;1&quot;>Vercel is the agentic infrastructure company, freeing people and agents to ship what&#39;s next. For more than a decade we&#39;ve helped builders move from idea to production with speed, security, and exceptional developer experience.</span></p> <p><span data-sheets-root=&quot;1&quot;>Now we&#39;re scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.</span></p></div><p>As a Software Engineer on our Trust &amp; Safety team at Vercel, you’ll build and operate systems that protect millions of developers and projects from abuse at internet scale. You’ll analyze real-world threat actor behavior, detect emerging abuse patterns across large datasets, and design production-ready mitigations to keep the platform safe without slowing developers. This role blends security engineering, data analysis, and applied LLM techniques, working closely with product, infrastructure, and security teams to turn evolving threats into scalable defenses.</p> <p>If you’re based within a pre-determined commuting distance of one of our offices (SF, NY, London, or Berlin), the role includes in-office anchor days on Monday, Tuesday, and Friday. If you&#39;re located beyond that distance, the role is fully remote. For location-specific details, please connect with our recruiting team.</p> <h2>What you will do:</h2> <ul> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Analyze threat actor behavior and evolving abuse patterns across large, heterogeneous datasets to inform detection logic, policy decisions, and scalable mitigations.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Research, prototype, and implement state-of-the-art LLM-driven techniques for abuse detection, classification, and prevention.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Design and develop production-ready systems that detect and disrupt abusive behavior across the Vercel platform.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Build, maintain, and fine-tune internal tools, datasets, and evaluation pipelines for trust and safety workflows.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Collaborate closely with security, product, and infrastructure teams to bring research ideas into stable, scalable production systems.</li> </ul> <h2>About You:</h2> <ul> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>5+ years of experience in abuse prevention, trust &amp; safety, or security engineering.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Strong programming skills in JavaScript/TypeScript and Python.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Hands-on experience working with LLMs, including prompt engineering, evaluation, and fine-tuning.</li> <li data-stringify-indent=&quot;0&quot; data-stringify-border=&quot;0&quot;>Collaborate closely with security, product, and infrastructure teams to bring research ideas into stable, scalable production systems.</li> <li>Solid understanding of cloud infrastructure, including AWS.</li> <li>Strong understanding of real-world threat actor behavior and abuse tactics.</li> <li>Experience",
-        "eligible": true,
-        "score": 84,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "typescript",
-          "python",
-          "aws",
-          "AI:llm",
-          "AI:agent",
-          "AI:agentic",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "greenhouse:vercel:5788954004",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 84,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, python, aws, AI:llm).",
-          "Modalidad remota compatible (Remote - United States) y stack principal React/TypeScript/Mobile.",
-          "Postulación directa vía API pública de Greenhouse."
-        ],
-        "subject": "Software Engineer, Trust & Safety Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Vercel team,\n\nI'm excited to apply for the Software Engineer, Trust & Safety role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:153308",
+        "id": "jobicy:153449",
         "source": "jobicy",
-        "title": "Chief Technology Officer",
-        "company": "Toptal",
-        "location": "LATAM,  Canada,  Europe",
+        "title": "Software Engineer - Auth",
+        "company": "Supabase",
+        "location": "Anywhere",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
-        "applyUrl": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
+        "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+        "applyUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-18T02:28:42+00:00",
-        "description": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe , Toptal is the world’s largest fully remote workforce . We take the best elements of virtual teams and combine them with a support structure that encourages innovation, social interaction, and fun. We see no borders, move at a fast pace, and are never afraid to break the mold. Position Description: As Chief Technology Officer, you will drive execution for the product and engineering teams and put AI at the core of everything the company builds. You will own Toptal’s full technical architecture and you will build it AI-first—utilizing best practices for agentic engineering. AI is not a workstream inside the engineer team—its core to it. You will create and own the AI architecture and best practices the rest of the company utilizes. You will also own the initiatives that put agents into production. You should know how to build and fine-tune foundation models from the ground up, how to engineer best-in-class harnesses, and how to create best practices for agentic engineering that engineering teams adopt to 10x their productivity—without sacrificing quality. Your mindset will be that of a builder and an architect, someone who solves problems in the system itself. No problem will be too large or too small for you to solve yourself. You will set the technical direction and hold the cadenced meetings that turns technical strategy into working, production-ready outcomes. You will be in the design reviews and in the code, not adjacent to them. You will move fast, and you will ensure our engineering team is never the reason an initiative slows down. You are the technical owner of all Toptal’s products. You will collaborate closely with Product to design infrastructure that exposes Toptal’s core business logic through modular interfaces the rest of the business can build on. Alongside a group of hands-on executives, your engineering discipline directly shapes Toptal’s growth, profitability, and operational excellence. You will own resourcing and workforce planning as a doer: scoping the work, sizing the teams, planning headcount against it, defining the role and the bar for every seat. None of that is beneath the role, and we are not interested in someone who thinks these tasks can be done properly by handing it off to HR. Hiring is the highest-leverage work you do, and we want someone who is visibly excited about hiring A-players—with a sense of urgency. Then, you lead the team. You will set the standards, develop people against those standards, and know exactly who is meeting those standards. You will be one of Toptal’s foremost experts on AI, and you will stay ahead of a field that never stops moving. You will coach engineers on agentic best practices, show the executive team what is newly possible with the new AI tooling, and push AI into every function at Toptal. This role runs on high-energy execution and attention to detail. You will bring urgency to every part of it and measure yourself on outcomes. We are not looking for someone to oversee this work. We are looking for someone to drive it and get into the detiwls. This is a remote position. Resumes and communication must be submitted in English. Responsibilities: The following information is intended to describe the general nature and level of work being performed. It ",
+        "publishedAt": "2026-12-19T02:46:56+00:00",
+        "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth , written in Go (server) and with client libraries for TypeScript , SSR and for other frameworks and technologies, is one of the most popular products in the Supabase stack. We are seeking someone to help us build new and maintain existing Auth features. What you’ll be responsible for Designing and implementing secure, scalable authentication features in Go and TypeScript. Working across the stack: from server-side protocols to client-side libraries for frameworks like Next.js. Owning the performance, reliability, and scalability of the Auth server across Supabase's infrastructure. Contributing to the evolution of our Auth architecture, including support for OAuth, OIDC, SAML, and other protocols. Planning and executing safe database migrations across a large fleet of Postgres instances. Building and improving observability: metrics, tracing, alerting, and dashboards to keep the system healthy at scale. Writing and reviewing RFCs as part of our product development process. Collaborating with engineers across Supabase to ensure a seamless experience for developers using our tools. Supporting the community and responding to developer feedback on GitHub, Discord, and other channels. You might be a good fit if you (Required) Have 4+ years of professional experience writing and shipping Go in production. (Required) Have 2+ years of professional experience working on an authentication system (implementing protocol support, maintenance at scale). (Required) Have strong relational database experience (Postgres or MySQL); Postgres experience is a bonus. Have strong knowledge of TypeScript in addition to Go (languages used daily). Have strong knowledge of web technology fundamentals (cookies, sessions, JWT, HTTP, browser APIs). Have good knowledge of and deep interest in authentication security (passwords, protocols such as OAuth, OIDC or SAML, cryptography fundamentals such as hash functions, signatures and ciphers). Have experience working with multiple web frameworks like Next.js (or other SSR alternative in the JavaScript space) and traditional web frameworks like Ruby on Rails, Django, Laravel or equivalent (in any language). Have good technical writing skills (RFC process is an important part of making changes to the Auth product). Have hands-on experience building and operating services at significant scale. Have deep understanding of systems-level concerns: memory management, concurrency patterns, and compute resource optimization in Go. Have experience with Kubernetes and AWS (or comparable cloud platform) in a production setting. Have solid grasp of observability practices — metrics, distributed tracing, structured logging, and alerting (e.g., Prometheus, Grafana, OpenTelemetry). Have experience managing database schema migrations safely at scale. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set ",
         "eligible": true,
-        "score": 76,
+        "score": 88,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "expo",
-          "AI:agent",
-          "AI:agentic",
+          "next.js",
+          "typescript",
+          "aws",
           "AI:architecture",
-          "AI:expo"
+          "AI:next.js",
+          "AI:typescript"
         ]
       },
       "pick": {
-        "jobId": "jobicy:153308",
-        "rank": 3,
+        "jobId": "jobicy:153449",
+        "rank": 1,
         "language": "en",
-        "aiScore": 76,
+        "aiScore": 88,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (expo, AI:agent, AI:agentic, AI:architecture).",
-          "Modalidad remota compatible (LATAM,  Canada,  Europe) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (next.js, typescript, aws, AI:architecture).",
+          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Chief Technology Officer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Toptal team,\n\nI'm excited to apply for the Chief Technology Officer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Engineer - Auth Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Supabase team,\n\nI'm excited to apply for the Software Engineer - Auth role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "remoteok:1139236",
+        "source": "remoteok",
+        "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+        "company": "Motorola Solutions",
+        "location": "Latin America",
+        "salaryRaw": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "programming"
+        ],
+        "publishedAt": "2026-12-18T13:40:09+00:00",
+        "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engineers, our SDET and the other Full Stack Engineers who build the AI Chat. LLM experience isn't required. If you're a strong full stack engineer who is curious about AI and wants to grow in it, we'd like to hear from you. Key Responsibilities Full stack features: Design, build and ship features across an Angular (NgRx) frontend and .NET REST APIs, from UI to database. AI Chat: Extend our natural-language-to-SQL assistant: prompt and system-instruction tuning, schema/ontology grounding, retrieval (RAG), tool/function calling, multi-domain query routing, and conversational refinement of AI-generated charts and widgets. Explainability and trust: Build features that show users how an answer was derived and which data sources were used. Data access and tenancy: Work with Entity Framework Core and SQL Server in a multi-tenant architecture, query Synapse, and make sure tenant isolation and row-level security are respected (including in AI-generated answers). Analytics UI: Build data-rich interfaces, including data grids, charts and embedded Power BI reports. Quality: Write unit and integration tests as part of normal development, and work with the SDET on API, UI and AI regression coverage. Delivery and operations: Use GitHub Actions CI/CD, add structured logging and tracing, and help diagnose production issues. Engineering practice: Take part in design discussions, give constructive code reviews and use AI-assisted development tools effectively. Basic Requirements Bachelor's degree in Computer Science, Computer Engineering or a related field. 5+ years of professional software engineering experience in full stack web application development. Backend: Strong C# and modern .NET ( ASP.NET Core): RESTful APIs, dependency injection, layered/interface-driven design. Frontend: Strong Angular and TypeScript (2+ years of modern Angular), component design, RxJS, and state management with NgRx or a similar pattern. Database: SQL Server and Entity Framework Core: relational schema design",
+        "eligible": true,
+        "score": 87,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "typescript",
+          "AI:llm",
+          "AI:conversational",
+          "AI:architecture",
+          "AI:typescript"
+        ]
+      },
+      "pick": {
+        "jobId": "remoteok:1139236",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 87,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (typescript, AI:llm, AI:conversational, AI:architecture).",
+          "Modalidad remota compatible (Latin America) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Senior Full Stack Software Engineer (C#/.NET and Angular) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Motorola Solutions team,\n\nI'm excited to apply for the Senior Full Stack Software Engineer (C#/.NET and Angular) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "remoteok:1139116",
+        "source": "remoteok",
+        "title": "Senior Software Engineer AI Enablement",
+        "company": "NinjaOne",
+        "location": "Worldwide",
+        "salaryRaw": "",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "dev",
+          "design",
+          "customer support",
+          "exec",
+          "senior",
+          "ops",
+          "engineer",
+          "digital nomad"
+        ],
+        "publishedAt": "2026-12-18T00:00:40+00:00",
+        "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch Please mention the word **SPOTLESS** and tag RMy40Mi4xNTcuMTQx when applying to show you read the job post completely (#RMy40Mi4xNTcuMTQx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+        "eligible": true,
+        "score": 65,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:agent",
+          "AI:mcp"
+        ]
+      },
+      "pick": {
+        "jobId": "remoteok:1139116",
+        "rank": 3,
+        "language": "en",
+        "aiScore": 65,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:agent, AI:mcp).",
+          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Senior Software Engineer AI Enablement Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi NinjaOne team,\n\nI'm excited to apply for the Senior Software Engineer AI Enablement role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
