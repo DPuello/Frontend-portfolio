@@ -528,3 +528,28 @@
 .portfolio :is(.miga-buttons button,.shelf-actions button,.journey-stops button,.miga-rotate):not(:disabled):active { translate:0 2px; box-shadow:none; }
 .portfolio .gesture-trigger:active { transform:translateY(2px); box-shadow:0 1px var(--rim-wood); }
 @media (prefers-reduced-motion:reduce) { .portfolio .miga-rotate { transition:none !important; } }
+
+/* Orthographic miniatures share a transparent scene buffer with the horizons. */
+.portfolio .world-piece { display:block; width:100%; height:100%; pointer-events:none; }
+.portfolio .world-piece[hidden] { display:none; }
+.portfolio .gesture-trigger .world-piece { flex:none; width:clamp(90px,10vw,146px); height:clamp(42px,4.8vw,66px); }
+.portfolio .voxel-object--chest { height:154px; width:166px; max-width:100%; padding:0 0 19px; }
+.portfolio .voxel-hint { font-size:12px; color:#173e3d; opacity:1; }
+.portfolio .case-card .case-art { display:flex; flex-direction:column; justify-content:center; align-items:stretch; width:100%; min-width:0; padding:0; background:none; border:none; overflow:visible; }
+.portfolio .project-piece { display:block; width:100%; height:clamp(235px,28vw,420px); padding:0; border:none; background:transparent; cursor:pointer; touch-action:pan-y pinch-zoom; }
+.piece-legend { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); text-align:center; font-size:clamp(.77rem,1.05vw,.96rem); color:#183e34; line-height:1.3; }
+.piece-legend > div { padding:4px 6px; overflow-wrap:anywhere; }
+.piece-legend > div + div { border-left:1px solid #579751; }
+.piece-legend small { display:block; margin-top:5px; color:#295444; }
+@media(max-width:480px){
+ .portfolio .gesture-trigger .world-piece { width:76px; height:44px; }
+ .portfolio .project-piece { height:66vw; }
+ .piece-legend { font-size:.74rem; }
+}
+/* Keep the case text and the native summary usable without a graphics context. */
+.portfolio .project-piece:has(.world-piece[hidden]),
+.portfolio .case-card .case-art--axxus:has(.world-piece[hidden]) { display:none; }
+.portfolio .case-card:has(.case-art--axxus .world-piece[hidden]) { grid-template-columns:1fr; }
+.portfolio .case-card .case-art:has(.world-piece[hidden]) { min-height:0; }
+.portfolio .voxel-object--chest:has(.world-piece[hidden]) { height:44px; background:#fff3d6; border:1px solid #977348; box-shadow:0 3px #977348; }
+.portfolio .voxel-object--chest:has(.world-piece[hidden]) .voxel-hint { bottom:14px; }

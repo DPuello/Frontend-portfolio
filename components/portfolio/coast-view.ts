@@ -11,10 +11,20 @@ function makeRenderer() {
     powerPreference: "low-power",
   });
 }
+export function acquireSceneBuffer() {
+  const renderer = (shared ??= makeRenderer());
+  clients++;
+  return renderer;
+}
+export function releaseSceneBuffer() {
+  if (--clients === 0) {
+    shared?.dispose();
+    shared = undefined;
+  }
+}
 export function mountCoast(el: HTMLDivElement, region: Region) {
   const main = region === "village";
-  const renderer = main ? makeRenderer() : (shared ??= makeRenderer());
-  if (!main) clients++;
+  const renderer = main ? makeRenderer() : acquireSceneBuffer();
   const canvas = main ? renderer.domElement : document.createElement("canvas");
   const ctx = main ? null : canvas.getContext("2d");
   const scene = new T.Scene(),
@@ -333,9 +343,6 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     sun.shadow.dispose();
     canvas.remove();
     if (main) renderer.dispose();
-    else if (--clients === 0) {
-      shared?.dispose();
-      shared = undefined;
-    }
+    else releaseSceneBuffer();
   };
 }

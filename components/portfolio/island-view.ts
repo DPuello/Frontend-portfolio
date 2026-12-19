@@ -14,7 +14,7 @@ function paint(hex: string) {
   let value = shadows.get(hex);
   if (!value) {
     const c = parseInt(hex.slice(1), 16);
-    value = [1, 0.85, 0.7].map(
+    value = [1, 0.82, 0.64].map(
       (k) =>
         "rgb(" +
         [c >> 16, (c >> 8) & 255, c & 255]
@@ -114,12 +114,12 @@ export function islandView(canvas: HTMLCanvasElement, angle: number) {
   base.width = w;
   base.height = h;
   const bg = base.getContext("2d")!;
-  ellipse(bg, ox, oy + size * 0.68, size * 6.95, size * 3.2, "#72baba");
-  ellipse(bg, ox, oy + size * 0.55, size * 6.62, size * 3.13, "#b0ddd1");
+  ellipse(bg, ox, oy + size * 0.68, size * 6.95, size * 3.2, "#289d9f");
+  ellipse(bg, ox, oy + size * 0.55, size * 6.62, size * 3.13, "#57cfcf");
   for (let i = 0; i < 46; i++) {
     const x = (((i * 173 + 22) % 997) / 997) * w,
       y = (((i * 277 + 87) % 811) / 811) * h;
-    bg.fillStyle = i % 3 ? "#c8e7da" : "#b1d8d3";
+    bg.fillStyle = i % 3 ? "#d6faf0" : "#5dd5ce";
     bg.fillRect(x, y, size * (0.2 + (i % 4) * 0.14), size * 0.052);
   }
   const water = document.createElement("canvas");

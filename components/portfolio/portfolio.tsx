@@ -10,6 +10,7 @@ import {
   profile,
   type PortfolioLocale,
 } from "./content";
+import {ProjectPiece} from "./world-piece";
 import { ProjectShelf } from "./project-shelf";
 import { IslandProvider, IslandScene } from "./island";
 import { ActionDrawer } from "./action-drawer";
@@ -108,36 +109,12 @@ function CaseArt({
   art: (typeof cases)[number]["art"];
   locale: PortfolioLocale;
 }) {
-  if (art === "axxus") {
-    return (
-      <div className="case-art case-art--axxus">
-        <div className="voxel-buildings" aria-hidden="true"><i /><i /><i /></div>
-      </div>
-    );
-  }
-
-  const items = diagrams[art][locale];
-
-  return (
-    <div className={`case-art case-art--${art}`}>
-      <div className="case-diagram">
-        {items.slice(0, 3).map((label, i) => (
-          <div key={label} className="case-node">
-            <span
-              aria-hidden="true"
-              className={`case-node-icon case-node-icon--${i}`}
-            >
-              <i />
-              <i />
-              <i />
-            </span>
-            <strong>{label}</strong>
-            <small>{items[i + 3]}</small>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
+  const items = art==="axxus"?null:diagrams[art][locale];
+  const name=cases.find(c=>c.art===art)?.name;
+  return <div className={"case-art case-art--"+art}>
+    <ProjectPiece kind={art} label={(locale==="es"?"Ver detalles de ":"View details for ")+name}/>
+    {items&&<div className="piece-legend">{items.slice(0,3).map((label,i)=><div key={label}><strong>{label}</strong><small>{items[i+3]}</small></div>)}</div>}
+  </div>
 }
 
 export function portfolioMetadata(locale: PortfolioLocale): Metadata {
@@ -349,7 +326,7 @@ export function Portfolio({ locale }: { locale: PortfolioLocale }) {
                         <li key={item}>{item}</li>
                       ))}
                     </ul>
-                    <ActionDrawer
+                    <ActionDrawer id={"case-"+project.art}
                       kind={
                         project.art === "axxus"
                           ? "bow"

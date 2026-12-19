@@ -150,3 +150,30 @@ test("mobile train responds between carriages", async ({ page }) => {
   await scene.click({ position: { x: 90, y: 124 } });
   await expect(scene).toHaveAttribute("data-travel", "true");
 });
+test("voxel projects and chest activate the corresponding drawer", async ({
+  page,
+}) => {
+  await page.goto("/es");
+  for (const name of ["axxus", "obra", "sigapp", "rab2b", "cintia", "chest"]) {
+    const el = page.locator('[data-piece="' + name + '"]').first();
+    await el.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() =>
+        el.evaluate((c) =>
+          (c as HTMLCanvasElement)
+            .getContext("2d")!
+            .getImageData(0, 0, c.clientWidth, c.clientHeight)
+            .data.some((v, i) => i % 4 === 3 && v > 0),
+        ),
+      )
+      .toBeTruthy();
+    const trigger = el.locator("..");
+    await trigger.click();
+    const drawer = page.locator(
+      name === "chest" ? "#project-archive" : "#case-" + name,
+    );
+    await expect(drawer).toHaveAttribute("open", "");
+    await drawer.locator("summary").click();
+    await expect(drawer).not.toHaveAttribute("open", "");
+  }
+});
