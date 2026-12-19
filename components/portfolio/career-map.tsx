@@ -110,6 +110,7 @@ const labels = {
 
 export function CareerMap({ locale }: { locale: PortfolioLocale }) {
   const text = labels[locale];
+  const [destination, setDestination] = useState(-1);
   const [selected, setSelected] = useState(0);
   const [enabled, setEnabled] = useState(false);
   const [visible, setVisible] = useState(false);
@@ -132,17 +133,11 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
 
   const pending = useRef<Animation | null>(null);
   useEffect(() => () => pending.current?.cancel(), []);
-  function visit(index: number, fromMap = false) {
+  function visit(index: number) {
+    setDestination(index);
     const node = detail.current;
     pending.current?.cancel();
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (fromMap)
-      node
-        ?.closest(".journey-chapters")
-        ?.scrollIntoView({
-          block: "nearest",
-          behavior: reduce ? "instant" : "smooth",
-        });
     if (!node || reduce || index === selected) {
       setSelected(index);
       return;
@@ -258,11 +253,25 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
           moving={enabled}
           pins={pins}
           ready={worldReady}
-          selected={selected}
+          selected={destination}
           setReady={setWorldReady}
           showRoute={showRoute}
           visible={visible}
         />
+        {worldReady && (
+          <button
+            type="button"
+            className="valley-reset"
+            disabled={destination === -1 && angle === 0}
+            onClick={() => {
+              setDestination(-1);
+              setAngle(0);
+              aim(0, 0);
+            }}
+          >
+            {locale === "es" ? "Vista general" : "Overview"}
+          </button>
+        )}
         {worldReady && <span className="world-hint">{text.drag}</span>}
         {chapters.map((chapter, index) => (
           <button
@@ -280,9 +289,9 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
               } as CSSProperties
             }
             aria-label={chapter[locale].label}
-            aria-pressed={selected === index}
+            aria-pressed={destination === index}
             aria-controls="journey-chapter"
-            onClick={() => visit(index, true)}
+            onClick={() => visit(index)}
           >
             <span className="journey-pin-number" aria-hidden="true">
               0{index + 1}

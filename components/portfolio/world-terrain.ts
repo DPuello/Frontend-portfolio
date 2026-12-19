@@ -83,8 +83,8 @@ export function createWorld() {
     color: string,
   ) => items.push({ x, y, z, w, h, d, color });
 
-  for (let z = -25; z <= 24; z++) {
-    for (let x = -26; x <= 26; x++) {
+  for (let z = -28; z <= 29; z++) {
+    for (let x = -34; x <= 34; x++) {
       const height = terrainHeight(x, z);
       const v = noise(x, z);
       if (height < 0) {

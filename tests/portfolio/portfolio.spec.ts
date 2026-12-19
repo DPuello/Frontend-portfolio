@@ -206,3 +206,45 @@ test("career route changes terrain landmarks and keeps controls usable", async (
     await journey.evaluate((el) => el.scrollWidth - el.clientWidth),
   ).toBeLessThanOrEqual(1);
 });
+test("career valley fills the viewport and retargets without scrolling", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1100, height: 900 });
+  await page.goto("/es");
+  await page.locator("#career-route summary").click();
+  const frame = page.locator(".journey-frame");
+  await expect(frame).toHaveAttribute("data-live", "true");
+  await frame.evaluate((el) =>
+    el.scrollIntoView({ block: "center", behavior: "instant" }),
+  );
+  await page.waitForTimeout(500);
+  const bounds = await frame.boundingBox();
+  expect(Math.abs(bounds!.x)).toBeLessThan(1);
+  expect(bounds!.width).toBe(
+    await page.evaluate(() => document.documentElement.clientWidth),
+  );
+  const scroll = await page.evaluate(() => window.scrollY);
+  await frame.locator(".journey-pin").first().click();
+  await page.waitForTimeout(240);
+  await page
+    .locator(".journey-stops button")
+    .last()
+    .evaluate((el) => (el as HTMLElement).click());
+  const pin = frame.locator(".journey-pin").last();
+  await expect
+    .poll(
+      async () =>
+        Math.abs(
+          parseFloat(
+            await pin.evaluate((el) => el.style.getPropertyValue("--pin-x")),
+          ) - 50,
+        ),
+      { timeout: 9000 },
+    )
+    .toBeLessThan(1);
+  expect(
+    Math.abs((await page.evaluate(() => window.scrollY)) - scroll),
+  ).toBeLessThan(3);
+  await frame.locator(".valley-reset").click();
+  await expect(frame.locator(".journey-pin:visible")).toHaveCount(3);
+});

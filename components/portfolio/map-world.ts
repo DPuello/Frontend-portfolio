@@ -37,7 +37,27 @@ export function mountMapWorld(
   const scene = new Scene();
   scene.fog = new Fog("#bceaff", 52, 98);
   const camera = new OrthographicCamera(-1, 1, 1, -1, 0.1, 140);
-  const target = new Vector3(0, 6.2, -3);
+  const overview = new Vector3(0, 5.4, -2);
+  const target = overview.clone(),
+    destination = overview.clone(),
+    velocity = new Vector3();
+  let zoomVelocity = 0,
+    targetZoom = 1;
+  // Exact critically damped spring. Keep velocity when a flight changes direction.
+  function glide(dt: number) {
+    const k = 5.7,
+      decay = Math.exp(-k * dt);
+    for (const axis of ["x", "y", "z"] as const) {
+      const gap = target[axis] - destination[axis];
+      const speed = velocity[axis] + k * gap;
+      target[axis] = destination[axis] + (gap + speed * dt) * decay;
+      velocity[axis] = (velocity[axis] - speed * k * dt) * decay;
+    }
+    const gap = camera.zoom - targetZoom,
+      speed = zoomVelocity + k * gap;
+    camera.zoom = targetZoom + (gap + speed * dt) * decay;
+    zoomVelocity = (zoomVelocity - speed * k * dt) * decay;
+  }
   const projected = new Vector3(),
     goal = new Vector3();
   scene.add(new HemisphereLight("#fff9ea", "#9cb9ab", 1.86));
@@ -119,7 +139,7 @@ export function mountMapWorld(
   let time = 0;
   let x = 0;
   let y = 0;
-  let selected = 0;
+  let selected = -1;
   let routeTarget = 1;
   let frameLimit = 30;
   let quality = 1.25;
@@ -147,14 +167,23 @@ export function mountMapWorld(
       }
       time += Math.min(delta, 50) / 1000;
     }
-    const ease = running ? 0.17 : 1;
+    const dt = Math.min(delta, 65) / 1000;
+    if (running) glide(dt);
+    else {
+      target.copy(destination);
+      velocity.setScalar(0);
+      camera.zoom = targetZoom;
+      zoomVelocity = 0;
+    }
+    camera.updateProjectionMatrix();
+    const ease = running ? 1 - Math.exp(-dt * 6) : 1;
     x += (input.x - x) * ease;
     y += (input.y - y) * ease;
     const yaw = 0.12 + x * 0.42 + Math.sin(time * 0.26) * 0.06;
     camera.position.set(
-      Math.sin(yaw) * 46,
-      25 + y * 8 + Math.sin(time * 0.45) * 0.42,
-      Math.cos(yaw) * 46,
+      target.x + Math.sin(yaw) * 46,
+      target.y + 21 + y * 6 + Math.sin(time * 0.45) * 0.42,
+      target.z + Math.cos(yaw) * 46,
     );
     camera.lookAt(target);
     camera.updateMatrixWorld();
@@ -163,7 +192,8 @@ export function mountMapWorld(
     sparks.position.y = Math.sin(time * 1.1) * 0.15;
     waterMaterial.color.setRGB(0.87 + Math.sin(time * 1.55) * 0.1, 0.96, 1);
     routeMaterial.color.setRGB(1, 0.86 + Math.sin(time * 3.3) * 0.1, 0.71);
-    const anchor = world.anchors[selected];
+    const anchor = world.anchors[Math.max(0, selected)];
+    beacon.visible = selected >= 0;
     routeMaterial.opacity +=
       (routeTarget - routeMaterial.opacity) * (running ? 0.18 : 1);
     route.visible = routeMaterial.opacity > 0.01;
@@ -179,6 +209,9 @@ export function mountMapWorld(
       const pin = pins[index];
       if (!pin) return;
       projected.set(point.x, point.y, point.z).project(camera);
+      const outside =
+        Math.abs(projected.x) > 0.92 || Math.abs(projected.y) > 0.88;
+      if (pin.hidden !== outside) pin.hidden = outside;
       pin.style.setProperty(
         "--pin-x",
         `${Math.max(8, Math.min(92, (projected.x + 1) * 50)).toFixed(2)}%`,
@@ -203,7 +236,7 @@ export function mountMapWorld(
     const { width, height } = canvas.getBoundingClientRect();
     if (!width || !height) return;
     const aspect = width / height;
-    const halfHeight = Math.max(13.4, 23.1 / aspect);
+    const halfHeight = Math.max(8.8, 19.7 / aspect);
     camera.top = halfHeight;
     camera.bottom = -halfHeight;
     camera.left = -halfHeight * aspect;
@@ -247,6 +280,10 @@ export function mountMapWorld(
       if (running !== animate) last = 0;
       running = animate;
       selected = stop;
+      const place = world.anchors[stop];
+      if (place) destination.set(place.x, place.y - 2.3, place.z);
+      else destination.copy(overview);
+      targetZoom = place ? 2.02 : 1;
       routeTarget = showRoute ? 1 : 0;
       schedule();
     },

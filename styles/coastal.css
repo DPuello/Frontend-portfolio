@@ -635,3 +635,44 @@
  .journey .journey-bar .kicker { display:none; }
  .journey .journey-pin-number { width:28px; height:27px; font-size:11px; }
 }
+
+/* Only the valley breaks out of the text column. Keep the fold's vertical clip. */
+.experience-section { container-type:inline-size; }
+#career-route { width:100vw; margin-inline:calc(50% - 50vw); }
+@supports (width:100cqw) {
+  #career-route { width:100cqw; margin-inline:calc(50% - 50cqw); }
+}
+#career-route > summary, #journey .journey-bar, #journey .journey-chapters {
+  width:min(100% - clamp(32px,7vw,112px),1440px); margin-inline:auto;
+}
+#career-route .gesture-body { padding-top:22px; }
+#journey .journey-frame { height:clamp(245px,38vw,68svh); background:var(--forest); }
+#journey .world-viewport { background:var(--forest); }
+#journey .journey-pin[hidden] { display:none; }
+#journey .world-viewport::after {
+ content:""; position:absolute; bottom:-1px; left:0; width:100%; height:clamp(15px,2.2vw,42px);
+ background:var(--forest);
+ clip-path:polygon(0 12%,6% 12%,6% 42%,11% 42%,11% 24%,16% 24%,16% 50%,22% 50%,22% 68%,26% 68%,26% 39%,32% 39%,32% 17%,36% 17%,36% 49%,41% 49%,41% 64%,47% 64%,47% 80%,54% 80%,54% 57%,61% 57%,61% 38%,68% 38%,68% 51%,74% 51%,74% 66%,80% 66%,80% 32%,87% 32%,87% 9%,94% 9%,94% 34%,100% 34%,100% 100%,0 100%);
+}
+#journey .world-hint { bottom:clamp(26px,3vw,56px); }
+.valley-reset {
+ position:absolute; left:clamp(14px,3vw,56px); bottom:clamp(26px,3vw,56px); min-height:44px;
+ background:#fff3d6; color:#173f35; border:1px solid #875b36; border-radius:4px;
+ box-shadow:0 3px #805333; padding:0 14px; font:650 13px var(--mono); cursor:pointer;
+ transition:opacity .22s,translate .25s var(--lift),background-color .22s;
+}
+.valley-reset:hover {background:#ffdf95;}
+.valley-reset:disabled { opacity:0; pointer-events:none; translate:0 6px; }
+@media(max-width:530px){
+ #journey:has(.valley-reset:enabled) .world-hint { visibility:hidden; }
+ #journey .journey-frame {height:clamp(245px,68vw,340px);}
+}
+#journey .world-viewport::before {
+ content:""; position:absolute; inset:-1px 0 auto; height:clamp(12px,1.8vw,34px);
+ z-index:1; background:var(--forest);
+ clip-path:polygon(0 0,100% 0,100% 24%,93% 24%,93% 51%,89% 51%,89% 75%,82% 75%,82% 45%,74% 45%,74% 19%,64% 19%,64% 55%,55% 55%,55% 27%,43% 27%,43% 48%,35% 48%,35% 21%,26% 21%,26% 55%,20% 55%,20% 84%,12% 84%,12% 61%,7% 61%,7% 31%,0 31%);
+}
+@media(max-width:760px) {
+ #journey .valley-reset { left:50%; transform:translateX(-50%); bottom:18px; z-index:3; }
+ #journey:has(.valley-reset:enabled) .world-hint { visibility:hidden; }
+}
