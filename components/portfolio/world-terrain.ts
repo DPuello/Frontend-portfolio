@@ -71,7 +71,7 @@ export function createWorld() {
   const clouds: WorldBlock[] = [];
   const path: WorldBlock[] = [];
   const sparks: WorldBlock[] = [];
-  const palette = ["#689454", "#7ea35d", "#597f57", "#94a666", "#5b8e67"];
+  const palette = ["#94ce64", "#a2d96e", "#84bf60", "#9ed168", "#90ca69"];
   const block = (
     items: WorldBlock[],
     x: number,
@@ -96,7 +96,7 @@ export function createWorld() {
           1.02,
           0.13,
           1.02,
-          v > 0.78 ? "#479fb2" : v > 0.35 ? "#3d899f" : "#3c839b",
+          v > 0.78 ? "#5dd5ce" : v > 0.35 ? "#4dc7c6" : "#42bdbc",
         );
         if (v > 0.87)
           block(sparks, x, waterLevel + 0.12, z, 0.36, 0.045, 0.095, "#c7f4df");
@@ -106,12 +106,12 @@ export function createWorld() {
       const color =
         height > 7.3
           ? v > 0.51
-            ? "#a19baf"
-            : "#817f9b"
+            ? "#90b2c6"
+            : "#658ca0"
           : bank
             ? v > 0.35
-              ? "#b3ad7d"
-              : "#92a074"
+              ? "#efd098"
+              : "#9ad35f"
             : palette[Math.floor(v * palette.length)];
       block(
         solid,
@@ -121,7 +121,7 @@ export function createWorld() {
         1.004,
         height + 3.4,
         1.004,
-        height > 6.3 ? "#77728b" : "#777267",
+        height > 6.3 ? "#658ca0" : "#96633e",
       );
       block(solid, x, height - 0.18, z, 1.007, 0.38, 1.007, color);
       const clearing =
@@ -138,7 +138,7 @@ export function createWorld() {
           0.18 * size,
           size,
           0.18 * size,
-          "#795f59",
+          "#603728",
         );
         block(
           solid,
@@ -148,7 +148,7 @@ export function createWorld() {
           size,
           size * 0.74,
           size,
-          crown > 0.85 ? "#d99cac" : "#457e69",
+          crown > 0.85 ? "#398d69" : "#478c49",
         );
         block(
           solid,
@@ -158,7 +158,7 @@ export function createWorld() {
           size * 0.63,
           size * 0.62,
           size * 0.62,
-          crown > 0.85 ? "#e9b3b6" : "#67a17a",
+          crown > 0.85 ? "#80bf6e" : "#76b94c",
         );
       } else if (height < 5.7 && !bank && v < 0.052) {
         block(
@@ -169,7 +169,7 @@ export function createWorld() {
           0.16,
           0.17,
           0.16,
-          v > 0.025 ? "#e5b07d" : "#cf9ac8",
+          v > 0.025 ? "#e5b07d" : "#fff3bc",
         );
       }
     }
@@ -277,7 +277,7 @@ export function createWorld() {
     const x = -24 + i * 9;
     const z = -24 - noise(i, 20) * 6;
     const y = 10 + noise(i, 21) * 4;
-    const color = i % 2 === 0 ? "#ffceb8" : "#dec7df";
+    const color = i % 2 === 0 ? "#fffef3" : "#e1f6f6";
     block(clouds, x, y, z, 5 + noise(i, 9) * 3, 0.54, 1.8, color);
     block(clouds, x - 0.4, y + 0.45, z + 0.13, 3.7, 0.51, 1.3, color);
     block(clouds, x + 0.3, y - 0.22, z + 0.36, 3, 0.45, 1.4, color);

@@ -39,7 +39,7 @@ const chapters = [
     id: "studio",
     x: 43,
     y: 30,
-    color: "#c5baff",
+    color: "#95d7aa",
     en: {
       label: "The international studio",
       period: "2025–2026 · Remote",
@@ -101,7 +101,7 @@ const labels = {
     title: "Mapa de trayectoria",
     play: "Reproducir animación del mapa",
     pause: "Pausar animación del mapa",
-    wallpaper: "Descargar wallpaper",
+    wallpaper: "Descargar paisaje",
     route: "Ruta",
     perspective: "Girar cámara",
     drag: "Arrastra para explorar el valle",
@@ -130,9 +130,43 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
     camera.current.y = y;
   }
 
-  function visit(index: number) {
-    setSelected(index);
-    detail.current?.scrollIntoView({ block: "nearest" });
+  const pending = useRef<Animation | null>(null);
+  useEffect(() => () => pending.current?.cancel(), []);
+  function visit(index: number, fromMap = false) {
+    const node = detail.current;
+    pending.current?.cancel();
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (fromMap)
+      node
+        ?.closest(".journey-chapters")
+        ?.scrollIntoView({
+          block: "nearest",
+          behavior: reduce ? "instant" : "smooth",
+        });
+    if (!node || reduce || index === selected) {
+      setSelected(index);
+      return;
+    }
+    const direction = index > selected ? 1 : -1;
+    const exit = node.animate(
+      [
+        { opacity: 1, transform: "none" },
+        { opacity: 0, transform: "translateY(" + -10 * direction + "px)" },
+      ],
+      { duration: 135, easing: "ease-in", fill: "both" },
+    );
+    pending.current = exit;
+    exit.onfinish = () => {
+      exit.cancel();
+      setSelected(index);
+      pending.current = node.animate(
+        [
+          { opacity: 0, transform: "translateY(" + 12 * direction + "px)" },
+          { opacity: 1, transform: "none" },
+        ],
+        { duration: 260, easing: "ease-out" },
+      );
+    };
   }
 
   useEffect(() => {
@@ -248,7 +282,7 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
             aria-label={chapter[locale].label}
             aria-pressed={selected === index}
             aria-controls="journey-chapter"
-            onClick={() => visit(index)}
+            onClick={() => visit(index, true)}
           >
             <span className="journey-pin-number" aria-hidden="true">
               0{index + 1}
@@ -325,7 +359,7 @@ export function CareerMap({ locale }: { locale: PortfolioLocale }) {
                 aria-pressed={selected === index}
                 aria-controls="journey-chapter"
                 style={{ "--chapter": chapter.color } as CSSProperties}
-                onClick={() => setSelected(index)}
+                onClick={() => visit(index)}
               >
                 <span aria-hidden="true">0{index + 1}</span>
                 {chapter[locale].label}

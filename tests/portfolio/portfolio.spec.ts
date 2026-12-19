@@ -177,3 +177,32 @@ test("voxel projects and chest activate the corresponding drawer", async ({
     await expect(drawer).not.toHaveAttribute("open", "");
   }
 });
+test("career route changes terrain landmarks and keeps controls usable", async ({
+  page,
+}) => {
+  await page.goto("/es");
+  await page.locator("#career-route summary").click();
+  const journey = page.locator("#journey");
+  await journey.scrollIntoViewIfNeeded();
+  await expect(journey.locator(".landmark-viewer")).toHaveAttribute(
+    "data-ready",
+    "true",
+  );
+  await journey.locator(".journey-stops button").nth(1).click();
+  await expect(journey.locator(".journey-stops button").nth(1)).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await journey.getByRole("button", { name: "Acercar" }).click();
+  await journey.locator(".journey-route-toggle").click();
+  await expect(journey.locator(".journey-route-toggle")).toHaveAttribute(
+    "aria-pressed",
+    "false",
+  );
+  await page.setViewportSize({ width: 320, height: 800 });
+  await journey.locator(".journey-stops button").last().click();
+  await expect(journey.locator(".journey-chapter")).toContainText("Axxus");
+  expect(
+    await journey.evaluate((el) => el.scrollWidth - el.clientWidth),
+  ).toBeLessThanOrEqual(1);
+});

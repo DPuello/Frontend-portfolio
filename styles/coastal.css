@@ -553,3 +553,85 @@
 .portfolio .case-card .case-art:has(.world-piece[hidden]) { min-height:0; }
 .portfolio .voxel-object--chest:has(.world-piece[hidden]) { height:44px; background:#fff3d6; border:1px solid #977348; box-shadow:0 3px #977348; }
 .portfolio .voxel-object--chest:has(.world-piece[hidden]) .voxel-hint { bottom:14px; }
+
+/* The open career route continues the meadow below the mill. */
+.portfolio .journey {
+  --text:#204c40; --muted:#36594c; --line:#83b392; --paper:#183e34;
+  border:0; border-radius:0; box-shadow:none; color:var(--text); background:transparent;
+}
+.journey .journey-frame, .journey .world-viewport { border-radius:0; background:#bceaff; }
+.journey .world-sun { display:none; }
+.journey .journey-frame { height:clamp(300px,41vw,565px); }
+.journey .journey-pin-number, .journey .journey-pin-name, .journey .world-hint {
+  background:#fff3d6; color:#173f35; border:1px solid #875b36; border-radius:4px;
+  box-shadow:0 3px #805333; transition:background-color .24s, translate .25s var(--lift);
+}
+.journey .journey-pin-number { font-size:12px; width:34px; height:32px; }
+.journey .journey-pin:is(:hover,[aria-pressed=true]) .journey-pin-number,
+.journey .journey-pin[aria-pressed=true] .journey-pin-name { background:#ffcb64; border-color:#724322; }
+.journey .journey-pin:hover .journey-pin-number { translate:0 -4px; }
+.journey .journey-bar { background:transparent; border-top:none; padding:12px 0; gap:8px 18px; }
+.journey .map-perspective, .journey .journey-bar .kicker,
+.journey .journey-tools :is(button,a), .journey .landmark-controls button,
+.journey .journey-chapter :is(h2,p,a), .journey .landmark-controls p { color:#173f35; }
+.journey .map-perspective input { accent-color:#216a55; }
+.journey .journey-tools { gap:8px; }
+.journey .journey-tools button, .journey .landmark-controls button {
+  border:1px solid #65956c; background:#eef8dc; border-radius:4px;
+  box-shadow:0 3px #588263; padding:0 10px;
+  transition:translate .2s,background .22s,box-shadow .22s;
+}
+.journey .journey-tools button[aria-pressed=true], .journey .landmark-controls button:hover {
+  background:#ffdf95; border-color:#977348; box-shadow:0 3px #977348;
+}
+.journey .journey-tools button:active, .journey .landmark-controls button:active { translate:0 2px; box-shadow:none; }
+.journey .journey-chapters { grid-template-columns:1fr; padding:clamp(16px,3vw,34px) 0 0; gap:20px; scroll-margin-top:88px; }
+.journey .journey-stops { display:grid; position:relative; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; }
+.journey .journey-stops::before { content:""; position:absolute; top:19px; height:4px; background:#87b591; left:16.67%; right:16.67%; box-shadow:0 2px #b3d4ae; }
+.journey .journey-stops button {
+  display:flex; flex-direction:column; align-items:center; justify-content:start; gap:10px;
+  text-align:center; font-size:clamp(12px,1.42vw,16px); line-height:1.22;
+  padding:0 3px; background:none; border:0; color:#245342; min-height:76px;
+}
+.journey .journey-stops button span { position:relative; display:grid; place-items:center;
+  width:40px; height:39px; background:#f3ffdf; color:#173f35; box-shadow:0 4px #487555;
+  border:1px solid #598463; border-radius:4px; font:700 13px/1 var(--mono);
+  transition:background .25s,box-shadow .25s,translate .25s;
+}
+.journey .journey-stops button[aria-pressed=true] { font-weight:700; }
+.journey .journey-stops button:is([aria-pressed=true],:hover) span { background:#ffcd6c; box-shadow:0 4px #946132; border-color:#946132; translate:0 -2px; }
+.journey .journey-chapter-layout { grid-template-columns:minmax(0,1.12fr) minmax(265px,1fr); align-items:center; }
+.journey .journey-chapter h2 { animation:none; font-size:clamp(28px,3.6vw,54px); margin-block:10px 14px; }
+.journey .journey-chapter p:not(.kicker) { font-size:clamp(16px,1.35vw,19px); line-height:1.55; }
+.journey .journey-links { margin-top:12px; }
+.journey .journey-links a { font-size:15px; border-bottom:2px solid #6b9f72; }
+.journey .landmark-viewer, .journey .landmark-display { background:none; border:none; border-radius:0; }
+.journey .landmark-display { aspect-ratio:1.55; max-height:360px; }
+.journey .landmark-display::before { display:none; }
+.journey .landmark-canvas { inset:0; height:100%; transition:opacity .32s; }
+.journey .landmark-controls { border:0; padding:0 0 6px; }
+.journey .landmark-controls > div { margin-top:10px; gap:7px; }
+.journey .landmark-controls svg { width:18px; height:18px; }
+.journey .journey-chapter-layout:not(:has(.landmark-viewer)) { grid-template-columns:1fr; }
+@media(max-width:760px){
+ .journey .journey-frame { height:clamp(215px,60vw,390px); }
+ .journey .journey-pin-name { display:none; }
+ .journey .journey-chapter-layout { grid-template-columns:minmax(0,1fr); }
+ .journey .journey-tools { width:100%; justify-content:center; }
+ .journey .map-perspective { flex:1; justify-content:center; }
+ .journey .map-perspective input { width:clamp(92px,36vw,180px); }
+ .journey .journey-tools a { display:inline-flex; font-size:12px; }
+}
+.journey .journey-pin { transform:translate(-50%, -85%); }
+.journey .journey-pin-name {
+  bottom:calc(100% - 2px); opacity:0; translate:0 5px; pointer-events:none;
+  transition:opacity .18s,translate .22s var(--lift);
+}
+.journey .journey-pin:is(:hover,:focus-visible) .journey-pin-name { opacity:1; translate:none; }
+.portfolio .journey { margin-inline:0; }
+@media(max-width:530px) {
+ .journey .journey-bar { justify-content:center; }
+ .journey .map-perspective { flex-basis:100%; white-space:nowrap; }
+ .journey .journey-bar .kicker { display:none; }
+ .journey .journey-pin-number { width:28px; height:27px; font-size:11px; }
+}

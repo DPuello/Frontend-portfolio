@@ -1,5 +1,5 @@
 import {
-  AmbientLight,
+  HemisphereLight,
   BoxGeometry,
   Color,
   DirectionalLight,
@@ -35,12 +35,13 @@ export function mountMapWorld(
   });
   renderer.setClearColor(0, 0);
   const scene = new Scene();
-  scene.fog = new Fog("#cdadc4", 49, 103);
+  scene.fog = new Fog("#bceaff", 52, 98);
   const camera = new OrthographicCamera(-1, 1, 1, -1, 0.1, 140);
   const target = new Vector3(0, 6.2, -3);
-  const projected = new Vector3();
-  scene.add(new AmbientLight("#e7d8ff", 1.46));
-  const sun = new DirectionalLight("#ffe0b1", 2.72);
+  const projected = new Vector3(),
+    goal = new Vector3();
+  scene.add(new HemisphereLight("#fff9ea", "#9cb9ab", 1.86));
+  const sun = new DirectionalLight("#ffe5b2", 2.96);
   sun.position.set(-28, 32, 16);
   const rim = new DirectionalLight("#c5e8ff", 0.68);
   rim.position.set(12, 12, -20);
@@ -49,7 +50,11 @@ export function mountMapWorld(
   const geometry = new BoxGeometry();
   const solidMaterial = new MeshLambertMaterial();
   const waterMaterial = new MeshLambertMaterial();
-  const routeMaterial = new MeshBasicMaterial({ color: "#fff3d0" });
+  const routeMaterial = new MeshBasicMaterial({
+    transparent: true,
+    depthWrite: false,
+    color: "#fff3d0",
+  });
   const sparkMaterial = new MeshBasicMaterial({ color: "#ffdfb5" });
   const dummy = new Object3D();
   const paint = new Color();
@@ -115,6 +120,7 @@ export function mountMapWorld(
   let x = 0;
   let y = 0;
   let selected = 0;
+  let routeTarget = 1;
   let frameLimit = 30;
   let quality = 1.25;
   let frameSamples = 0;
@@ -144,7 +150,7 @@ export function mountMapWorld(
     const ease = running ? 0.17 : 1;
     x += (input.x - x) * ease;
     y += (input.y - y) * ease;
-    const yaw = 0.26 + x * 0.53 + Math.sin(time * 0.26) * 0.06;
+    const yaw = 0.12 + x * 0.42 + Math.sin(time * 0.26) * 0.06;
     camera.position.set(
       Math.sin(yaw) * 46,
       25 + y * 8 + Math.sin(time * 0.45) * 0.42,
@@ -158,10 +164,12 @@ export function mountMapWorld(
     waterMaterial.color.setRGB(0.87 + Math.sin(time * 1.55) * 0.1, 0.96, 1);
     routeMaterial.color.setRGB(1, 0.86 + Math.sin(time * 3.3) * 0.1, 0.71);
     const anchor = world.anchors[selected];
-    beacon.position.set(
-      anchor.x,
-      anchor.y + 1 + Math.sin(time * 2.2) * 0.22,
-      anchor.z,
+    routeMaterial.opacity +=
+      (routeTarget - routeMaterial.opacity) * (running ? 0.18 : 1);
+    route.visible = routeMaterial.opacity > 0.01;
+    beacon.position.lerp(
+      goal.set(anchor.x, anchor.y + 1 + Math.sin(time * 2.2) * 0.22, anchor.z),
+      running && ready ? 0.16 : 1,
     );
     beacon.rotation.set(0.25, time * 0.8, 0.15);
     renderer.render(scene, camera);
@@ -239,7 +247,7 @@ export function mountMapWorld(
       if (running !== animate) last = 0;
       running = animate;
       selected = stop;
-      route.visible = showRoute;
+      routeTarget = showRoute ? 1 : 0;
       schedule();
     },
     dispose() {

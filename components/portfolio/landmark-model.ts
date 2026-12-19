@@ -23,7 +23,7 @@ export function landmarkBlocks(landmark: Landmark) {
   const cube = (x: number, y: number, z: number, color: string, size = 0.46) =>
     block(x, y, z, size, size, size, color);
 
-  const grass = ["#769f63", "#8eae64", "#5e925e", "#6fa273", "#a2ac69"];
+  const grass = ["#94ce64", "#a2d96e", "#84bf60", "#9ad35f", "#9ed168"];
   for (let x = -6; x <= 6; x++) {
     for (let z = -6; z <= 6; z++) {
       const r = Math.hypot(x, z);
@@ -38,7 +38,7 @@ export function landmarkBlocks(landmark: Landmark) {
         0.58,
         height,
         0.58,
-        (x + z) % 3 === 0 ? "#646071" : "#7b686b",
+        (x + z) % 3 === 0 ? "#824733" : "#985d37",
       );
       block(x * 0.58, 0, z * 0.58, 0.581, 0.19, 0.581, road ? "#e8b780" : g);
     }
@@ -51,7 +51,7 @@ export function landmarkBlocks(landmark: Landmark) {
     cube(x - 0.25 * size, 0.92 * size, z + 0.15 * size, "#6fbd89", 0.48 * size);
   }
   tree(-2.7, 1.45, "#419d7a");
-  tree(2.25, 2.25, "#ca85a4", 0.92);
+  tree(2.25, 2.25, "#76b94c", 0.92);
   tree(-2.6, -1.9, "#51a18b", 0.7);
   tree(2.7, -1.6, "#48a59c", 0.9);
   for (let i = 0; i < 16; i++) {
@@ -61,7 +61,7 @@ export function landmarkBlocks(landmark: Landmark) {
       Math.sin(angle) * radius,
       0.19,
       Math.cos(angle) * radius,
-      i % 2 ? "#ffc38a" : "#b899ef",
+      i % 2 ? "#ffc38a" : "#ffbc37",
       0.15,
     );
   }
@@ -102,7 +102,7 @@ export function landmarkBlocks(landmark: Landmark) {
     const brick = "#d59777";
     block(0, 0.89, -1.2, 4.2, 1.57, 1.52, brick);
     windows(0, -0.42, 9, 1.19, "#ffe2a0");
-    roof(0, 1.73, -1.2, 4.43, 1.85, ["#bd654b", "#d3785d", "#e48b62"]);
+    roof(0, 1.73, -1.2, 4.43, 1.85, ["#bd654b", "#d9562b", "#ed773e"]);
     for (const side of [-1, 1]) {
       block(side * 1.76, 0.48, 0.12, 0.72, 0.8, 1.47, brick);
       roof(side * 1.76, 0.96, 0.13, 0.83, 1.55, ["#ad5b4a", "#cd7858"]);
@@ -114,16 +114,16 @@ export function landmarkBlocks(landmark: Landmark) {
     block(0, 0.2, 0.76, 1.02, 0.17, 0.83, "#a1dae1");
     cube(0, 0.35, 0.76, "#e6ffff", 0.28);
   } else if (landmark === "studio") {
-    block(0, 0.9, -0.93, 4.1, 1.58, 1.7, "#ad81a2");
-    block(0, 1.51, -0.86, 2.15, 1.96, 1.95, "#c492a8");
+    block(0, 0.9, -0.93, 4.1, 1.58, 1.7, "#d58c48");
+    block(0, 1.51, -0.86, 2.15, 1.96, 1.95, "#ffda96");
     windows(0, 0.13, 5, 1.89, "#ffe897");
     windows(0, 0.01, 10, 1.01, "#ffcc8e");
-    roof(0, 2.57, -0.86, 2.38, 2.18, ["#5f62aa", "#8f8ada", "#b0a2e8"]);
+    roof(0, 2.57, -0.86, 2.38, 2.18, ["#236b70", "#347875", "#459590"]);
     for (const side of [-1, 1]) {
       roof(side * 1.55, 1.74, -0.93, 1.12, 1.99, [
-        "#635998",
-        "#8a7dcc",
-        "#bc9bd4",
+        "#285360",
+        "#347875",
+        "#459590",
       ]);
     }
     for (let i = 0; i < 5; i++)

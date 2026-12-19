@@ -1,5 +1,5 @@
 import {
-  AmbientLight,
+  HemisphereLight,
   BoxGeometry,
   Color,
   DirectionalLight,
@@ -33,8 +33,8 @@ export function mountLandmark(
   camera.position.set(0, 6.1, 11);
   camera.lookAt(0, 0.62, 0);
   const stage = new Group();
-  scene.add(stage, new AmbientLight(0xe3dffc, 1.8));
-  const sun = new DirectionalLight(0xffdfbd, 2.7);
+  scene.add(stage, new HemisphereLight(0xfff9ea, 0x9cb9ab, 1.86));
+  const sun = new DirectionalLight(0xffe5b2, 2.96);
   sun.position.set(-5, 9, 5);
   const rim = new DirectionalLight(0xb5d6ff, 0.9);
   rim.position.set(4, 2, -5);
@@ -58,7 +58,7 @@ export function mountLandmark(
     frame = 0;
     if (stopped || document.hidden || !onScreen) return;
     if (moving && now - last >= 32) {
-      azimuth += Math.min(now - last, 70) * 0.00025;
+      azimuth += Math.min(now - last, 70) * 0.00011;
       dirty = true;
       last = now;
     }
