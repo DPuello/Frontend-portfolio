@@ -177,74 +177,47 @@ test("voxel projects and chest activate the corresponding drawer", async ({
     await expect(drawer).not.toHaveAttribute("open", "");
   }
 });
-test("career route changes terrain landmarks and keeps controls usable", async ({
+test("rail journey switches stops, zooms and supports keyboard on mobile", async ({
   page,
 }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
   await page.goto("/es");
   await page.locator("#career-route summary").click();
-  const journey = page.locator("#journey");
-  await journey.scrollIntoViewIfNeeded();
-  await expect(journey.locator(".landmark-viewer")).toHaveAttribute(
-    "data-ready",
-    "true",
-  );
-  await journey.locator(".journey-stops button").nth(1).click();
-  await expect(journey.locator(".journey-stops button").nth(1)).toHaveAttribute(
-    "aria-pressed",
-    "true",
-  );
-  await journey.getByRole("button", { name: "Acercar" }).click();
-  await journey.locator(".journey-route-toggle").click();
-  await expect(journey.locator(".journey-route-toggle")).toHaveAttribute(
-    "aria-pressed",
-    "false",
-  );
-  await page.setViewportSize({ width: 320, height: 800 });
-  await journey.locator(".journey-stops button").last().click();
-  await expect(journey.locator(".journey-chapter")).toContainText("Axxus");
+  const j = page.locator("#journey");
+  const stations = j.locator("nav button");
+  await stations.first().click();
+  await page.keyboard.press("ArrowRight");
+  await expect(j.locator("#rail-story")).toContainText("Rab2b");
+  await j.getByRole("button", { name: "Acercar" }).click();
+  await j.getByRole("button", { name: "Pausar" }).click();
+  await stations.last().click();
+  await expect(j.locator("canvas")).toHaveAttribute("data-station", "2");
+  await expect(j.locator("#rail-story")).toContainText("Axxus");
   expect(
-    await journey.evaluate((el) => el.scrollWidth - el.clientWidth),
+    await j.evaluate((el) => el.scrollWidth - el.clientWidth),
   ).toBeLessThanOrEqual(1);
 });
-test("career valley fills the viewport and retargets without scrolling", async ({
+test("railway fills the viewport and redirects during a trip", async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1100, height: 900 });
   await page.goto("/es");
   await page.locator("#career-route summary").click();
-  const frame = page.locator(".journey-frame");
-  await expect(frame).toHaveAttribute("data-live", "true");
-  await frame.evaluate((el) =>
-    el.scrollIntoView({ block: "center", behavior: "instant" }),
-  );
-  await page.waitForTimeout(500);
-  const bounds = await frame.boundingBox();
-  expect(Math.abs(bounds!.x)).toBeLessThan(1);
-  expect(bounds!.width).toBe(
+  const canvas = page.locator(".rail-view canvas");
+  await canvas.scrollIntoViewIfNeeded();
+  await expect(canvas).toHaveAttribute("data-station", "0");
+  const r = await canvas.boundingBox();
+  expect(Math.abs(r!.x)).toBeLessThan(1);
+  expect(r!.width).toBe(
     await page.evaluate(() => document.documentElement.clientWidth),
   );
-  const scroll = await page.evaluate(() => window.scrollY);
-  await frame.locator(".journey-pin").first().click();
-  await page.waitForTimeout(240);
-  await page
-    .locator(".journey-stops button")
-    .last()
-    .evaluate((el) => (el as HTMLElement).click());
-  const pin = frame.locator(".journey-pin").last();
-  await expect
-    .poll(
-      async () =>
-        Math.abs(
-          parseFloat(
-            await pin.evaluate((el) => el.style.getPropertyValue("--pin-x")),
-          ) - 50,
-        ),
-      { timeout: 9000 },
-    )
-    .toBeLessThan(1);
-  expect(
-    Math.abs((await page.evaluate(() => window.scrollY)) - scroll),
-  ).toBeLessThan(3);
-  await frame.locator(".valley-reset").click();
-  await expect(frame.locator(".journey-pin:visible")).toHaveCount(3);
+  const stops = page.locator(".rail-guide nav button");
+  await stops.last().click();
+  await expect(canvas).toHaveAttribute("data-station", "travel");
+  const scroll = await page.evaluate(() => scrollY);
+  await stops.nth(1).click();
+  await expect(canvas).toHaveAttribute("data-station", "1", { timeout: 10000 });
+  expect(Math.abs((await page.evaluate(() => scrollY)) - scroll)).toBeLessThan(
+    3,
+  );
 });

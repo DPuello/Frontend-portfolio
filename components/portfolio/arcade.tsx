@@ -15,18 +15,17 @@ export function MapDrawer({ locale }: { locale: PortfolioLocale }) {
   const [open, setOpen] = useState(false);
   return (
     <ActionDrawer
-      id="career-route" kind="train"
+      id="career-route"
+      kind="train"
       onOpening={() => flushSync(() => setOpen(true))}
       onToggle={(event) => setOpen(event.currentTarget.open)}
-        label={
-          locale === "es"
-            ? "Recorrer mi trayectoria en el mapa"
-            : "Explore my career map"
-        }
+      label={
+        locale === "es"
+          ? "Recorrer mi trayectoria en tren"
+          : "Explore my career by train"
+      }
     >
-      {open && (
-          <CareerMap locale={locale} />
-      )}
+      {open && <CareerMap locale={locale} />}
     </ActionDrawer>
   );
 }

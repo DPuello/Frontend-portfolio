@@ -22,8 +22,8 @@ export function WorldMap({
   const label =
     region === "experience"
       ? spanish
-        ? "Mapa de trayectoria"
-        : "Career map"
+        ? "Ver trayectoria"
+        : "Career journey"
       : region === "about"
         ? spanish
           ? "Herramientas"
