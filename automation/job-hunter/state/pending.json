@@ -1,143 +1,129 @@
 {
-  "createdAt": "2026-12-19T17:24:17.185Z",
+  "createdAt": "2026-12-20T17:32:39.050Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "jobicy:153449",
+        "id": "jobicy:163347",
         "source": "jobicy",
-        "title": "Software Engineer - Auth",
-        "company": "Supabase",
-        "location": "Anywhere",
+        "title": "Tech Lead Manager, Mid Market & Celebrity - LATAM",
+        "company": "Luxury Presence",
+        "location": "LATAM",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
-        "applyUrl": "https://jobicy.com/jobs/153449-software-engineer-auth",
+        "url": "https://jobicy.com/jobs/163347-tech-lead-manager-mid-market-celebrity-latam",
+        "applyUrl": "https://jobicy.com/jobs/163347-tech-lead-manager-mid-market-celebrity-latam",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-19T02:46:56+00:00",
-        "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the role Auth , written in Go (server) and with client libraries for TypeScript , SSR and for other frameworks and technologies, is one of the most popular products in the Supabase stack. We are seeking someone to help us build new and maintain existing Auth features. What you’ll be responsible for Designing and implementing secure, scalable authentication features in Go and TypeScript. Working across the stack: from server-side protocols to client-side libraries for frameworks like Next.js. Owning the performance, reliability, and scalability of the Auth server across Supabase's infrastructure. Contributing to the evolution of our Auth architecture, including support for OAuth, OIDC, SAML, and other protocols. Planning and executing safe database migrations across a large fleet of Postgres instances. Building and improving observability: metrics, tracing, alerting, and dashboards to keep the system healthy at scale. Writing and reviewing RFCs as part of our product development process. Collaborating with engineers across Supabase to ensure a seamless experience for developers using our tools. Supporting the community and responding to developer feedback on GitHub, Discord, and other channels. You might be a good fit if you (Required) Have 4+ years of professional experience writing and shipping Go in production. (Required) Have 2+ years of professional experience working on an authentication system (implementing protocol support, maintenance at scale). (Required) Have strong relational database experience (Postgres or MySQL); Postgres experience is a bonus. Have strong knowledge of TypeScript in addition to Go (languages used daily). Have strong knowledge of web technology fundamentals (cookies, sessions, JWT, HTTP, browser APIs). Have good knowledge of and deep interest in authentication security (passwords, protocols such as OAuth, OIDC or SAML, cryptography fundamentals such as hash functions, signatures and ciphers). Have experience working with multiple web frameworks like Next.js (or other SSR alternative in the JavaScript space) and traditional web frameworks like Ruby on Rails, Django, Laravel or equivalent (in any language). Have good technical writing skills (RFC process is an important part of making changes to the Auth product). Have hands-on experience building and operating services at significant scale. Have deep understanding of systems-level concerns: memory management, concurrency patterns, and compute resource optimization in Go. Have experience with Kubernetes and AWS (or comparable cloud platform) in a production setting. Have solid grasp of observability practices — metrics, distributed tracing, structured logging, and alerting (e.g., Prometheus, Grafana, OpenTelemetry). Have experience managing database schema migrations safely at scale. What We Offer Fully Remote We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. ESOP Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. Tech Allowance Use this budget to set ",
-        "eligible": true,
-        "score": 88,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "next.js",
-          "typescript",
-          "aws",
-          "AI:architecture",
-          "AI:next.js",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:153449",
-        "rank": 1,
-        "language": "en",
-        "aiScore": 88,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (next.js, typescript, aws, AI:architecture).",
-          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Software Engineer - Auth Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Supabase team,\n\nI'm excited to apply for the Software Engineer - Auth role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "remoteok:1139236",
-        "source": "remoteok",
-        "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
-        "company": "Motorola Solutions",
-        "location": "Latin America",
-        "salaryRaw": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "programming"
-        ],
-        "publishedAt": "2026-12-18T13:40:09+00:00",
-        "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engineers, our SDET and the other Full Stack Engineers who build the AI Chat. LLM experience isn't required. If you're a strong full stack engineer who is curious about AI and wants to grow in it, we'd like to hear from you. Key Responsibilities Full stack features: Design, build and ship features across an Angular (NgRx) frontend and .NET REST APIs, from UI to database. AI Chat: Extend our natural-language-to-SQL assistant: prompt and system-instruction tuning, schema/ontology grounding, retrieval (RAG), tool/function calling, multi-domain query routing, and conversational refinement of AI-generated charts and widgets. Explainability and trust: Build features that show users how an answer was derived and which data sources were used. Data access and tenancy: Work with Entity Framework Core and SQL Server in a multi-tenant architecture, query Synapse, and make sure tenant isolation and row-level security are respected (including in AI-generated answers). Analytics UI: Build data-rich interfaces, including data grids, charts and embedded Power BI reports. Quality: Write unit and integration tests as part of normal development, and work with the SDET on API, UI and AI regression coverage. Delivery and operations: Use GitHub Actions CI/CD, add structured logging and tracing, and help diagnose production issues. Engineering practice: Take part in design discussions, give constructive code reviews and use AI-assisted development tools effectively. Basic Requirements Bachelor's degree in Computer Science, Computer Engineering or a related field. 5+ years of professional software engineering experience in full stack web application development. Backend: Strong C# and modern .NET ( ASP.NET Core): RESTful APIs, dependency injection, layered/interface-driven design. Frontend: Strong Angular and TypeScript (2+ years of modern Angular), component design, RxJS, and state management with NgRx or a similar pattern. Database: SQL Server and Entity Framework Core: relational schema design",
-        "eligible": true,
-        "score": 87,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "typescript",
-          "AI:llm",
-          "AI:conversational",
-          "AI:architecture",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "remoteok:1139236",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 87,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, AI:llm, AI:conversational, AI:architecture).",
-          "Modalidad remota compatible (Latin America) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Senior Full Stack Software Engineer (C#/.NET and Angular) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Motorola Solutions team,\n\nI'm excited to apply for the Senior Full Stack Software Engineer (C#/.NET and Angular) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "remoteok:1139116",
-        "source": "remoteok",
-        "title": "Senior Software Engineer AI Enablement",
-        "company": "NinjaOne",
-        "location": "Worldwide",
-        "salaryRaw": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "dev",
-          "design",
-          "customer support",
-          "exec",
-          "senior",
-          "ops",
-          "engineer",
-          "digital nomad"
-        ],
-        "publishedAt": "2026-12-18T00:00:40+00:00",
-        "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch Please mention the word **SPOTLESS** and tag RMy40Mi4xNTcuMTQx when applying to show you read the job post completely (#RMy40Mi4xNTcuMTQx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+        "publishedAt": "2026-12-20T02:49:17+00:00",
+        "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business. The Opportunity We don't just use AI. We build with it, ship with it, and think with it. With a generous budget for tokens, our engineers use AI agents to write, review, and ship production code every day. We are building toward a world where humans design systems and AI builds them, and we are already far along that path. We are hiring a hands-on Tech Lead Manager to lead our Mid Market & Celebrity (MMC) team. This team works side by side with our celebrity and mid market customers and the MMC sales org to build the features and customizations that help those customers grow on the platform. You will be the technical voice in the room from the first conversation. The team vets customization use cases on inbound leads before deals close, builds the agreed functionality after close, and turns the best of that work into capabilities every Luxury Presence customer can use. This role pairs technical leadership with solution engineering. You will work directly with customers and sales to shape what we build, then lead the team that builds it. What You'll Do Be the technical partner to MMC sales and customers. Join conversations with prospects, customers, and vendors. Vet customization use cases quickly and explain what is possible, what it takes, and what the tradeoffs are, so deals move forward with confidence. Practice solution engineering. Turn ambiguous customer needs into clear, scoped, supportable solutions. Translate between customers, sales, product, and engineering, and keep every party aligned. Build and deliver after close. Plan and schedule the work, and deliver customer functionality with high quality. Turn one-off builds into platform capabilities. Spot the solutions worth generalizing and graduate them into reusable capabilities for all customers, not only MMC. Lead and grow the MMC team. Manage 2-4 direct reports. Own coaching, 1:1s, direct feedback, and career development. Treat management as a craft. Deliver the MMC charter. Partner with product and design to deliver the engineering commitments in the current MMC charter. Own system health. Be accountable for DORA metrics and the health of all MMC-related services. Stay hands-on. Contribute through code and design reviews, architecture, and thorny debugging, and go deep with architecture leads on the path to mature solutions. What We're Looking For Attributes You lead from the front. You are close to the code, technically respected, and you grow engineers through clear feedback. You communicate clearly and directly. You explain complex tradeoffs to customers, vendors, sales, and executives, and you build trust quickly with external parties. You think like a solution engineer. You can listen to a customer, find the real need, and shape a solution that is realistic to build and support. You build with AI daily and expect your team to do the same. You hold strong opinions, loosely. You have a view on how AI changes architecture, team structure, and engineering culture. You think in systems and connect technical decisions to customer outcomes and business value. You are energized by ambiguity and speed. Ownership here is",
         "eligible": true,
         "score": 65,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
           "AI:agent",
-          "AI:mcp"
+          "AI:architecture"
         ]
       },
       "pick": {
-        "jobId": "remoteok:1139116",
-        "rank": 3,
+        "jobId": "jobicy:163347",
+        "rank": 1,
         "language": "en",
         "aiScore": 65,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:agent, AI:mcp).",
-          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (AI:agent, AI:architecture).",
+          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Senior Software Engineer AI Enablement Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi NinjaOne team,\n\nI'm excited to apply for the Senior Software Engineer AI Enablement role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Tech Lead Manager, Mid Market & Celebrity - LATAM Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Luxury Presence team,\n\nI'm excited to apply for the Tech Lead Manager, Mid Market & Celebrity - LATAM role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "greenhouse:anthropic:5205704008",
+        "source": "greenhouse:anthropic",
+        "boardToken": "anthropic",
+        "externalJobId": "5205704008",
+        "title": "Staff+ Software Engineer, Public Sector",
+        "company": "Anthropic",
+        "location": "Remote-Friendly, United States; San Francisco, CA | New York City, NY | Washington, DC",
+        "salaryRaw": "",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205704008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5205704008",
+        "applyEmail": null,
+        "channel": "greenhouse_api",
+        "tags": [],
+        "publishedAt": "2026-12-10T15:06:58-05:00",
+        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;heading&quot;>About the role</h2> <p>Anthropic is bringing Claude to the U.S. government and allied democracies, and we’re looking for startup-minded engineers to grow our public sector engineering team. This is a small team with large surface area. You’ll work across the stack to take products from 0 to 1 and beyond.</p> <p>We are looking for product- and civic-minded engineers with a track record of building and scaling great products. The opportunities outpace our ability to build them all, so the right candidate thrives on sharp judgment, prioritization, and focus. You’ll own work like:</p> <ul> <li>Building Claude products that can be used by customers in highly regulated environments</li> <li>Deploying Claude into government networks</li> <li>Understanding and improving Claude’s usefulness in common government workflows – for example, policy research, benefits administration, intelligence analysis&nbsp;</li> <li>Scaling and innovating Claude for Government, our existing product serving U.S. government customers today</li> </ul> <p>Our team is filling a number of roles and is open to candidates with either full-stack or backend experience.</p> <h2 class=&quot;heading&quot;>Key responsibilities</h2> <ul> <li>Architect and ship deployments that meet public sector compliance and security requirements, from FedRAMP to classified networks</li> <li>Build AI applications tailored to government workflows by developing deep understanding of how agencies actually operate</li> <li>Partner with research and safeguards teams to evaluate and improve Claude for government use cases</li> <li>Work directly with government customers and internal go-to-market teams to turn requirements into technical and product roadmaps</li> <li>Design scalable systems for deployment, user management, and administrative controls across constrained environments</li> <li>Create clarity and technical direction in a fast-moving environment with unique constraints</li> </ul> <h2 class=&quot;heading&quot;>Minimum qualifications</h2> <ul> <li>Experience building AI products and a working intuition for their capabilities and limitations</li> <li>A strong technical track record building and shipping enterprise- or government-grade products</li> <li>Excellent cross-functional collaboration skills — you’ll partner with sales, legal, research, and policy teams alike</li> </ul> <h2 class=&quot;heading&quot;>Preferred qualifications</h2> <ul> <li>Have 8+ years of experience as a full stack or backend software engineer</li> <li>Startup experience, particularly in scaling products from zero to one</li> <li>Experience partnering with sales, customer success, and professional services teams to drive product adoption</li> <li>Experience deploying software on government networks</li> <li>Active federal security clearance (Secret or above)</li> </ul> <p><em>This position requires verification of U.S. citizenship due to citizenship-based legal restrictions. Specifically, this position supports a United States federal, state, and/or local government agency customer an",
+        "eligible": true,
+        "score": 53,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:ai product",
+          "AI:claude"
+        ]
+      },
+      "pick": {
+        "jobId": "greenhouse:anthropic:5205704008",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 53,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:ai product, AI:claude).",
+          "Modalidad remota compatible (Remote-Friendly, United States; San Francisco, CA | New York City, NY | Washington, DC) y stack principal React/TypeScript/Mobile.",
+          "Postulación directa vía API pública de Greenhouse."
+        ],
+        "subject": "Staff+ Software Engineer, Public Sector Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Public Sector role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "greenhouse:anthropic:5466480008",
+        "source": "greenhouse:anthropic",
+        "boardToken": "anthropic",
+        "externalJobId": "5466480008",
+        "title": "Staff+ Software Engineer, Deployment",
+        "company": "Anthropic",
+        "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+        "salaryRaw": "",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008",
+        "applyEmail": null,
+        "channel": "greenhouse_api",
+        "tags": [],
+        "publishedAt": "2026-12-10T15:06:58-05:00",
+        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the role</h2> <p>Every change to Anthropic&#39;s software has to reach production somehow: new code, runtime configuration, feature flags, infrastructure changes. Our team builds the systems those changes travel through. Our mission is to give every team at Anthropic a fast, safe, and predictable path from change to production.</p> <p>We sit within Anthropic&#39;s Infrastructure organization and own pipelines, staged rollouts, health-gated promotion, and rollback, along with runtime configuration, feature flags, and the systems that deliver code and artifacts to machines across a very large fleet. You&#39;ll own a meaningful part of this end to end, from design through operating it in production.</p> <p>If you want your work to shape how fast and how safely Anthropic ships, this could be a great fit.</p> <h2>Key responsibilities</h2> <ul> <li>Set technical direction for major parts of the deployment platform and own them end to end: design, implementation, and operations</li> <li>Build rollout safety into the platform, including progressive delivery, health-gated promotion, automatic pause and rollback, and deploy controls that teams manage themselves</li> <li>Design APIs and abstractions that work equally well for engineers and for AI agents</li> <li>Extend the platform to new workload types and runtimes, from Kubernetes to serverless and edge platforms</li> <li>Build and operate runtime configuration and feature flag systems with validation, gradual rollout, and fast rollback</li> <li>Build infrastructure-as-code workflows that many teams rely on for safe, routine changes</li> <li>Scale artifact distribution so code and configuration reach machines quickly and efficiently</li> <li>Partner with Security so that the path to production is secure by default, with verifiable builds, least-privilege access, and auditable changes</li> <li>Work directly with teams across Anthropic to understand their deployment needs and bring their workloads onto the platform</li> <li>Take part in on-call and incident response, and turn what you learn into guardrails that prevent the same problem from recurring</li> </ul> <h2>Minimum qualifications</h2> <ul> <li>Proficiency in at least one backend or systems programming language, such as Rust, Go, C++, or Java</li> <li>Experience leading the design, building, and operation of distributed systems or infrastructure in production, including technical direction across teams</li> <li>Experience with cloud infrastructure and containerized workloads, such as Kubernetes on AWS or GCP</li> <li>Strong written and verbal communication skills</li> </ul> <h2>Preferred qualifications</h2> <ul> <li>Experience building deployment, release, or change management systems at large scale</li> <li>Experience with production on-call and incident response</li> <li>Experience with Rust in production</li> <li>Experience with progressive delivery and GitOps tooling, such as Argo CD or Argo Rollouts</li> <li>Deep knowledge of Kubernetes, including controllers and operators</li> <li>Experience with Terraform or other infr",
+        "eligible": true,
+        "score": 52,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "aws",
+          "AI:agent"
+        ]
+      },
+      "pick": {
+        "jobId": "greenhouse:anthropic:5466480008",
+        "rank": 3,
+        "language": "en",
+        "aiScore": 52,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (aws, AI:agent).",
+          "Modalidad remota compatible (Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
+          "Postulación directa vía API pública de Greenhouse."
+        ],
+        "subject": "Staff+ Software Engineer, Deployment Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Deployment role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
