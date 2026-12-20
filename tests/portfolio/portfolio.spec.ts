@@ -221,3 +221,38 @@ test("railway fills the viewport and redirects during a trip", async ({
     3,
   );
 });
+test("village holds the departure, arrives below the header and yields to scrolling", async ({
+  page,
+}) => {
+  await page.goto("/es");
+  const link = page.locator('.world-destinations a[href="#about"]');
+  await link.evaluate((el) =>
+    el.scrollIntoView({ block: "center", behavior: "instant" }),
+  );
+  await link.click();
+  const start = await page.evaluate(() => scrollY);
+  await page.waitForTimeout(250);
+  expect(Math.abs((await page.evaluate(() => scrollY)) - start)).toBeLessThan(
+    3,
+  );
+  await page.mouse.wheel(0, 120);
+  await page.waitForTimeout(1450);
+  await expect(page).not.toHaveURL(/#about$/);
+  await link.click();
+  await expect(page).toHaveURL(/#about$/);
+  await expect(page.locator("#about-title")).toBeInViewport();
+  await expect(page.locator("#about-title")).toBeFocused();
+  await expect(page.locator(".route-wipe")).toHaveCount(0);
+});
+test("chest animates before going to the archive", async ({ page }) => {
+  await page.goto("/es");
+  const chest = page.locator(".voxel-object--chest");
+  await chest.click();
+  const start = await page.evaluate(() => scrollY);
+  await page.waitForTimeout(330);
+  expect(Math.abs((await page.evaluate(() => scrollY)) - start)).toBeLessThan(
+    3,
+  );
+  await expect(page.locator("#project-archive")).toHaveAttribute("open", "");
+  await expect(page.locator("#project-archive summary")).toBeInViewport();
+});

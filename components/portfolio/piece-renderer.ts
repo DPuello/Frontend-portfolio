@@ -90,7 +90,8 @@ export function mountPiece(canvas: HTMLCanvasElement, kind: Piece) {
     const dt = last ? Math.min(0.06, (now - last) / 1000) : 0.016;
     last = now;
     const open =
-      drawer?.hasAttribute("open") && !drawer.hasAttribute("data-closing");
+      action.hasAttribute("data-departing") ||
+      (drawer?.hasAttribute("open") && !drawer.hasAttribute("data-closing"));
     const goal = open ? 1 : hover && !quiet.matches ? 0.16 : 0;
     const step = quiet.matches ? 1 : dt / (open ? 0.68 : 0.48);
     p += Math.sign(goal - p) * Math.min(step, Math.abs(goal - p));
@@ -451,6 +452,10 @@ export function mountPiece(canvas: HTMLCanvasElement, kind: Piece) {
   document.addEventListener("visibilitychange", request, opts);
   quiet.addEventListener("change", request, opts);
   const state = new MutationObserver(request);
+  state.observe(action, {
+    attributes: true,
+    attributeFilter: ["data-departing"],
+  });
   if (drawer)
     state.observe(drawer, {
       attributes: true,

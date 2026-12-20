@@ -580,3 +580,17 @@
 .rail-links .text-link { color:#174d40; min-height:44px; }
 @keyframes rail-in { from {opacity:0;translate:0 9px} to {opacity:1;translate:0 0} }
 @media(max-width:700px){.rail-copy{grid-template-columns:1fr;gap:16px}.rail-tools{top:4px}.rail-guide button{font-size:12px}}
+
+/* Short crossings keep the scenery visible. Long crossings name the destination. */
+.route-wipe { position:fixed; inset:0; z-index:999; display:flex; pointer-events:none; overflow:hidden; }
+.route-wipe i { flex:1; margin-right:-1px; background:#d5ecd1; box-shadow:0 16px #97d477,0 32px #579e69; animation:cross-in .23s var(--lag) cubic-bezier(.5,0,.3,1) both; }
+.route-wipe strong { position:absolute; inset:0; margin:auto; width:90%; height:fit-content; text-align:center; color:#17483b; font:700 clamp(24px,4vw,54px)/1.13 system-ui,sans-serif; letter-spacing:-.045em; animation:cross-name .15s .21s ease-out both; }
+.route-wipe.leaving i { animation:cross-out .24s var(--lag) cubic-bezier(.5,0,.3,1) both; }
+.route-wipe.leaving strong { animation:cross-name .12s reverse both; }
+@keyframes cross-in { from{transform:translateY(calc(-100% - 36px))} to{transform:none} }
+@keyframes cross-out { from{transform:none} to{transform:translateY(102%)} }
+@keyframes cross-name { from{opacity:0;translate:0 8px} to{opacity:1;translate:none} }
+.portfolio .world-destinations a[data-departing], .portfolio .site-nav a[data-departing] { color:#135747; box-shadow:inset 0 -3px #237558; }
+.landscape[data-departing] .landmark-action span { background:#ffcf6b; transform:translateY(-4px); }
+.portfolio :is(h2,h3,h4)[tabindex="-1"]:focus { outline:none; }
+@media(prefers-reduced-motion:reduce){.route-wipe{display:none}}

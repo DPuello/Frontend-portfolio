@@ -158,7 +158,9 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
     camera.lookAt(0, 1.45, 0);
     camera.updateMatrixWorld();
     model.root.position.x = wind * 0.06;
-    const activated = el.parentElement?.dataset.active === "true";
+    const activated =
+      el.parentElement?.dataset.active === "true" ||
+      !!el.parentElement?.dataset.departing;
     model.animate(
       quiet.matches ? 0 : clock,
       wind,
@@ -172,7 +174,14 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
       canvas.style.cursor = hover ? "pointer" : "default";
     }
     model.parts.forEach(({ joint, destination, kind }, i) => {
-      const active = activated || (hover || focus) === destination;
+      const active =
+        activated ||
+        (nav
+          ?.querySelector("a[data-departing]")
+          ?.getAttribute("href")
+          ?.slice(1) ||
+          hover ||
+          focus) === destination;
       states[i] += ((active ? 1 : 0) - states[i]) * ease;
       if (kind === 0) joint.rotation.x = -0.1 - 0.35 * states[i];
       if (kind === 1 && !quiet.matches)
@@ -319,7 +328,7 @@ export function mountCoast(el: HTMLDivElement, region: Region) {
   const state = new MutationObserver(request);
   state.observe(el.parentElement!, {
     attributes: true,
-    attributeFilter: ["data-active", "data-travel"],
+    attributeFilter: ["data-active", "data-travel", "data-departing"],
   });
   const size = new ResizeObserver(resize);
   size.observe(el);

@@ -1,4 +1,5 @@
 "use client";
+import { openFrom } from "./navigation";
 
 import { useEffect, useRef, useState } from "react";
 import type { Region } from "./coastal-model";
@@ -40,22 +41,14 @@ export function WorldMap({
     drawer.addEventListener("toggle", sync);
     return () => drawer.removeEventListener("toggle", sync);
   }, [target]);
-  function activate() {
+  function activate(source: HTMLButtonElement) {
     if (!target) {
       setActive((value) => !value);
       return;
     }
     const drawer = document.getElementById(target) as HTMLDetailsElement | null;
     if (!drawer) return;
-    const opening = !drawer.open;
-    drawer.querySelector("summary")?.click();
-    if (opening)
-      drawer.scrollIntoView({
-        block: "start",
-        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "instant"
-          : "smooth",
-      });
+    openFrom(source, drawer);
   }
   const host = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -137,7 +130,7 @@ export function WorldMap({
         <button
           type="button"
           className="landmark-action"
-          onClick={activate}
+          onClick={(e) => activate(e.currentTarget)}
           aria-controls={target}
           aria-expanded={target ? active : undefined}
           aria-pressed={target ? undefined : active}

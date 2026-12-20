@@ -1,4 +1,5 @@
 "use client";
+import { installNavigation } from "./navigation";
 
 import { useEffect, type CSSProperties } from "react";
 
@@ -44,6 +45,7 @@ export function SectionVoxels({
 }
 
 export function ViewportMotion() {
+  useEffect(installNavigation, []);
   useEffect(() => {
     if (!window.IntersectionObserver) return;
     const targets = Array.from(

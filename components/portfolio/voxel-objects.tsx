@@ -1,4 +1,5 @@
 "use client";
+import { openFrom } from "./navigation";
 
 import { useEffect, useState } from "react";
 
@@ -37,21 +38,12 @@ export function VoxelObject({
     <button
       type="button"
       className={`voxel-object voxel-object--${kind}${active ? " is-active" : ""}`}
-      onClick={() => {
+      onClick={(e) => {
         const drawer = target
           ? (document.getElementById(target) as HTMLDetailsElement | null)
           : null;
         if (drawer) {
-          const wasOpen = drawer.open;
-          drawer.querySelector<HTMLElement>("summary")?.click();
-          if (!wasOpen && drawer.open)
-            drawer.scrollIntoView({
-              behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
-                .matches
-                ? "auto"
-                : "smooth",
-              block: "center",
-            });
+          openFrom(e.currentTarget, drawer);
         } else setActive(!active);
       }}
       aria-label={labels[kind]}

@@ -1,4 +1,5 @@
 "use client";
+import { openFrom } from "./navigation";
 import { useEffect, useRef } from "react";
 import type { Piece } from "./piece-renderer";
 
@@ -48,18 +49,7 @@ export function ProjectPiece({ kind, label }: { kind: Piece; label: string }) {
       aria-controls={"case-" + kind}
       onClick={(e) => {
         const drawer = document.getElementById("case-" + kind);
-        drawer?.querySelector("summary")?.click();
-        if (
-          drawer?.hasAttribute("open") &&
-          !drawer.hasAttribute("data-closing") &&
-          drawer.getBoundingClientRect().top > innerHeight * 0.72
-        )
-          drawer.scrollIntoView({
-            block: "center",
-            behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-              ? "instant"
-              : "smooth",
-          });
+        if (drawer) openFrom(e.currentTarget, drawer);
       }}
     >
       <WorldPiece kind={kind} />
