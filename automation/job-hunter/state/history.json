@@ -29,13 +29,16 @@
     "remoteok:1139116",
     "jobicy:163347",
     "greenhouse:anthropic:5205704008",
-    "greenhouse:anthropic:5466480008"
+    "greenhouse:anthropic:5466480008",
+    "himalayas:https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer",
+    "jobicy:170195",
+    "jobicy:163582"
   ],
-  "lastRunAt": "2026-12-20T17:32:39.052Z",
+  "lastRunAt": "2026-12-21T21:21:00.191Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "himalayas": {
       "ok": true,
@@ -47,7 +50,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "remoteok": {
       "ok": true,
