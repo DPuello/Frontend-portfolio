@@ -1,127 +1,131 @@
 {
-  "createdAt": "2026-12-21T21:21:00.189Z",
+  "createdAt": "2026-12-22T19:42:34.429Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "himalayas:https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer",
-        "source": "himalayas",
-        "title": "Senior Android Engineer",
-        "company": "Sporty Group",
-        "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+        "id": "remoteok:1139343",
+        "source": "remoteok",
+        "title": "Senior Manager, Software Engineering",
+        "company": "Freenome",
+        "location": "Worldwide",
         "salaryRaw": "",
-        "url": "https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer",
-        "applyUrl": "https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer?utm_source=api",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
         "applyEmail": null,
         "channel": "external",
         "tags": [
-          "Android-Engineer",
-          "Android-Developer",
-          "Mobile-Application-Developer",
-          "Mobile-Software-Engineer"
+          "programming"
         ],
-        "publishedAt": "2026-12-21T19:40:23.000Z",
-        "description": "About the role As an Android Engineer at Sporty you’ll be responsible for applying the latest and greatest technologies and frameworks to ensure a smooth user experience for a massive user base. Our Stack Languages: Java / Kotlin Architecture: MVVM Network: Retrofit, Okhttp, Protocol buffers Dependency Injection: Dagger 2 CI/CD: Jenkins Other: Android JetPack, Glide, Git, ExoPlayer What you'll be doing Collaborate with Product Managers, Designers and Backend Engineers to design and deliver high-quality products on Android Build end-to-end features of the app: networking, persistence, business logic, and UI Build efficient and reusable mobile components and architect reliable, performant, and scalable mobile solutions Identify areas of improvement and advocate for mobile best practices Analyze and optimize UI and infrastructure application code for quality, efficiency, and performance Mentoring less experienced team members What you'll bring 6+ years of application development experience in Android Proficiency with Java, Kotlin and the Android development ecosystem Enjoy working on mobile apps at all levels – from networking up to user interfaces and everything in between Understand and have experience making decisions about mobile application architecture, including data modeling, networking and data synchronization and concurrency Experience building maintainable and testable code bases, including API design and unit testing techniques Experience with multithreading programming and mobile memory management Good communication and collaboration skills to be able to work in a fast paced and distributed environment Previous history of working with a remote, distributed team would be beneficial What’s in it for you Sporty is a remote first company in pursuit of sustainability A competitive salary + individual performance based bonuses every quarter 28 days paid annual leave Our core working hours are 10am-3pm in your local time zone with flexibility outside of this Referral bonuses & flash bonuses Top of the line equipment Annual company retreats to provide great internal networking opportunities Interview Process Remote video screening with our Talent Acquisition Team Offline Take home assignment Remote video interview with Team Members (60 Mins) Final discussion with the hiring manager (60 mins) If you're interested, we encourage you to apply! Every application is reviewed by a member of our team (AI is not used in our recruitment process), and we aim to respond within 48 hours. Originally posted on Himalayas",
+        "publishedAt": "2026-12-21T00:00:10+00:00",
+        "description": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection. The role reports to the Vice President, Engineering. This role will be a remote role. What youâll do: Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives. Develop the team, building technical capabilities and coaching for high-performance proficiency. Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome. Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices. Elevate team performance, charting out personal growth plans for direct reports in alignment with Freenome and engineering needs. Work with Technical Project Managers and Product Managers to ensure the high-quality delivery and success of software systems. Help drive the vision and strategy of Freenome's technical roadmap with a focus on improving all of Engineeringâs culture and execution. Assure the availability, scalability, and performance of application software delivered by your team. Build out the team's feature and product roadmap in support of the Freenomeâs long-term milestones. Set the technical direction and review results from engineers. Aid in the translation of business needs into technical requirements and actions for engineering sprints. Must haves: BS, MS or Ph.D. in Computer Science, Engineering or a related field; or equivalent training, fellowship, or equivalent work experience. 8+ years of progressive experience in software development, with a track record of building and deploying scalable solutions in the cloud. 4+ years of experience building, leading, and developing high-performance engineering teams. Passion for getting in the trenches, leading by example, and influencing engineering excellence across the department. Experience leading Agile sprint planning. Demonstrated experience with project management, prioritization, and resource planning. A demonstrated ability to structure, grow, and optimize a team for execution, including attracting top tier talent and filling out gaps in the existing team quickly to accommodate growth. Exceptional executive communication skills, with a proven ability to distill complex data into clear, concise, and impactful insights to facilitate high-velocity, informed decision making. Experience with LIMS systems and collaboration with clinical labs. Nice to haves: Experience in risk management and resource planning, particularly in startup environments. Experience with Python, Kubernetes, Java, and cloud providers (GCP, Azure). Scrum Lead experience. Exposure to âbig dataâ, especially biological and clinical data. Experience in biotechnology, bioinformatics, machine learning or a similar field. Experience partnering with scientists and researchers to build infrastructure that supports experimentation. Benefits and additional information: T",
         "eligible": true,
-        "score": 59,
+        "score": 72,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "AI:architecture"
+          "expo",
+          "python",
+          "AI:expo"
         ]
       },
       "pick": {
-        "jobId": "himalayas:https://himalayas.app/companies/sporty-group/jobs/senior-android-engineer",
+        "jobId": "remoteok:1139343",
         "rank": 1,
         "language": "en",
-        "aiScore": 59,
+        "aiScore": 72,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:architecture).",
-          "Modalidad remota compatible (Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (expo, python, AI:expo).",
+          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Senior Android Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Sporty Group team,\n\nI'm excited to apply for the Senior Android Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Manager, Software Engineering Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Freenome team,\n\nI'm excited to apply for the Senior Manager, Software Engineering role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "jobicy:170195",
+        "id": "jobicy:150994",
         "source": "jobicy",
-        "title": "Senior Engineering Manager",
-        "company": "FirstPrinciples",
+        "title": "Software Engineer - Secure Container Images",
+        "company": "Canonical",
         "location": "Anywhere",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-        "applyUrl": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+        "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
+        "applyUrl": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-20T14:59:50+00:00",
-        "description": "About FirstPrinciples At FirstPrinciples, we're building Theo, the AI platform for R&D teams. By bringing together an organization's data, the world's research, and their choice of AI models and tools, we're creating a unified platform designed for verifiable scientific work. We're a small, ambitious team at an early stage of growth, tackling complex technical challenges and building something with the potential to meaningfully change how R&D teams work. We're looking for people who thrive in fast-paced environments, take ownership, adapt quickly, and aren't afraid to experiment. You'll have the opportunity to make a meaningful impact, work closely with talented people across disciplines, and help shape both our technology and the company as we grow. The Role: We are seeking a Senior Engineering Manager to lead a team of four to six engineers building core capabilities for Theo and our scientific research platform. You will develop exceptional engineers, set technical direction, and turn ambitious research ideas into reliable systems. You will operate in a matrixed organization, bringing together specialists from engineering, AI research, physics, simulation, infrastructure, and product into multidisciplinary squads. A central part of the role is creating a tight feedback loop between research and engineering. You will help researchers and engineers shape solutions together, evolve promising prototypes collaboratively, and preserve scientific insight as experimental systems become robust, scalable products. This is a hands-on leadership role for someone comfortable moving between people development, architecture, execution, and frontier research. What You’ll Do Manage, coach, and develop a team of four to six engineers. Form and lead multidisciplinary squads around clear scientific and product outcomes. Translate open-ended research goals into technical strategies, milestones, and well-designed systems. Partner closely with researchers and physicists from early exploration through implementation and production. Create effective paths for researchers to contribute prototypes, algorithms, evaluations, and domain-specific code alongside engineers. Help experimental systems mature without losing the ideas and assumptions that made them scientifically valuable. Guide architecture, interfaces, technical standards, and major implementation decisions. Establish clear ownership and decision-making across teams and reporting lines. Balance research velocity with reliability, maintainability, reproducibility, security, and cost. Build strong practices for testing, evaluation, observability, documentation, deployment, and operational ownership. Stay close enough to the work to review designs, diagnose difficult problems, and contribute directly when it has high leverage. Influence engineering strategy, hiring, organizational design, and technical culture beyond your immediate team. Who You Are: Significant software engineering experience building complex systems. Experience managing and developing high-performing engineers, with a demonstrated ability to raise the velocity and accountability of engineering teams in a sustainable fashion. A bias for action and iterative delivery, while maintaining high technical standards. Strong technical judgement across architecture, implementation, and production operations. Strong execution judgement of knowing when to explore, when to decide, when to simplify, and when to push a team toward completion. Experie",
+        "publishedAt": "2026-12-22T02:36:45+00:00",
+        "description": "With more than 10 billion pulls , Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images. We are advancing the state of the art with a new generation of Ubuntu-based container images we call \"rocks\": minimal images engineered for performance and usability and backed by long-term security commitments. As a member of the team, you will own the path from upstream source to published image, turning open source software into tested, signed, and continuously maintained artifacts that developers can deploy with confidence. This is fast-paced, multi-disciplinary software engineering. Because most of the software we package originates from third-party upstreams, you will work across a broad range of container technologies and hundreds of open source projects, often in several programming languages, integrating and maintaining them so they are easy to consume on Ubuntu. Automation is central to the role: you will build the pipelines that package, build, test, and publish images at scale. Your seniority in this role will reflect your software engineering experience and your ability to mentor and guide more junior colleagues. Location: This role is based in the EMEA region This role entails Build and maintain a growing portfolio of high-quality, hardened container images Design and operate automated CI/CD pipelines that build, test, scan, sign, publish, promote, and retire images across environments and architectures Write tooling and tests to assess security compliance and cloud-native compatibility Work closely with the community and partners to share container expertise and keep our portfolio current with new features, patches, and applications Collaborate with our product security, platform, infrastructure, and customer-facing teams Contribute technical input to the team's decision-making Set the standard for quality, defining image standards that span security, compatibility, performance, size, and developer experience Grow our knowledge base and write about the work we do Work in a collaborative, agile, and globally distributed environment Mentor colleagues and contribute to hiring Work from home with global travel of up to 15% for internal and external events What we are looking for in you Proficiency in Bash and Python Experience working with CI/CD systems (e.g. GitHub Actions, Jenkins) Experience building container images Command of at least one container management or orchestration tool (e.g. Docker, Podman, or Kubernetes) Hands-on experience with Linux systems, package management, build systems, release engineering, or artifact pipelines Clear communication and end-to-end ownership, spanning design, review, documentation, operation, and cross-team collaboration A commitment to sharing knowledge and helping those around you grow A genuine appetite for learning and for working outside your comfort zone A Bachelor's degree or equivalent in Computer Science, a STEM field, or a similar discipline An exceptional academic track record from both high school and university Business level written and spoken English. Sincere personal motivation aligned with our mission. International travel 2-4 times a year for company events up to two weeks long. 0-7 years relevant experience. In addition we expect that you will match our values, by being: Precise, taking care to deliver correctness and clarity. Reliable, delivering hi",
         "eligible": true,
-        "score": 59,
+        "score": 63,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
+          "python",
           "AI:architecture"
         ]
       },
       "pick": {
-        "jobId": "jobicy:170195",
+        "jobId": "jobicy:150994",
         "rank": 2,
         "language": "en",
-        "aiScore": 59,
+        "aiScore": 63,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:architecture).",
+          "Alineado con roles de crecimiento IA (python, AI:architecture).",
           "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Senior Engineering Manager Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi FirstPrinciples team,\n\nI'm excited to apply for the Senior Engineering Manager role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Engineer - Secure Container Images Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer - Secure Container Images role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "jobicy:163582",
+        "id": "jobicy:151013",
         "source": "jobicy",
-        "title": "Software Engineering Manager - Sustaining Engineering",
+        "title": "Distributed Systems Testing Software Engineer, Python / Go",
         "company": "Canonical",
-        "location": "LATAM,  Canada,  USA",
+        "location": "Anywhere",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering",
-        "applyUrl": "https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering",
+        "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+        "applyUrl": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
         "applyEmail": null,
         "channel": "external",
         "tags": [
-          "Software Engineering"
+          "QA & Testing"
         ],
-        "publishedAt": "2026-12-21T01:12:03+00:00",
-        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1100+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and growing. We are hiring a Engineering Manager for Sustaining Engineering passionate about open source software, Linux and cloud computing. Come build a rewarding, meaningful career working with the best and brightest people in technology at Canonical, the growing international software company behind Ubuntu. Sustaining Engineering is a business critical team that continuously improves various open source software by resolving software defects reported by customers. Software stack includes everything from the kernel all the way up to the user space applications and IaaS platforms. This position leads one of our regional teams and is one of several managers, who report directly to the global Director of Sustaining Engineering. Our customers build large-scale mission critical infrastructure and application solutions on Ubuntu and open source from Canonical. While not actively developing products, Sustaining Engineering, as part of Support Engineering, solves problems for the customer and for the benefit of the wider Open Source community. This team is well staffed with experts in every time zone and, while the work can be challenging sometimes, the team is resourced to ensure a good work-life balance and ongoing development of each team member. As an engineering manager in the Sustaining Engineering team, your primary responsibility is to the people you support: ensuring that they are growing as engineers, making valuable contributions, and generally having a great experience at Canonical. Technical leadership and a solid background in software development are a must, so that you are able to help your team members grow professionally. You will have the opportunity to influence the culture, facilitate technical delivery, and work with your team on strategy and execution. Location: This is a globally remote role, unless specified otherwise. The role entails Manage and lead a distributed team of engineers Hire, coach, mentor, provide feedback and career development guidance to your team Manage & measure key performance indicators (KPIs), and training Support timely delivery of bug fixes, patches, and other technical solutions to address business needs in a variety of technology fields, including but not limited to Ubuntu, OpenStack, Ceph, Kubernetes, Juju & MAAS Demonstrate the very best of Canonical in customer interactions Set and manage expectations with other engineering teams, senior management, and external stakeholders Advocate and advance modern software development practices Grow a healthy, collaborative engineering culture in line with the company value Collaborate with other teams in the organisation Work from home with global travel up to 10% for internal and external events What we are looking for in you Professional software delivery experience",
+        "publishedAt": "2026-12-22T02:36:07+00:00",
+        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a Software Engineer for Distributed Systems Testing with a passion for building and validating resilient distributed systems. You drive the success of those leveraging Canonical’s Ubuntu and Juju to build multi-cloud deployable applications. We see quality engineering as a first class engineering practice and are looking for people who can bring deep engineering insights and a data driven approach to testing, test automation, reporting and data analytics. The Distributed Systems testing team at Canonical is responsible for the high quality of Canonical’s Cloud solutions based on for example Juju, Terraform, OpenStack, or Kubernetes. Systems are tested and deployed under highly diverse conditions, from bare metal in customer data centers to public clouds such as AWS, GCE, Azure. As a software engineer you will have the opportunity to develop CI pipelines which power Canonical’s cloud integration testing and reporting. You will help test our products on new clouds and advance our AI/ML pipelines for automatic analysis of test results. A successful candidate is interested in tackling these problems, as well as imagining and leading new initiatives within the team and across Canonical. The role entails Creating automated testing approaches and infrastructure for validating reliability, performance, and resilience of cloud orchestration tools and applications Enabling engineering teams across Canonical to develop software with confidence by making distributed system testing tooling available across the company Enhancing continuous integration pipelines for deploying and testing Canonical’s cloud native products such as Kubeflow Deploying, managing, and debugging highly distributed systems on clouds and bare metal Monitoring and reporting on automated testing efforts Collaborating daily with a globally distributed team What we are looking for in you Solid background in modern test processes and strategies Experience with Python or Go development Strong object oriented development skills Working knowledge of continuous integration tools such as Jenkins, CircleCI, GitHub Actions Knowledge of networking technologies and fundamentals Solid understanding of the Linux system architecture Complex abstract thinking 2-4 weeks of international travel travel per year Nice-to-have skills Ability to develop and ship modern production grade web applications Ability to operate data platforms: key-value stores, relational or document databases, event buses Data collection and analytics skills for large multidimensional datasets Experience with AI/ML pipelines Experience with cloud technologies such as OpenStack, Kubernetes, Terraform and AWS What we offer colleagues We consider geographical location, experience, and performance in shaping compensat",
         "eligible": true,
-        "score": 53,
+        "score": 58,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
-        "matchedSignals": []
+        "matchedSignals": [
+          "python",
+          "aws",
+          "AI:architecture"
+        ]
       },
       "pick": {
-        "jobId": "jobicy:163582",
+        "jobId": "jobicy:151013",
         "rank": 3,
         "language": "en",
-        "aiScore": 53,
+        "aiScore": 58,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (Product/Frontend/Mobile).",
-          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (python, aws, AI:architecture).",
+          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Software Engineering Manager - Sustaining Engineering Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineering Manager - Sustaining Engineering role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Distributed Systems Testing Software Engineer, Python / Go Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Distributed Systems Testing Software Engineer, Python / Go role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
