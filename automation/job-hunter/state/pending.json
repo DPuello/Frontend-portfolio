@@ -1,131 +1,47 @@
 {
-  "createdAt": "2026-12-22T19:42:34.429Z",
+  "createdAt": "2026-12-23T19:23:41.537Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "remoteok:1139343",
-        "source": "remoteok",
-        "title": "Senior Manager, Software Engineering",
-        "company": "Freenome",
-        "location": "Worldwide",
+        "id": "greenhouse:anthropic:5114768008",
+        "source": "greenhouse:anthropic",
+        "boardToken": "anthropic",
+        "externalJobId": "5114768008",
+        "title": "Staff+ Software Engineer, Data Infrastructure",
+        "company": "Anthropic",
+        "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
         "salaryRaw": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5114768008",
+        "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5114768008",
         "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "programming"
-        ],
-        "publishedAt": "2026-12-21T00:00:10+00:00",
-        "description": "About this opportunity: As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection. The role reports to the Vice President, Engineering. This role will be a remote role. What youâll do: Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives. Develop the team, building technical capabilities and coaching for high-performance proficiency. Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome. Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices. Elevate team performance, charting out personal growth plans for direct reports in alignment with Freenome and engineering needs. Work with Technical Project Managers and Product Managers to ensure the high-quality delivery and success of software systems. Help drive the vision and strategy of Freenome's technical roadmap with a focus on improving all of Engineeringâs culture and execution. Assure the availability, scalability, and performance of application software delivered by your team. Build out the team's feature and product roadmap in support of the Freenomeâs long-term milestones. Set the technical direction and review results from engineers. Aid in the translation of business needs into technical requirements and actions for engineering sprints. Must haves: BS, MS or Ph.D. in Computer Science, Engineering or a related field; or equivalent training, fellowship, or equivalent work experience. 8+ years of progressive experience in software development, with a track record of building and deploying scalable solutions in the cloud. 4+ years of experience building, leading, and developing high-performance engineering teams. Passion for getting in the trenches, leading by example, and influencing engineering excellence across the department. Experience leading Agile sprint planning. Demonstrated experience with project management, prioritization, and resource planning. A demonstrated ability to structure, grow, and optimize a team for execution, including attracting top tier talent and filling out gaps in the existing team quickly to accommodate growth. Exceptional executive communication skills, with a proven ability to distill complex data into clear, concise, and impactful insights to facilitate high-velocity, informed decision making. Experience with LIMS systems and collaboration with clinical labs. Nice to haves: Experience in risk management and resource planning, particularly in startup environments. Experience with Python, Kubernetes, Java, and cloud providers (GCP, Azure). Scrum Lead experience. Exposure to âbig dataâ, especially biological and clinical data. Experience in biotechnology, bioinformatics, machine learning or a similar field. Experience partnering with scientists and researchers to build infrastructure that supports experimentation. Benefits and additional information: T",
+        "channel": "greenhouse_api",
+        "tags": [],
+        "publishedAt": "2026-12-10T15:06:58-05:00",
+        "description": "<div class=&quot;content-intro&quot;><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2 class=&quot;heading&quot;><strong>About the role</strong></h2> <p>Data Infrastructure designs, operates, and scales secure, privacy-respecting systems that power data-driven decisions across Anthropic. Our mission is to provide data processing, storage, and access that are trusted, fast, and easy to use.</p> <p>We&#39;re looking for infrastructure engineers who thrive working at the intersection of data systems, security, and scalability. You&#39;ll tackle diverse challenges ranging from building financial reporting pipelines to architecting access control systems to ensuring cloud storage reliability. This role offers the opportunity to work directly with data scientists, analysts, and business stakeholders while diving deep into cloud infrastructure primitives.</p> <h2 class=&quot;heading&quot;><strong>Responsibilities:</strong></h2> <p>Within Data Infra, you may be matched to critical business areas including:&nbsp;</p> <ul> <li> <p><strong>Data Governance &amp; Access Control: </strong>Design and implement robust access control systems ensuring only authorized users can access sensitive data. Build infrastructure for permission management, audit logging, and compliance requirements. Work on IAM policies, ACLs, and security controls that scale across thousands of users and systems.</p> </li> <li> <p><strong>Financial Data Infrastructure:</strong> Build and maintain data pipelines and warehouses powering business-critical reporting. Ensure data integrity, accuracy, and availability for complex financial systems, including third party revenue ingestion pipelines; manage the external relationships as needed to drive upstream dependencies. Own the reliability of systems processing revenue, usage, and business metrics.</p> </li> <li> <p><strong>Cloud Storage &amp; Reliability: </strong>Architect disaster recovery, backup, and replication systems for petabyte-scale data. Ensure high availability and durability of data stored in cloud object storage (GCS, S3). Build systems that protect against data loss and enable rapid recovery.</p> </li> <li> <p><strong>Data Platform &amp; Tooling: </strong>Scale data processing infrastructure using technologies like BigQuery, BigTable, Airflow, dbt, and Spark. Optimize query performance, manage costs, and enable self-service analytics across the organization.</p> </li> </ul> <h2 class=&quot;heading&quot;><strong>You might be a good fit if you:</strong></h2> <ul> <li>Have 10+ years (not including internships or co-ops) of experience in a Software Engineer role, building data infrastructure, storage systems, or related distributed systems</li> <li>Have 3+ years (not including internships or co-ops) of experience leading large scale, complex projects or teams as an engineer or tech lead</li> <li>Can set technical direction for a team, not just execute within it</li> <li>Have deep experience with at least one of:</li> <li>Strong proficiency in programming languages like Python, Go, Java, or similar</li> <li>Experience with infrastructure-as-code (Terraform, Pulumi) and cloud platforms (GCP, AWS)</l",
         "eligible": true,
-        "score": 72,
+        "score": 50,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "expo",
           "python",
-          "AI:expo"
+          "aws"
         ]
       },
       "pick": {
-        "jobId": "remoteok:1139343",
+        "jobId": "greenhouse:anthropic:5114768008",
         "rank": 1,
         "language": "en",
-        "aiScore": 72,
+        "aiScore": 50,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (expo, python, AI:expo).",
-          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+          "Alineado con roles de crecimiento IA (python, aws).",
+          "Modalidad remota compatible (Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY) y stack principal React/TypeScript/Mobile.",
+          "Postulación directa vía API pública de Greenhouse."
         ],
-        "subject": "Senior Manager, Software Engineering Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Freenome team,\n\nI'm excited to apply for the Senior Manager, Software Engineering role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:150994",
-        "source": "jobicy",
-        "title": "Software Engineer - Secure Container Images",
-        "company": "Canonical",
-        "location": "Anywhere",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-        "applyUrl": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-22T02:36:45+00:00",
-        "description": "With more than 10 billion pulls , Canonical's container images are trusted by developers worldwide to build and run software securely and at scale. That trust rests on our commitment to hardened, production-ready images. We are advancing the state of the art with a new generation of Ubuntu-based container images we call \"rocks\": minimal images engineered for performance and usability and backed by long-term security commitments. As a member of the team, you will own the path from upstream source to published image, turning open source software into tested, signed, and continuously maintained artifacts that developers can deploy with confidence. This is fast-paced, multi-disciplinary software engineering. Because most of the software we package originates from third-party upstreams, you will work across a broad range of container technologies and hundreds of open source projects, often in several programming languages, integrating and maintaining them so they are easy to consume on Ubuntu. Automation is central to the role: you will build the pipelines that package, build, test, and publish images at scale. Your seniority in this role will reflect your software engineering experience and your ability to mentor and guide more junior colleagues. Location: This role is based in the EMEA region This role entails Build and maintain a growing portfolio of high-quality, hardened container images Design and operate automated CI/CD pipelines that build, test, scan, sign, publish, promote, and retire images across environments and architectures Write tooling and tests to assess security compliance and cloud-native compatibility Work closely with the community and partners to share container expertise and keep our portfolio current with new features, patches, and applications Collaborate with our product security, platform, infrastructure, and customer-facing teams Contribute technical input to the team's decision-making Set the standard for quality, defining image standards that span security, compatibility, performance, size, and developer experience Grow our knowledge base and write about the work we do Work in a collaborative, agile, and globally distributed environment Mentor colleagues and contribute to hiring Work from home with global travel of up to 15% for internal and external events What we are looking for in you Proficiency in Bash and Python Experience working with CI/CD systems (e.g. GitHub Actions, Jenkins) Experience building container images Command of at least one container management or orchestration tool (e.g. Docker, Podman, or Kubernetes) Hands-on experience with Linux systems, package management, build systems, release engineering, or artifact pipelines Clear communication and end-to-end ownership, spanning design, review, documentation, operation, and cross-team collaboration A commitment to sharing knowledge and helping those around you grow A genuine appetite for learning and for working outside your comfort zone A Bachelor's degree or equivalent in Computer Science, a STEM field, or a similar discipline An exceptional academic track record from both high school and university Business level written and spoken English. Sincere personal motivation aligned with our mission. International travel 2-4 times a year for company events up to two weeks long. 0-7 years relevant experience. In addition we expect that you will match our values, by being: Precise, taking care to deliver correctness and clarity. Reliable, delivering hi",
-        "eligible": true,
-        "score": 63,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "python",
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:150994",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 63,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (python, AI:architecture).",
-          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Software Engineer - Secure Container Images Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer - Secure Container Images role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:151013",
-        "source": "jobicy",
-        "title": "Distributed Systems Testing Software Engineer, Python / Go",
-        "company": "Canonical",
-        "location": "Anywhere",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-        "applyUrl": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "QA & Testing"
-        ],
-        "publishedAt": "2026-12-22T02:36:07+00:00",
-        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring a Software Engineer for Distributed Systems Testing with a passion for building and validating resilient distributed systems. You drive the success of those leveraging Canonical’s Ubuntu and Juju to build multi-cloud deployable applications. We see quality engineering as a first class engineering practice and are looking for people who can bring deep engineering insights and a data driven approach to testing, test automation, reporting and data analytics. The Distributed Systems testing team at Canonical is responsible for the high quality of Canonical’s Cloud solutions based on for example Juju, Terraform, OpenStack, or Kubernetes. Systems are tested and deployed under highly diverse conditions, from bare metal in customer data centers to public clouds such as AWS, GCE, Azure. As a software engineer you will have the opportunity to develop CI pipelines which power Canonical’s cloud integration testing and reporting. You will help test our products on new clouds and advance our AI/ML pipelines for automatic analysis of test results. A successful candidate is interested in tackling these problems, as well as imagining and leading new initiatives within the team and across Canonical. The role entails Creating automated testing approaches and infrastructure for validating reliability, performance, and resilience of cloud orchestration tools and applications Enabling engineering teams across Canonical to develop software with confidence by making distributed system testing tooling available across the company Enhancing continuous integration pipelines for deploying and testing Canonical’s cloud native products such as Kubeflow Deploying, managing, and debugging highly distributed systems on clouds and bare metal Monitoring and reporting on automated testing efforts Collaborating daily with a globally distributed team What we are looking for in you Solid background in modern test processes and strategies Experience with Python or Go development Strong object oriented development skills Working knowledge of continuous integration tools such as Jenkins, CircleCI, GitHub Actions Knowledge of networking technologies and fundamentals Solid understanding of the Linux system architecture Complex abstract thinking 2-4 weeks of international travel travel per year Nice-to-have skills Ability to develop and ship modern production grade web applications Ability to operate data platforms: key-value stores, relational or document databases, event buses Data collection and analytics skills for large multidimensional datasets Experience with AI/ML pipelines Experience with cloud technologies such as OpenStack, Kubernetes, Terraform and AWS What we offer colleagues We consider geographical location, experience, and performance in shaping compensat",
-        "eligible": true,
-        "score": 58,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "python",
-          "aws",
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:151013",
-        "rank": 3,
-        "language": "en",
-        "aiScore": 58,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (python, aws, AI:architecture).",
-          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Distributed Systems Testing Software Engineer, Python / Go Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Distributed Systems Testing Software Engineer, Python / Go role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Staff+ Software Engineer, Data Infrastructure Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Anthropic team,\n\nI'm excited to apply for the Staff+ Software Engineer, Data Infrastructure role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
