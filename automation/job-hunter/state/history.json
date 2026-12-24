@@ -36,9 +36,10 @@
     "remoteok:1139343",
     "jobicy:150994",
     "jobicy:151013",
-    "greenhouse:anthropic:5114768008"
+    "greenhouse:anthropic:5114768008",
+    "jobicy:171176"
   ],
-  "lastRunAt": "2026-12-23T19:23:41.538Z",
+  "lastRunAt": "2026-12-24T19:18:30.702Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
@@ -54,7 +55,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 14
+      "count": 7
     },
     "remoteok": {
       "ok": true,
