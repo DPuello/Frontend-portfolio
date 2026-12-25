@@ -37,9 +37,12 @@
     "jobicy:150994",
     "jobicy:151013",
     "greenhouse:anthropic:5114768008",
-    "jobicy:171176"
+    "jobicy:171176",
+    "jobicy:171240",
+    "arbeitnow:remote-senior-product-engineer-germany-133291",
+    "jobicy:171452"
   ],
-  "lastRunAt": "2026-12-24T19:18:30.702Z",
+  "lastRunAt": "2026-12-25T19:06:40.707Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
@@ -55,7 +58,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 7
+      "count": 16
     },
     "remoteok": {
       "ok": true,

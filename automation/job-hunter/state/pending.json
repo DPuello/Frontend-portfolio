@@ -1,51 +1,132 @@
 {
-  "createdAt": "2026-12-24T19:18:30.701Z",
+  "createdAt": "2026-12-25T19:06:40.705Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "jobicy:171176",
+        "id": "jobicy:171240",
         "source": "jobicy",
-        "title": "Senior Software Enginner (Full-stack Node + React)",
-        "company": "Airtm",
-        "location": "LATAM",
+        "title": "Senior Software Engineer",
+        "company": "Tremendous",
+        "location": "LATAM,  Canada,  USA",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2",
-        "applyUrl": "https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2",
+        "url": "https://jobicy.com/jobs/171240-senior-software-engineer-43",
+        "applyUrl": "https://jobicy.com/jobs/171240-senior-software-engineer-43",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-24T13:11:17+00:00",
-        "description": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar economy is difficult. Cross-border payments are slow, expensive, and often lose value to inflation. This limits the potential of millions of talented individuals. Airtm’s solution is a swift and comprehensive financial platform that facilitates low-value cross-border payments and local cash-outs. As pioneers in stablecoin-payment infrastructure, Airtm has built the most advanced cross-border payment system available on the market. As a company married to the world of online work, Airtm will go beyond payments to build the necessary infrastructure the online-work economy needs to thrive. We are fostering an entirely new economy, giving individuals, communities, and countries the tools to take control of their financial destinies. About the Role We’re looking for a Senior Software Engineer to design, build, and evolve the full stack systems that power Airtm’s financial products. You’ll work within one of our autonomous product pods, taking ownership of projects end-to-end, from technical design through production, and mentoring the engineers around you. Our stack is TypeScript/Node.js microservices deployed on Kubernetes, paired with React front ends. You’ll work across the entire stack, backend and frontend, as needed to deliver on your pod’s goals, collaborating with engineers in other pods when initiatives cross boundaries. AI-assisted development is core to how we build software: you’ll be expected to use AI coding tools fluently to move faster without sacrificing quality. Key Responsibilities Technical Design : Lead the design of medium-to-large features across the stack, document decisions, and anticipate edge cases and long-term maintainability Full Stack Development : Build and maintain TypeScript/Node.js microservices, event handlers, and cronjobs, as well as the React UIs that consume them, powering our core financial flows AI-Assisted Development : Use AI coding assistants and agentic tools as part of your daily workflow, from scaffolding and refactoring to test generation and code review, while maintaining a high bar for correctness and judgment about when and how much to rely on them Project Ownership : Break down complex problems into actionable work across multiple services and UIs; drive delivery from design through deployment Code Quality : Write well-tested, maintainable code; conduct thorough code reviews (including AI-generated code) and hold a high bar for the team Mentorship : Mentor junior and mid-level engineers, including on effective and responsible use of AI tooling; share knowledge and elevate the team’s technical practices Cross-Pod Collaboration : Coordinate with engineers in other pods when work crosses service boundaries; contribute code to shared services following established ownership guidelines On-Call : Participate in on-call rotation for services the pod owns; lead incident response and post-incident reviews Technical Debt : Proactively identify and address technical debt; balance short-term delivery with long-term health of the systems Required Qualifications 5+ years of professional software engineering experience, with demonstrated full stack range (backend services and frontend UIs) Profi",
+        "publishedAt": "2026-12-24T17:12:54+00:00",
+        "description": "Tremendous is the global platform built for businesses to send payouts - gift cards and money - to anyone, anywhere, instantly. We're trusted by 20,000+ organizations, from startups to giants like Google, GitHub, and Notion, to reach millions of recipients worldwide. We're profitable and growing without outside investors. We're fully remote, with a high-documentation, low-meeting culture that leaves more time for the work that matters - and for your life outside it. Our employee NPS sits in the 80s. About the role What we work on: Customers can send thousands of payouts in a few clicks, but making that simple takes complex engineering. We move billions of dollars through our platform, manage a catalog of 2,500+ redemption options, and deliver to recipients in 200+ countries. Our work spans the whole experience: helping businesses get started, giving large organizations the tools to manage their payouts, expanding what customers and recipients can do with Tremendous, and building the platform that supports it all. How we build: Engineers drive projects end to end, from helping shape what gets built to measuring whether it worked. We work async, so writing is how work gets done here. Projects start with a tech brief, and we document decisions so teammates can catch up without another meeting. We use AI throughout to write and review code, explore unfamiliar parts of the codebase, and pressure-test ideas. What we value: We’re deliberate about which tech debt we tackle and when, prioritizing work that unblocks development and strengthens our infrastructure. When incidents happen, we respond, conduct a blameless post-mortem, and address the underlying causes - whether they’re in our systems, processes, or application security. We work through problems openly, seek input from people who know the problem best, and change our minds when someone has a better answer. What you’ll do Architect, build, and test substantial features across the stack. Choose technical approaches that balance delivery speed, reliability, and maintainability. Work with PMs and designers to scope projects, estimate effort, surface complexity and tradeoffs early, and keep everyone in the loop as things change. Make the team around you faster and better through documentation, tooling, code review, and mentorship. Own what you ship in production: monitor releases and debug what breaks. What you’ll bring Experience building complex web applications with demonstrated ownership across the stack. You write correct, maintainable, secure code and choose solutions that fit the problem. Deep expertise with a modern web framework, ideally Ruby on Rails or React. Our stack also includes TypeScript, PostgreSQL, and Google Cloud. Independence. You thrive with autonomy. You break big, ambiguous problems into shippable pieces, unblock yourself, and adapt to whatever a project needs. Product sense. You care about why you’re building something, not just how. You ask questions that clarify the user’s problem and use that understanding to make sensible tradeoffs. Strong written communication. You write concise, constructive technical briefs, code reviews, and project updates. Curiosity. You enjoy digging into unfamiliar domains and figuring out problems without an obvious playbook. You seek feedback and use what you learn to become a better engineer. Effective use of AI. You use AI heavily to accelerate your work while remaining accountable for every line you ship. You review, test, and refi",
         "eligible": true,
-        "score": 95,
+        "score": 78,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
           "typescript",
           "react",
-          "node.js",
-          "AI:agent",
-          "AI:agentic",
           "AI:typescript"
         ]
       },
       "pick": {
-        "jobId": "jobicy:171176",
+        "jobId": "jobicy:171240",
         "rank": 1,
         "language": "en",
-        "aiScore": 95,
+        "aiScore": 78,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, react, node.js, AI:agent).",
-          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (typescript, react, AI:typescript).",
+          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Senior Software Enginner (Full-stack Node + React) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Airtm team,\n\nI'm excited to apply for the Senior Software Enginner (Full-stack Node + React) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Software Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Tremendous team,\n\nI'm excited to apply for the Senior Software Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "arbeitnow:remote-senior-product-engineer-germany-133291",
+        "source": "arbeitnow",
+        "title": "Senior Product Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "salaryRaw": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+        "applyUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Product",
+          "Remote"
+        ],
+        "publishedAt": "2026-12-24T21:31:41.000Z",
+        "description": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative company that thrives on creativity, collaboration, and continuous learning. If you're passionate about technology, sustainability, and creating meaningful impact, we’d love to hear from you. Join us and be a part of shaping the future of manufacturing and product innovation. Who we're looking for: As part of our growing team, you will play a key role in shaping the future of sustainable product development. We’re looking for innovative, driven Product Engineers who are passionate about technology and sustainability to join us in building tools that enable companies to make smarter, more responsible decisions. In this role, you’ll have the opportunity to collaborate with talented professionals, contribute to cutting-edge projects, and help drive the digital transformation of industries worldwide. If you're ready to make an impact and contribute to meaningful change, we want to hear from you! This role is a fixed, permanent position. All successful applicants will receive a permanent employment contract regardless of location. The role: Set product direction: Define and drive the direction for product initiatives, translating business objectives, customer needs and industry developments into clear strategies and actionable roadmaps. Lead implementation: Take ownership of complex product initiatives from concept through delivery, leading design, implementation and execution while ensuring high standards of quality, scalability and maintainability. Engage directly with customers: Work closely with customers to understand their needs, challenges and workflows, gather feedback, communicate solutions and translate insights into product improvements. Manage industry stakeholders and initiatives: Represent the Mattermaps team in industry-wide initiatives, collaborating with external stakeholders, partners and industry participants to align on requirements, coordinate delivery and drive shared outcomes. Provide advanced technical support (L3/L4): Act as an escalation point for complex product issues, leading root-cause analysis, troubleshooting and resolution of critical incidents. Drive permanent fixes and improvements to prevent recurrence. Bridge product, engineering and business: Collaborate across product, design, commercial and operational teams to ensure technical decisions align with business priorities and deliver meaningful customer and industry value. Contribute to technical decision-making: Understand and follow technical directions set by acting as a sparring partner in architecture discussions. Deliver solutions end to end: Ship bug fixes and new features alike, with the help of coding agents. Strong communication and stakeholder management: Excellent verbal and written communication skills, with the ability to engage effectively with customers, business stakeholders, industry partners and technical teams. Software development experience: Strong han",
+        "eligible": true,
+        "score": 63,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:product engineer",
+          "AI:agent",
+          "AI:architecture"
+        ]
+      },
+      "pick": {
+        "jobId": "arbeitnow:remote-senior-product-engineer-germany-133291",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 63,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:product engineer, AI:agent, AI:architecture).",
+          "Modalidad remota compatible (Remote job) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Senior Product Engineer (m/f/x) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Makersite GmbH team,\n\nI'm excited to apply for the Senior Product Engineer (m/f/x) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "jobicy:171452",
+        "source": "jobicy",
+        "title": "Engineering Manager- Ceph & Distributed Storage",
+        "company": "Canonical",
+        "location": "EMEA,  LATAM,  Canada,  USA",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+        "applyUrl": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Software Engineering"
+        ],
+        "publishedAt": "2026-12-25T08:20:31+00:00",
+        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring an Engineering Manager for Ceph & Distributed Storage. The world creates more than 2.5 quintillion bytes of data every day! We want to help teams to store data in open source storage on commodity hardware - safely, cheaply and simply. Our goal is to make Ceph easy to install, manage and use - from large enterprise data center installations to half-rack edge sites. We believe that distributed storage shouldn’t be hard - and to keep up with the increasing data storage demands, it needs to be easier than ever before. We have a range of tools to bring to bear on the problem, and we're excited to make distributed Ceph easy enough that everyone does it. As an engineering manager at Canonical you must be technically strong, but your responsibility is to run an effective team and develop the colleagues you manage. You are expected to help them grow as engineers, do important work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and community. Technical leadership experience and a background in software engineering are necessary prerequisites for this role. You will be expected to lead, challenge, and develop strong engineers, positively influence the culture, facilitate technical delivery, and work with your team on strategy and execution. You will be responsible for sound software architecture and best practices in software quality, testing and documentation. What you’ll do You will lead a team building a Ceph focused software defined storage solution You will build and manage a globally distributed team of engineers You’ll develop your team through coaching, mentoring and feedback You will demonstrate sound engineering principles by directly contributing toward your team’s goals Set reasonable schedules based on considered estimates, with feedback loops for improvement Set and manage expectations with other engineering teams and external stakeholders Advance modern, agile software development practices Maintain a culture of quality and engineering excellence Grow a healthy, collaborative engineering culture in line with the company values Be an active part of the leadership team and collaborate with other leaders in the organisation Work from home with global travel up to 20% for internal and external events Who you are You have a software engineering background, preferably with Python and C++ experience You have experience operating scale out storage clusters on Linux in production environments, preferably with Ceph You love embracing new technologies and pushing the boundaries of what is possibleYou love developing and growing people and have a track record of doing it You have an interest in building products that improve how people operate software and infrastructure everywher",
+        "eligible": true,
+        "score": 53,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "python",
+          "AI:architecture"
+        ]
+      },
+      "pick": {
+        "jobId": "jobicy:171452",
+        "rank": 3,
+        "language": "en",
+        "aiScore": 53,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (python, AI:architecture).",
+          "Modalidad remota compatible (EMEA,  LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Engineering Manager- Ceph & Distributed Storage Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Engineering Manager- Ceph & Distributed Storage role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
