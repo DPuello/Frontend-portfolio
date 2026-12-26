@@ -40,13 +40,16 @@
     "jobicy:171176",
     "jobicy:171240",
     "arbeitnow:remote-senior-product-engineer-germany-133291",
-    "jobicy:171452"
+    "jobicy:171452",
+    "arbeitnow:remote-senior-staff-product-engineer-full-stack-koln-26050",
+    "jobicy:171832",
+    "jobicy:171865"
   ],
-  "lastRunAt": "2026-12-25T19:06:40.707Z",
+  "lastRunAt": "2026-12-26T17:53:10.397Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "himalayas": {
       "ok": true,
@@ -58,7 +61,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 16
+      "count": 14
     },
     "remoteok": {
       "ok": true,
