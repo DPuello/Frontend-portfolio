@@ -43,9 +43,12 @@
     "jobicy:171452",
     "arbeitnow:remote-senior-staff-product-engineer-full-stack-koln-26050",
     "jobicy:171832",
-    "jobicy:171865"
+    "jobicy:171865",
+    "remoteok:1139530",
+    "jobicy:171864",
+    "jobicy:171863"
   ],
-  "lastRunAt": "2026-12-26T17:53:10.397Z",
+  "lastRunAt": "2026-12-27T18:17:41.213Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
@@ -61,7 +64,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 14
+      "count": 10
     },
     "remoteok": {
       "ok": true,

@@ -1,133 +1,151 @@
 {
-  "createdAt": "2026-12-26T17:53:10.395Z",
+  "createdAt": "2026-12-27T18:17:41.212Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "arbeitnow:remote-senior-staff-product-engineer-full-stack-koln-26050",
-        "source": "arbeitnow",
-        "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-        "company": "epilot GmbH",
-        "location": "Remote job",
+        "id": "remoteok:1139530",
+        "source": "remoteok",
+        "title": "Full Stack Software Engineer",
+        "company": "SkyCell AG",
+        "location": "Worldwide",
         "salaryRaw": "",
-        "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-        "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-        "applyEmail": null,
-        "channel": "external",
+        "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+        "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+        "applyEmail": "talent@skycell.ch",
+        "channel": "email",
         "tags": [
-          "Tech",
-          "Remote"
+          "full stack",
+          "dev",
+          "design",
+          "react",
+          "front end",
+          "infosec",
+          "docker",
+          "technical",
+          "customer support",
+          "testing",
+          "marketing",
+          "quality assurance",
+          "finance",
+          "java",
+          "postgres",
+          "typescript",
+          "api",
+          "ops",
+          "sys admin",
+          "medical",
+          "engineer",
+          "backend",
+          "digital nomad"
         ],
-        "publishedAt": "2026-12-26T06:51:58.000Z",
-        "description": "Are you ready to be a technology leader in the SaaS space? Join epilot! We are looking for product minded engineers not only coders. We're seeking builders who bridge technical expertise with product strategy. If you're passionate about impactful software, apply now! (Learn more about our understanding of being a product engineer here ) epilot is building a SaaS product to sell complex products online, focusing on solving ecommerce in the rapidly transforming energy market. Our mission: Make selling complex energy products as easy as selling a pair of shoes online. As Software Engineer at epilot you will be a driving force in shaping this mission. What makes working as a Software Engineer at epilot so special? Our unique engineering culture is defined by a few core engineering principles. We \"epilots\" are a team of experts from the fields of software development, energy management, product management and sales. In order to bring our solution even faster to the top in the energy world, we are looking for you as a Senior Product Engineer (Full Stack). What awaits you As a Product Engineer at epilot, you’ll go beyond just coding. You’ll play an integral role in building our cutting-edge platform using technologies like TypeScript , React , Svelte , and serverless AWS microservices . Here’s what you’ll do: Immerse yourself in our tech stack : Microfrontends, serverless AWS, and best-in-class developer tooling and automation. Learn more here: docs.epilot.io Be part of a cross-functional dream team : Collaborate with full-stack, backend, and frontend developers, designers, and product managers to deliver impactful features. Work end-to-end : From ideation to delivery, you’ll team up with product management and design to bring features to life and make product decisions. Take ownership : Got an idea? Draft an RFC (Request for Comment), drive the initiative, and own it from start to finish. Foster growth : Mentor colleagues, share knowledge, and continuously learn new technologies. Innovate with agility : Participate in diverse, exciting development projects, leveraging pair programming and agile methodologies. What you bring We’re looking for a Product-Minded Engineer who resonates with our values and has the following skills and mindset: Product Thinking : You care about delivering value to customers and users, not just writing code. Technical Expertise : Hands-on experience with React or other JavaScript frameworks. Knowledge of RESTful APIs or GraphQL . Familiarity with microservices architecture and public/private cloud platforms (AWS, GCP, Azure). Basic understanding of application and cloud security principles, and how to build secure, reliable software. Ownership Mentality : You take initiative, drive features to completion, and thrive on responsibility. Entrepreneurial Spirit : You think like a business owner, understanding how your work impacts our goals. Problem-Solver : You see challenges as opportunities for growth. Collaborative Mindset : You’re a true team player who motivates and inspires those around you. Agile Know-How : You’re familiar with methodologies like Scrum, Kanban, or XP and understand how to apply them effectively. What we offer you At epilot, we believe in rewarding performance, fostering growth, and creating an environment where you’ll thrive: Impactful Work : Be part of a product-driven company that’s reshaping the energy sector. Startup Mentality : Enjoy a dynamic atmosphere with flat hierarchies and open commun",
+        "publishedAt": "2026-12-26T00:00:04+00:00",
+        "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? ð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. ð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. ð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. ð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell. ð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work. You will: Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning Build UI that matches designs, with attention to UX, accessibility and internationalisation Write secure, clean and maintainable code, and review colleagues' code quickly and constructively Develop and maintain automated tests (unit, integration, Gherkin, Playwright) Keep technical documentation for new and existing systems up to date Build and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context Make sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11 Monitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them What You'll Bring: Professional experience building and running software in production, on both backend and frontend S",
         "eligible": true,
-        "score": 87,
+        "score": 80,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
           "typescript",
           "react",
-          "aws",
-          "AI:product engineer",
-          "AI:architecture",
+          "AI:llm",
           "AI:typescript"
         ]
       },
       "pick": {
-        "jobId": "arbeitnow:remote-senior-staff-product-engineer-full-stack-koln-26050",
+        "jobId": "remoteok:1139530",
         "rank": 1,
         "language": "en",
-        "aiScore": 87,
+        "aiScore": 80,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, react, aws, AI:product engineer).",
-          "Modalidad remota compatible (Remote job) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+          "Alineado con roles de crecimiento IA (typescript, react, AI:llm, AI:typescript).",
+          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
+          "Aplicación directa por email (talent@skycell.ch) con envío automático de CV."
         ],
-        "subject": "Senior/Staff Product Engineer (Full Stack) (m/f/d) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi epilot GmbH team,\n\nI'm excited to apply for the Senior/Staff Product Engineer (Full Stack) (m/f/d) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Full Stack Software Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi SkyCell AG team,\n\nI'm excited to apply for the Full Stack Software Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "jobicy:171832",
+        "id": "jobicy:171864",
         "source": "jobicy",
-        "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-        "company": "Canonical",
-        "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-        "applyUrl": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-26T12:36:04+00:00",
-        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical’s Partner Engineering Team is looking for open-source enthusiasts to work across the full Linux stack to ensure new silicon technologies, such as new hardware accelerators, AI stacks, confidential computing, networking, virtualization, and containerization stacks, are optimized for new silicons. Partner Engineering works closely with worldwide silicon companies to optimize Ubuntu for their new silicon, from x86, ARM, RISC-V, PowerPC and s390x architectures. Location: This is a Globally remote role The role entails Collaborating proactively within a distributed team Fostering a software ecosystem with seamless user experience for all Ubuntu users Evaluating contributions of other engineers to maintain high-quality software standards. Playing a role in shaping the future of Ubuntu via both - new ideas in your areas of interest and advising on work being done elsewhere Collaborating with other teams in the Ubuntu and Debian communities, with upstream projects, and commercially supported customers Debugging issues on open source code and team maintained code. Helping our our customers to integrate their apps, SDKs, build OS images, optimize applications with Ubuntu Core, Desktop and Server Working with a team to maintain Ubuntu, silicon features, and silicon-optimized packages across platforms and technologies such as: Servers, HPC and AI systems, IoT devices, PCs, SmartNICs and automotive systems AI stacks Graphics, audio and multimedia stacks Virtualisation and Containers Hardware enablement stacks New architectures, architecture variants and optimized toolchains Package management and dependencies Platform security (secure boot, FDE, Ubuntu Core, Confidential Computing) Work from home with global travel 2 to 4 weeks for internal events What we are looking for in you Exceptional academic track record from both high school and university Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path You love technology and working with brilliant people You are curious, flexible, articulate, and accountable You value soft skills and are passionate, enterprising, thoughtful, and self-motivated You value building partnerships with a diverse set of internal and external groups Strong fundamentals in C, C++ and Python Experience or interest in learning Linux distribution packaging Experience or Interest in open source maintenance or contribution and licenses Fundamental understanding of package management and dependency resolution Additional skills that you might also bring Experience with one or more of the following: Graphics, audio, or multimedia stacks Virtualization and containers (Docker, OCI, Kubernetes) Hardware enablement for platforms and devices, including SmartNICs, NVMe storage, GPUs, ",
-        "eligible": true,
-        "score": 63,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "python",
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:171832",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 63,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (python, AI:architecture).",
-          "Modalidad remota compatible (APAC,  EMEA,  LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:171865",
-        "source": "jobicy",
-        "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
+        "title": "Software Engineer - Ubuntu Server Certification",
         "company": "Canonical",
         "location": "LATAM,  Canada,  USA",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
-        "applyUrl": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+        "url": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+        "applyUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "QA & Testing"
+        ],
+        "publishedAt": "2026-12-26T14:46:51+00:00",
+        "description": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their hardware. We work at the interface of hardware and software, so the ideal candidate is a Python developer with a problem solving mindset, familiar with hardware. Server Certification team represents Canonical to our datacenter hardware partners. We work together with silicon companies, OEMs, ODMs and teams within Canonical to ensure a smooth, secure out of the box Ubuntu experience, with success in this role leading to a great Ubuntu experience being offered on more and more devices. We focus on the interaction between server hardware and Ubuntu Linux, so the ideal candidate has software development experience and a good understanding of configuring and troubleshooting server hardware running Linux. This is an excellent opportunity for someone who wants to have a meaningful impact on the adoption of Linux on enterprise server hardware across multiple industries. Canonical offers a fun, fast-paced team environment and a career full of learning and development opportunities. This team is centered in North and South American time zones. What you’ll do Contribute to Canonical’s open source testing tools such as Checkbox and Testflinger . Troubleshoot issues related to hardware compatibility, functionality, and performance. Technically support Canonical’s hardware partners in their hardware certification efforts. Educate the partner about Canonical’s tools, processes, and product roadmaps. Support Canonical’s internal teams on customer deployments of Canonical’s suite of Datacenter and Cloud products that utilize the partner’s hardware. Work from home with global travel 2 to 4 times per year for internal and external events. Who you are You have a good knowledge of Python and shell scripting. You have knowledge of server-class hardware. You know your way around Ubuntu, virtualization, and cloud computing concepts. You are confident in a customer-facing role. Desired skills and experience Experience with test automation tools for validating hardware compatibility. Knowledge of CI/CD concepts. Comfortable with some virtualization or container technologies such as QEMU, KVM, LXC / LXD, Docker. We are proud to foster a workplace free from discrimination. We truly believe that diversity of experience, perspectives, and background will lead to a better environment for our employees and a better platform for our users and customers. This is something we value deeply and we encourage everyone to come be a part of the world of Ubuntu. #LI-REMOTE",
+        "eligible": true,
+        "score": 47,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "python"
+        ]
+      },
+      "pick": {
+        "jobId": "jobicy:171864",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 47,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (python).",
+          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Software Engineer - Ubuntu Server Certification Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer - Ubuntu Server Certification role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "jobicy:171863",
+        "source": "jobicy",
+        "title": "Software Engineer (Python/Linux/Packaging)",
+        "company": "Canonical",
+        "location": "LATAM,  Canada,  USA",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
+        "applyUrl": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-26T14:47:06+00:00",
-        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and growing. We are hiring a System Software Engineer for GCC/LLVM compiler, tooling, and ecosystem We are building a team to focus on the modern C and C++ programming language and their ecosystem on Ubuntu. They will deliver the best possible GCC and LLVM runtimes, developer experience and supporting tooling in Ubuntu. They will ensure that the cutting edge of modern programming languages innovation is available to Ubuntu users, to lay the foundation for future inventions and open source communities. This is an exciting opportunity for a software engineer with a strong passion for compilers, runtimes and tool chains. You will have excellent competencies in modern C/C++, Linux distributions, software architectures and open source software. Come build a rewarding, meaningful career working with the best and brightest people in open source technology at Canonical, a growing international software company and make Ubuntu the best operating system to develop and run C/C++ applications in the cloud, in datacenters, in containers, directly on the operating system, and anywhere Ubuntu can run. The Ubuntu Foundations Team delivers the core Ubuntu system, the base for the entire Ubuntu family of products and services. Ubuntu strives to deliver the latest-best free software components, in an easy to use and highly reliable form. We build on the technical excellence of keystone open source software like GNU and Debian and bring additional focus and shape to the solutions we offer the industry. Part of the Ubuntu Foundations team, you will work on one of the most critical toolchains involved in the making of Ubuntu and the pillars of the modern software ecosystem. You will leverage your competencies and experience in C, C++ to make Ubuntu the best platform to develop, distribute and consume software built with GCC and LLVM. You will be passionate about the future of C, C++, of Ubuntu, mindful of the dynamics of the open-source ecosystem, and equally aware of the needs of large but innovative organizations. You will drive the best in class integration in Ubuntu from desktop to cloud in a secure, reliable, performing, efficient and future-proof fashion. You will be discussing design with other team members , mentor less senior engineers, and participate in code reviews and design reviews. You will also be working with other teams to ensure architecture decisions improve the overall performance and experience of Ubuntu. Your role as part of the Ubuntu Foundations team will have an impact on every aspect of Ubuntu from Desktop, Server, Ubuntu Core and also cloud images. Location: This role will be based remotely in the AMERICAS region The role entails Based on the first round of interviews, we identify specific teams where you might be an excellent fit and conduct second",
+        "publishedAt": "2026-12-26T14:46:34+00:00",
+        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring talented Software Engineers with strong Python, Packaging and Linux skills and who want to have a positive impact on the day-to-day workflow of thousands of snap, rock and charm publishers. To be successful on this team you'll need to be interested in packaging formats, build systems and automation that can simplify the lives of developers and engineers trying to ship software to the widest possible audience. We design and maintain specialist Python tools to support the developer build and publication process. The team takes responsibility for tooling that builds snaps , charms and more recently, rocks . Snapcraft allows developers to deliver app updates to millions of Linux systems automatically, eliminating the long tail of supported releases and complex install instructions. Snapcraft enables thousands of applications from over a thousand developers, including well-recognised names like Spotify, Slack, and Microsoft. Likewise, Charmcraft enables collaboration between charmed operator developers, and publication on Charmhub , home of the Charmed Operator Collection. Charmed Operators enable developers to package software like databases, event queues, caches, observability tools, identity tools and more, right alongside the operations code that enables teams to integrate and operate that software at scale from Day 0 to Day 1,000, and beyond. And Rockcraft provides the means for container developers to build production-grade Ubuntu-based container images, regardless of their experience as a software developer. These container images are called Rocks and can be found in various popular container registries, like Docker Hub, offering an opinionated and consistent design that focus on security while providing an homogeneous user experience across all rocks. What we are looking for in you You have expertise in Python. You have a strong understanding of the makeup of a modern GNU/Linux distribution. You have a good understanding of build systems and toolchains, including for cross-compilation. Experience working with container technology, such as Docker, Kubernetes and LXD. Use your familiarity with languages, toolchains, frameworks, integrations, and CI systems to extend the snap build ecosystem Work with external open source and commercial projects to understand how we can better serve community needs. What we offer you Your base pay will depend on various factors including your geographical location, level of experience, knowledge and skills. In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation. Our compensation philosophy is to ensure equity right across our global workforce. In addition to a competiti",
         "eligible": true,
-        "score": 49,
+        "score": 47,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "AI:architecture"
+          "python"
         ]
       },
       "pick": {
-        "jobId": "jobicy:171865",
+        "jobId": "jobicy:171863",
         "rank": 3,
         "language": "en",
-        "aiScore": 49,
+        "aiScore": 47,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (AI:architecture).",
+          "Alineado con roles de crecimiento IA (python).",
           "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Engineer (Python/Linux/Packaging) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer (Python/Linux/Packaging) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]
