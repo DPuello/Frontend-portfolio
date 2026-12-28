@@ -1,151 +1,127 @@
 {
-  "createdAt": "2026-12-27T18:17:41.212Z",
+  "createdAt": "2026-12-28T23:04:55.073Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "remoteok:1139530",
-        "source": "remoteok",
-        "title": "Full Stack Software Engineer",
-        "company": "SkyCell AG",
-        "location": "Worldwide",
+        "id": "arbeitnow:remote-senior-software-engineer-database-query-performance-smithdb-261772",
+        "source": "arbeitnow",
+        "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+        "company": "LangChain",
+        "location": "Remote",
         "salaryRaw": "",
-        "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-        "applyEmail": "talent@skycell.ch",
-        "channel": "email",
-        "tags": [
-          "full stack",
-          "dev",
-          "design",
-          "react",
-          "front end",
-          "infosec",
-          "docker",
-          "technical",
-          "customer support",
-          "testing",
-          "marketing",
-          "quality assurance",
-          "finance",
-          "java",
-          "postgres",
-          "typescript",
-          "api",
-          "ops",
-          "sys admin",
-          "medical",
-          "engineer",
-          "backend",
-          "digital nomad"
-        ],
-        "publishedAt": "2026-12-26T00:00:04+00:00",
-        "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. ð Location: We are open to candidates based anywhere within Poland, Spain and Romania, with remote full working available within these countries . Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? ð± Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. ð Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. ð Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. ð¡ Growth Opportunities: We believe in investing in our people â continuous learning and development are key pillars of SkyCell. ð Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a âGreat Place to workâ award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll work closely with Product Managers, QA and designers, owning features across our Java/Quarkus backend and TypeScript/React frontend. Our customers are pharmaceutical companies, so our software is built to GxP standards: security, testing and documentation are part of everyday work. You will: Own features end to end, from refinement to production: backend (Java, Quarkus), frontend (TypeScript, React) and the API contract between them Design and evolve REST APIs and event-driven integrations (Kafka), with clear contracts, validation, error codes and backward compatibility Clarify requirements with Product Owners and QA, spotting gaps and edge cases early and proposing solutions with clear reasoning Build UI that matches designs, with attention to UX, accessibility and internationalisation Write secure, clean and maintainable code, and review colleagues' code quickly and constructively Develop and maintain automated tests (unit, integration, Gherkin, Playwright) Keep technical documentation for new and existing systems up to date Build and maintain AI-powered features (LLM integration, model versioning, evaluation) in a GxP-regulated context Make sure our software meets regulatory standards such as FDA 21 CFR Part 11 and EU GMP Annex 11 Monitor, troubleshoot and improve performance and reliability in production, along with the services, tools and processes around them What You'll Bring: Professional experience building and running software in production, on both backend and frontend S",
-        "eligible": true,
-        "score": 80,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "typescript",
-          "react",
-          "AI:llm",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "remoteok:1139530",
-        "rank": 1,
-        "language": "en",
-        "aiScore": 80,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, react, AI:llm, AI:typescript).",
-          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
-          "Aplicación directa por email (talent@skycell.ch) con envío automático de CV."
-        ],
-        "subject": "Full Stack Software Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi SkyCell AG team,\n\nI'm excited to apply for the Full Stack Software Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:171864",
-        "source": "jobicy",
-        "title": "Software Engineer - Ubuntu Server Certification",
-        "company": "Canonical",
-        "location": "LATAM,  Canada,  USA",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
-        "applyUrl": "https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+        "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
         "applyEmail": null,
         "channel": "external",
         "tags": [
-          "QA & Testing"
+          "Engineering"
         ],
-        "publishedAt": "2026-12-26T14:46:51+00:00",
-        "description": "Canonical is hiring a software engineer to join the Server Certification team. The Certification team develops Python based testing tools used to test Ubuntu Server on the latest enterprise hardware ensuring Ubuntu users have the best experience with their hardware. We work at the interface of hardware and software, so the ideal candidate is a Python developer with a problem solving mindset, familiar with hardware. Server Certification team represents Canonical to our datacenter hardware partners. We work together with silicon companies, OEMs, ODMs and teams within Canonical to ensure a smooth, secure out of the box Ubuntu experience, with success in this role leading to a great Ubuntu experience being offered on more and more devices. We focus on the interaction between server hardware and Ubuntu Linux, so the ideal candidate has software development experience and a good understanding of configuring and troubleshooting server hardware running Linux. This is an excellent opportunity for someone who wants to have a meaningful impact on the adoption of Linux on enterprise server hardware across multiple industries. Canonical offers a fun, fast-paced team environment and a career full of learning and development opportunities. This team is centered in North and South American time zones. What you’ll do Contribute to Canonical’s open source testing tools such as Checkbox and Testflinger . Troubleshoot issues related to hardware compatibility, functionality, and performance. Technically support Canonical’s hardware partners in their hardware certification efforts. Educate the partner about Canonical’s tools, processes, and product roadmaps. Support Canonical’s internal teams on customer deployments of Canonical’s suite of Datacenter and Cloud products that utilize the partner’s hardware. Work from home with global travel 2 to 4 times per year for internal and external events. Who you are You have a good knowledge of Python and shell scripting. You have knowledge of server-class hardware. You know your way around Ubuntu, virtualization, and cloud computing concepts. You are confident in a customer-facing role. Desired skills and experience Experience with test automation tools for validating hardware compatibility. Knowledge of CI/CD concepts. Comfortable with some virtualization or container technologies such as QEMU, KVM, LXC / LXD, Docker. We are proud to foster a workplace free from discrimination. We truly believe that diversity of experience, perspectives, and background will lead to a better environment for our employees and a better platform for our users and customers. This is something we value deeply and we encourage everyone to come be a part of the world of Ubuntu. #LI-REMOTE",
+        "publishedAt": "2026-12-28T21:40:14.000Z",
+        "description": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give developers and enterprises the infrastructure to run, improve, and govern agents at scale. We've raised $460M to date, with our most recent funding round valuing the company at $3B, backed by leading investors including Sequoia, Benchmark, IVP, and CapitalG. As we continue to expand our platform and tackle some of the hardest challenges in agent engineering, every team member has the opportunity to make a meaningful impact and help shape both our technology and the future of the industry. More than 7,000 organizations rely on LangSmith, from fast-growing startups to Fortune 500 enterprises, including NVIDIA, Bridgewater, LinkedIn, Workday, and Rippling. We're just getting started on making high-performing agents easier to build and manage at scale. About the Role SmithDB is LangChain's database team. Only a handful of companies build their own database, and we're one of them. We build the storage and query layer behind LangSmith, purpose-built for AI observability and evaluation and designed to handle rapidly growing volumes of large, nested, long-running traces that agents produce. We're a small, fast-moving team of systems engineers tackling hard problems: storage layout, query execution, compaction and scaling toward trillions of agent traces. We build in Rust using Apache DataFusion and Vortex, run on Kubernetes and integrate tightly with S3, GCS and Azure Blob. We're hiring a Software Engineer to own query performance in SmithDB, from loading runs and traces to needle-in-a-haystack searches across very large datasets. The problems are measurable, much of the ground is uncharted, and you'll see the frontier of how teams use agents. Location: Europe, in or near Central European Time What You'll Do: Own real-time query performance for runs and traces at massive scale Optimize complex queries, including needle-in-a-haystack lookups and full-text search Own latency and availability targets for our query APIs Profile and benchmark the query path, from execution to indexing and storage layout, and translate findings into measurable performance improvements Design and build new query features and integrate them into LangSmith Identify and resolve the root causes of query bugs Join the on-call rotation once you have ramped up Work closely with teammates across time zones, with clear written handoffs What You'll Bring: A track record of improving query performance in a database or query engine, with a substantial project you can walk us through Experience building or running a data storage system or database at scale Strong systems programming skills in Rust & Python or Go Strong skills in performance profiling and debugging: memory, CPU, I/O and concurrency Strong database and distributed systems fundamentals: query execution, indexing and storage On-call experience for a large distributed system, including hands-on incident response and root cause analysis Startup DNA — high agency, a strong sense of ownership, a bias toward action, and a relentless focus on execution Insatiable curiosity and a passion for tackling complex, ambiguous problems that have yet to be defined Nice to have: Experience with Apache DataFusion, Vortex or other query engines and columnar formats Experience buil",
         "eligible": true,
-        "score": 47,
+        "score": 55,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "python"
+          "python",
+          "AI:agent"
         ]
       },
       "pick": {
-        "jobId": "jobicy:171864",
-        "rank": 2,
+        "jobId": "arbeitnow:remote-senior-software-engineer-database-query-performance-smithdb-261772",
+        "rank": 1,
         "language": "en",
-        "aiScore": 47,
+        "aiScore": 55,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (python).",
-          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (python, AI:agent).",
+          "Modalidad remota compatible (Remote) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Software Engineer - Ubuntu Server Certification Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer - Ubuntu Server Certification role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Senior Software Engineer,  Database Query Performance (SmithDB) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi LangChain team,\n\nI'm excited to apply for the Senior Software Engineer,  Database Query Performance (SmithDB) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     },
     {
       "job": {
-        "id": "jobicy:171863",
-        "source": "jobicy",
-        "title": "Software Engineer (Python/Linux/Packaging)",
-        "company": "Canonical",
-        "location": "LATAM,  Canada,  USA",
+        "id": "arbeitnow:remote-mobile-engineer-elevenmusic-258275",
+        "source": "arbeitnow",
+        "title": "Mobile Engineer - ElevenMusic",
+        "company": "ElevenLabs",
+        "location": "Remote",
         "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
-        "applyUrl": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
+        "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275",
+        "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-mobile-engineer-elevenmusic-258275",
+        "applyEmail": null,
+        "channel": "external",
+        "tags": [
+          "Engineering & Product"
+        ],
+        "publishedAt": "2026-12-28T18:40:14.000Z",
+        "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend. Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose. Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend. About the role ElevenMusic is a consumer music app where music is the core product: a place to listen, create, remix and share. The team is small, agent-first and sits apart from the main org, with very fast CI, so ideas often ship the same or next day. Today, one engineer runs the whole iOS app alone. We’re looking for a Mobile Engineer to own ElevenMusic across iOS and Android, and to make mobile a driver of the product rather than a downstream port of web features. You’ll build for musicians and creatives, think in systems as well as screens, and work with high autonomy and a high bar for taste. Requirements Shipped a well-designed, production mobile app that real users love, and can show us what you owned. Strong systems thinking across mobile and backend. We’re framework-agnostic (Swift UI or Kotlin Jetpack Compose), but expect you to work across iOS and Android. Exceptional product ta",
+        "eligible": true,
+        "score": 51,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": [
+          "AI:agent"
+        ]
+      },
+      "pick": {
+        "jobId": "arbeitnow:remote-mobile-engineer-elevenmusic-258275",
+        "rank": 2,
+        "language": "en",
+        "aiScore": 51,
+        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
+        "whyItFits": [
+          "Alineado con roles de crecimiento IA (AI:agent).",
+          "Modalidad remota compatible (Remote) y stack principal React/TypeScript/Mobile.",
+          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
+        ],
+        "subject": "Mobile Engineer - ElevenMusic Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi ElevenLabs team,\n\nI'm excited to apply for the Mobile Engineer - ElevenMusic role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+      }
+    },
+    {
+      "job": {
+        "id": "jobicy:172371",
+        "source": "jobicy",
+        "title": "Engineering Manager - Ubuntu Core",
+        "company": "Canonical",
+        "location": "EMEA,  LATAM,  Canada,  USA",
+        "salaryRaw": "",
+        "url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
+        "applyUrl": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
         "applyEmail": null,
         "channel": "external",
         "tags": [
           "Software Engineering"
         ],
-        "publishedAt": "2026-12-26T14:46:34+00:00",
-        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring talented Software Engineers with strong Python, Packaging and Linux skills and who want to have a positive impact on the day-to-day workflow of thousands of snap, rock and charm publishers. To be successful on this team you'll need to be interested in packaging formats, build systems and automation that can simplify the lives of developers and engineers trying to ship software to the widest possible audience. We design and maintain specialist Python tools to support the developer build and publication process. The team takes responsibility for tooling that builds snaps , charms and more recently, rocks . Snapcraft allows developers to deliver app updates to millions of Linux systems automatically, eliminating the long tail of supported releases and complex install instructions. Snapcraft enables thousands of applications from over a thousand developers, including well-recognised names like Spotify, Slack, and Microsoft. Likewise, Charmcraft enables collaboration between charmed operator developers, and publication on Charmhub , home of the Charmed Operator Collection. Charmed Operators enable developers to package software like databases, event queues, caches, observability tools, identity tools and more, right alongside the operations code that enables teams to integrate and operate that software at scale from Day 0 to Day 1,000, and beyond. And Rockcraft provides the means for container developers to build production-grade Ubuntu-based container images, regardless of their experience as a software developer. These container images are called Rocks and can be found in various popular container registries, like Docker Hub, offering an opinionated and consistent design that focus on security while providing an homogeneous user experience across all rocks. What we are looking for in you You have expertise in Python. You have a strong understanding of the makeup of a modern GNU/Linux distribution. You have a good understanding of build systems and toolchains, including for cross-compilation. Experience working with container technology, such as Docker, Kubernetes and LXD. Use your familiarity with languages, toolchains, frameworks, integrations, and CI systems to extend the snap build ecosystem Work with external open source and commercial projects to understand how we can better serve community needs. What we offer you Your base pay will depend on various factors including your geographical location, level of experience, knowledge and skills. In addition to the benefits above, certain roles are also eligible for additional benefits and rewards including annual bonuses and sales incentives based on revenue or utilisation. Our compensation philosophy is to ensure equity right across our global workforce. In addition to a competiti",
+        "publishedAt": "2026-12-28T03:57:43+00:00",
+        "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. We are hiring technical engineering manager to redefine the embedded Linux experience with the smallest, most secure, and most reliable operating system in the IoT market. This is an opportunity for a technical leader passionate about open source software, Linux, containers, security, and the developer experience, to shape the future of Linux from the smallest systems up to desktops. This challenging role demands a high degree of technical skill as well as high caliber for inspiring and driving people. Our mission is to allow everyone to build robust solutions in various fields including but not limited to IoT, automotive, and aviation using the next generation secure embedded Linux operating system in a simple solution. We define a reliable and secure set of device recovery mechanisms that enable device manufacturers to simplify and standardize the field operations for fleets of heterogeneous appliances. As an engineering manager, you’ll lead a team of strong software developers to design and implement Ubuntu Core system software on various CPU architectures, such as ARM, RISC-V, and X86. You will meet stakeholders, prioritize requests, plan the roadmap and ensure the team can deliver their goals. You will have the opportunity to influence the culture, facilitate technical delivery, and work with your team on strategy and execution. The role entails Building and leading a distributed team of engineers through hiring, coaching, mentoring, feedback and career development Demonstrating sound engineering principles by directly contributing toward your team’s goals Coaching and mentoring team members with hands-on career development Effectively setting and managing expectations with other engineering teams, senior management, and external stakeholders Advocating and advancing modern, agile software development practices and helping develop and evangelize great engineering and organizational practices Contributing to a healthy, collaborative engineering culture in line with the company values Actively participating in the leadership team and collaborating with other leaders in the organisation What we are looking for in you Demonstrated competencies in embedded software development Strong skills in Golang, C++ and Shell A solid understanding of Linux and a modern GNU/Linux distribution, Debian or Ubuntu preferred Love for developing and growing people and have a track record of doing it Demonstrated ability of planning and executing to deliver high quality software in a timely manner Solid experience working in an agile development environment Exceptional academic track record from both high school and university Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path Professional written and spok",
         "eligible": true,
-        "score": 47,
+        "score": 49,
         "monthlyUsd": null,
         "monthlyCopEstimate": null,
         "matchedSignals": [
-          "python"
+          "AI:architecture"
         ]
       },
       "pick": {
-        "jobId": "jobicy:171863",
+        "jobId": "jobicy:172371",
         "rank": 3,
         "language": "en",
-        "aiScore": 47,
+        "aiScore": 49,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (python).",
-          "Modalidad remota compatible (LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (AI:architecture).",
+          "Modalidad remota compatible (EMEA,  LATAM,  Canada,  USA) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Software Engineer (Python/Linux/Packaging) Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Software Engineer (Python/Linux/Packaging) role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Engineering Manager - Ubuntu Core Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi Canonical team,\n\nI'm excited to apply for the Engineering Manager - Ubuntu Core role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]

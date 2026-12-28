@@ -46,13 +46,16 @@
     "jobicy:171865",
     "remoteok:1139530",
     "jobicy:171864",
-    "jobicy:171863"
+    "jobicy:171863",
+    "arbeitnow:remote-senior-software-engineer-database-query-performance-smithdb-261772",
+    "arbeitnow:remote-mobile-engineer-elevenmusic-258275",
+    "jobicy:172371"
   ],
-  "lastRunAt": "2026-12-27T18:17:41.213Z",
+  "lastRunAt": "2026-12-28T23:04:55.075Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "himalayas": {
       "ok": true,
@@ -64,7 +67,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 10
+      "count": 21
     },
     "remoteok": {
       "ok": true,
