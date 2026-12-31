@@ -1,161 +1,45 @@
 {
-  "createdAt": "2026-12-30T19:57:56.175Z",
+  "createdAt": "2026-12-31T20:17:47.828Z",
   "mode": "deterministic",
   "currentIndex": 0,
   "items": [
     {
       "job": {
-        "id": "remoteok:1139578",
-        "source": "remoteok",
-        "title": "Founding Software Engineer",
-        "company": "Neuroscale AI",
-        "location": "Worldwide",
-        "salaryRaw": "USD 150000-200000 / year",
-        "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
-        "applyUrl": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+        "id": "arbeitnow:remote-software-test-engineer-bern-281286",
+        "source": "arbeitnow",
+        "title": "Software Test Engineer",
+        "company": "SwissPeak Partners GmbH",
+        "location": "Remote job",
+        "salaryRaw": "",
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
+        "applyUrl": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
         "applyEmail": null,
         "channel": "external",
         "tags": [
-          "dev",
-          "design",
-          "saas",
-          "react",
-          "redis",
-          "hr",
-          "sys admin",
-          "infosec",
-          "exec",
-          "technical",
-          "recruiter",
-          "customer support",
-          "marketing",
-          "web dev",
-          "javascript",
-          "typescript",
-          "api",
-          "engineer",
-          "digital nomad"
+          "Software Engineering",
+          "Remote"
         ],
-        "publishedAt": "2026-12-29T16:01:06+00:00",
-        "description": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it. We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract. We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today. The Role You'll work on things that sit at the center of Arbi. AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire. Recruiting OS. You'll build the tools that make Arbi the place where recruiters do their best work: a recruiter CRM, AI-assisted workflows, and deep integrations that take the friction out of every step from first touch to signed offer. The whole stack is TypeScript. Who You Are You have design taste, and you know what elegant SaaS looks like. You're an ex-founder or ex-founding engineer who's done 0 â 1. You pick things up very quickly. You ship with AI every day. You intend to make a sh*t ton of money. How We Build We built Arbi AI-first, all the way down, and we don't ration the tools. Unlimited tokens. Every engineer gets top models with no budget to watch: Claude, GPT, Gemini, whatever does the job best. If running ten agents at once ships it faster, run ten. Agents write the first draft. Most code here starts with coding agents in Cursor and Claude Code, working in parallel on separate branches and worktrees. Your job is the part agents can't do yet: framing the problem, choosing the architecture and holding the bar. Self-verifying loops. We build harnesses that let agents check their own work. They typecheck, run the tests, drive the app in a real browser, read the logs and fix what they broke before a human looks. A change isn't done when it's written; it's done when it's proven. The codebase is written for agents too. Strict types, one typed contract from database to UI, tests beside every feature, and rules, skills and docs in the repo, so an agent can pick up any task with the context it needs. Agents review pull requests, triage CI failures, keep dependencies current and watch production, so people can spend their time on hard problems. We build our own tooling. When a workflow is slow, we write the hook, the MCP server or the harness that removes it, and share it with the team. The result is a small team that ships like a much larger one. We want someone who finds that exciting and wants to push it further. What You'll Build & Own Build the matching engine: agentic systems that read a role and a company, reason about who fits and why, and surface the strongest candidates from hundreds of millions of profiles Build search and retrieval on OpenSearch at real scale: indexing pipelines, hybrid keyword and semantic search, filters, ranking and relevance tuni",
+        "publishedAt": "2026-12-31T18:31:33.000Z",
+        "description": "Wir rekrutieren einen Software Test Engineer (m/w/d) für ein neu formiertes Team rund um ein Dynamics 365 Projekt. Das Testing wird von Grund auf neu aufgebaut, du bist also massgeblich an der Definition des Vorgehens beteiligt. Du testest im Sprint mit und verantwortest gleichzeitig die Teststrategie, das Testkonzept und die Testplanung. Du koordinierst die UAT mit dem Fachbereich und bringst Qualitätsstandards in ein Team, das seine Testing-Reife gerade aufbaut. Der Fokus liegt überwiegend auf manuellem Testing, mit der Möglichkeit, später in die Automatisierung hineinzuwachsen. Must-have Anforderungen Mehrjährige Erfahrung im Software-Testing in agilen Umgebungen, sicher im Testfalldesign und in der Erstellung von Testkonzepten Erfahrung mit Azure DevOps (Boards, Test Plans) oder Jira Xray Erfahrung im Testing konfigurierter Business-Plattformen, idealerweise Dynamics 365 (CE/CRM) oder Power Platform Sehr gutes Deutsch und fliessendes Englisch Nice-to-have Anforderungen ISTQB Zertifizierung Kenntnisse in Power Platform oder Azure Das erwartet dich Flexibler Homeoffice-Anteil, du entscheidest frei, ob du von zu Hause oder im Büro arbeitest Flache Hierarchien Grosszügige Weiterbildungsförderung Halbtax, Gesundheitsangebote, gemeinsame Anlässe Interessiert an weiteren Informationen? Melde dich gerne unter Find more English Speaking Jobs in Switzerland on Arbeitnow",
         "eligible": true,
-        "score": 100,
-        "monthlyUsd": 16667,
-        "monthlyCopEstimate": 70000000,
-        "matchedSignals": [
-          "typescript",
-          "react",
-          "aws",
-          "AI:agent",
-          "AI:agentic",
-          "AI:mcp",
-          "AI:claude",
-          "AI:architecture"
-        ]
+        "score": 35,
+        "monthlyUsd": null,
+        "monthlyCopEstimate": null,
+        "matchedSignals": []
       },
       "pick": {
-        "jobId": "remoteok:1139578",
+        "jobId": "arbeitnow:remote-software-test-engineer-bern-281286",
         "rank": 1,
         "language": "en",
-        "aiScore": 100,
-        "salarySummary": "~70.0M COP/mes (~$16667 USD/mes)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (typescript, react, aws, AI:agent).",
-          "Modalidad remota compatible (Worldwide) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Founding Software Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Neuroscale AI team,\n\nI'm excited to apply for the Founding Software Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:173461",
-        "source": "jobicy",
-        "title": "Software Engineer II, Risk Engineering",
-        "company": "Flex",
-        "location": "Anywhere",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-        "applyUrl": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-30T11:17:10+00:00",
-        "description": "Flex is a growth-stage, NYC headquartered FinTech company that is building the payment layer for life's financial obligations, giving households one place to see, split, and pay their bills around how they live and get paid. By offering greater choice over how and when payments are made and allowing eligible on time payments to help build a positive credit history, Flex puts households back in control of their cash flow. That work brings together people with different perspectives who challenge the status quo and take ownership of solving difficult problems. For you, that means doing the best work of your career next to people who make you better, and together bringing ideas to life that make a real impact for the people we serve. About the role Flex is looking for a Senior Software Engineer to join our Risk Engineering team. This role involves spearheading the implementation of platforms and APIs crucial for supporting business features within the risk management domain. The Risk Engineering team is dedicated to mitigating credit risk, fraud risk, and risk for launching new products. Our mission is to enhance Flex app accessibility for customers while safeguarding against improper use and unauthorized access by identifying and preventing misuse across all core product areas. The following are some projects/systems in the Risk Platform you will have opportunities to work with: Core decision platform, which is an end-to-end solution for the enterprise decision management lifecycle, including business rule management, analytics, process management, and ML/AI. Event data stream ingestion, which supports near real-time fraud rules setup. Advanced a/b testing and experimentation capabilities for our customers so they can leverage greedy algorithms and fight fraud. What you’ll do Build decision platform / machine learning solutions to respond to/mitigate business risks in Flex. Design and develop 24/7 high-scale APIs and distributed systems. The tech stack will be on AWS. Java would be the language for the existing codebase. Java Spring Boot will be the framework. Work closely with product, design, and engineering peers to launch new features across our web and mobile platforms. Qualifications Minimum Qualifications Must-have : Experience working in a risk engineering team, specializing in rules engine architecture or risk/credit/fraud systems. 4+ years of professional software development experience. 3+ years of hands-on experience with Java. 1+ years of experience with React.js or React Native. 1+ years of experience with TypeScript. Having experience building high-quality mobile and web UIs to specifications is a must to have . Proficient in Java frameworks and tools used at Flex, including Spring (core/web/boot), Gradle, JUnit, and JVM (memory/performance tuning, GC). Experience with Service-Oriented Architecture, REST APIs, Message Queues, and scalable architectures. Experience with architectures and tools in React Native and React ecosystems (Hooks, Components, Context, Redux). Experience with AWS (EKS, Aurora RDS, Elasticache, DynamoDB) and containerization tools. Preferred Qualifications Proficient in CI/CD systems (preferably GitHub Actions), git, and automation. Skilled in observability and monitoring tools, such as Datadog, to ensure high availability. Experienced with big data platforms and tooling, including Snowflake. Proficient in Infrastructure as Code, using tools like CDK and Terraform. Skilled at elevating team standards th",
-        "eligible": true,
-        "score": 99,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "react native",
-          "typescript",
-          "react",
-          "aws",
-          "AI:architecture",
-          "AI:react native",
-          "AI:typescript"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:173461",
-        "rank": 2,
-        "language": "en",
-        "aiScore": 99,
+        "aiScore": 35,
         "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
         "whyItFits": [
-          "Alineado con roles de crecimiento IA (react native, typescript, react, aws).",
-          "Modalidad remota compatible (Anywhere) y stack principal React/TypeScript/Mobile.",
+          "Alineado con roles de crecimiento IA (Product/Frontend/Mobile).",
+          "Modalidad remota compatible (Remote job) y stack principal React/TypeScript/Mobile.",
           "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
         ],
-        "subject": "Software Engineer II, Risk Engineering Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Flex team,\n\nI'm excited to apply for the Software Engineer II, Risk Engineering role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
-      }
-    },
-    {
-      "job": {
-        "id": "jobicy:173265",
-        "source": "jobicy",
-        "title": "Sr. Product Engineer, Internal Tools - LATAM",
-        "company": "Luxury Presence",
-        "location": "LATAM",
-        "salaryRaw": "",
-        "url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
-        "applyUrl": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
-        "applyEmail": null,
-        "channel": "external",
-        "tags": [
-          "Software Engineering"
-        ],
-        "publishedAt": "2026-12-29T22:26:37+00:00",
-        "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business. The Opportunity We don't just use AI. We build with it, ship with it, and think with it. With a generous budget for tokens, our engineers use AI agents to write, review, and ship production code every day. We are building toward a world where humans design systems and AI builds them, and we are already far along that path. We are looking for a hungry, highly autonomous Staff or Senior level Product Engineer to help and scale our internal tools. The Internal Tools team is the operational engine of Luxury Presence. Your customers are our own people: Customer Success, Sales, Onboarding, and fellow engineering teams. If an internal team needs a tool to move faster, automate a bottleneck, or serve our clients better, you will build it or support the architecture to make it happen. This role requires a true “10x engineer” who leverages AI development workflows (like Claude Code and Orca) to ship high-quality code at an unprecedented pace. You will be touching everything from complex UI dashboards in React to background job processing in NestJS, and deeply integrating it with our core data ecosystem. What You'll Do Lead internal product development. Partner with teams across Customer Success, Sales, Onboarding, and Engineering to uncover operational bottlenecks and design intuitive, high-leverage tools that multiply their effectiveness. Own the internal tool ecosystem. Architect and scale our internal platform (Scout) across the full stack. You'll weave together our React frontends, NestJS backends, and complex data integrations (spanning our CRM, data warehouse, and communication platforms) into a unified, reliable experience. Accelerate delivery through AI. Integrate AI natively into your daily workflow. You will use agents to write, review, and ship production code, turning complex requirements into working software at an elite pace. Turn ambiguity into impact. Take ownership of open-ended business challenges. You will act as both product manager and lead engineer for internal tools—scoping the true need, designing the solution, and shipping it end-to-end. What We're Looking For Attributes: You are an AI-native developer. You have deep experience with AI development workflows and tools (Claude Code, Cursor). You understand how to prompt, iterate, and use AI to output 10x the impact of a traditional engineer. You get joy from helping others. You are deeply empathetic to your internal users. You measure your success by the time you save others and the headaches you eliminate. You are highly product-oriented. You care deeply about the how and why of software. You view your internal coworkers as your highest-priority customers, always asking if a feature actually solves their core problem before writing a line of code. You are hungry and autonomous. You don't wait for a perfectly scoped Jira ticket. You are a problem solver who digs into the business need, proposes a technical solution, and ships it. You think in systems. You can reason about the whole request path from UI to data, understanding how internal tooling impacts the broader platform architecture. Skills and Experience: Exten",
-        "eligible": true,
-        "score": 86,
-        "monthlyUsd": null,
-        "monthlyCopEstimate": null,
-        "matchedSignals": [
-          "react",
-          "AI:product engineer",
-          "AI:agent",
-          "AI:claude",
-          "AI:architecture"
-        ]
-      },
-      "pick": {
-        "jobId": "jobicy:173265",
-        "rank": 3,
-        "language": "en",
-        "aiScore": 86,
-        "salarySummary": "Salario competitivo remoto USD (a confirmar en entrevista)",
-        "whyItFits": [
-          "Alineado con roles de crecimiento IA (react, AI:product engineer, AI:agent, AI:claude).",
-          "Modalidad remota compatible (LATAM) y stack principal React/TypeScript/Mobile.",
-          "Portal externo: listo con pitch y CV adjunto para envío rápido desde tu teléfono."
-        ],
-        "subject": "Sr. Product Engineer, Internal Tools - LATAM Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
-        "coverLetter": "Hi Luxury Presence team,\n\nI'm excited to apply for the Sr. Product Engineer, Internal Tools - LATAM role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
+        "subject": "Software Test Engineer Application — Juan Daniel Castañeda Puello (Product / Frontend & Mobile)",
+        "coverLetter": "Hi SwissPeak Partners GmbH team,\n\nI'm excited to apply for the Software Test Engineer role. I'm a Multimedia Engineer with 4+ years of production experience shipping end-to-end web and mobile products with React, Next.js, TypeScript, and React Native.\n\nMost recently, I architected the Axxus mobile app from 0-to-1 (React Native Skia selector, AWS Cognito, Expo Router), contributed to SIGAPP's offline-first modernization (encrypted SQLite + NFC), led a Web Components migration at Rab2b with Figma MCP and Claude Code in an international remote team, and built the conversational UI for CintIA.\n\nI've attached my resume and you can explore live case studies at https://frontend-portfolio-weld.vercel.app.\n\nBest regards,\nJuan Daniel Castañeda Puello"
       }
     }
   ]

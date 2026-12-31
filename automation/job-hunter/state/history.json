@@ -52,13 +52,14 @@
     "jobicy:172371",
     "remoteok:1139578",
     "jobicy:173461",
-    "jobicy:173265"
+    "jobicy:173265",
+    "arbeitnow:remote-software-test-engineer-bern-281286"
   ],
-  "lastRunAt": "2026-12-30T19:57:56.177Z",
+  "lastRunAt": "2026-12-31T20:17:47.832Z",
   "lastDiagnostics": {
     "remotive": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "himalayas": {
       "ok": true,
@@ -70,7 +71,7 @@
     },
     "arbeitnow": {
       "ok": true,
-      "count": 29
+      "count": 7
     },
     "remoteok": {
       "ok": true,
@@ -78,7 +79,7 @@
     },
     "greenhouse": {
       "ok": true,
-      "count": 69
+      "count": 68
     }
   }
 }
